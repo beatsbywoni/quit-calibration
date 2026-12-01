@@ -1,0 +1,1 @@
+8fd81071f56511e7546cb77e38db5cf32f7e8a437fb906e26959cc064d8b1f79  01_raw/lichess_db_standard_rated_2026-06.pgn.zst

@@ -1,0 +1,1043 @@
+{
+ "note": "Exploratory, not preregistered. Standard errors are model-based and ignore clustering by player; with samples of this size they are small in any case. Source: 10% loss sample of stage A (all games, with and without server evaluation).",
+ "months": [
+  "2026-06",
+  "2026-07",
+  "2026-08",
+  "2026-09"
+ ],
+ "speeds": {
+  "bullet": {
+   "losses_in_sample": 12070609,
+   "class_counts": {
+    "time": 6412779,
+    "resign": 2854032,
+    "mate": 2803798
+   },
+   "A_their_design_normal_games_both_players_time_axis": {
+    "n_player_games": 11315660,
+    "events": 2854032,
+    "sd_elo": 409.3993319274556,
+    "sd_diff": 111.59620456928896,
+    "elo": {
+     "hr_per_sd": 0.8981993931395581,
+     "ci95": [
+      0.8971248363319213,
+      0.8992752370281963
+     ],
+     "hr_per_100_points": 0.9741163126011774
+    },
+    "diff": {
+     "hr_per_sd": 0.8861705193851509,
+     "ci95": [
+      0.8851163584682457,
+      0.8872259357926231
+     ],
+     "hr_per_100_points": 0.8973686432069372
+    },
+    "elo_x_diff": {
+     "hr_per_sd": 0.9241709041003502,
+     "ci95": [
+      0.9231026853338672,
+      0.9252403590146109
+     ]
+    }
+   },
+   "A2_same_without_interaction": {
+    "n_player_games": 11315660,
+    "events": 2854032,
+    "sd_elo": 409.3993319274556,
+    "sd_diff": 111.59620456928896,
+    "elo": {
+     "hr_per_sd": 0.9060701072140215,
+     "ci95": [
+      0.9049926535303153,
+      0.9071488436776883
+     ],
+     "hr_per_100_points": 0.9761944392125014
+    },
+    "diff": {
+     "hr_per_sd": 0.8915953522314832,
+     "ci95": [
+      0.8906272726745843,
+      0.8925644840557642
+     ],
+     "hr_per_100_points": 0.9022896355143901
+    }
+   },
+   "A3_same_own_rating_only": {
+    "n_player_games": 11315660,
+    "events": 2854032,
+    "sd_elo": 409.3993319274556,
+    "sd_diff": 111.59620456928896,
+    "elo": {
+     "hr_per_sd": 0.8916273388678476,
+     "ci95": [
+      0.8905780749917924,
+      0.8926778389686792
+     ],
+     "hr_per_100_points": 0.97237050522693
+    }
+   },
+   "B_all_decisive_games_both_players_time_axis": {
+    "n_player_games": 24141218,
+    "events": 2854032,
+    "sd_elo": 408.899181398143,
+    "sd_diff": 111.88482481490921,
+    "elo": {
+     "hr_per_sd": 0.9692263034259989,
+     "ci95": [
+      0.9680383552659789,
+      0.9704157094010147
+     ],
+     "hr_per_100_points": 0.9923849232089026
+    },
+    "diff": {
+     "hr_per_sd": 0.8793678637747997,
+     "ci95": [
+      0.8782950634755884,
+      0.8804419744542349
+     ],
+     "hr_per_100_points": 0.8914582309735348
+    },
+    "elo_x_diff": {
+     "hr_per_sd": 0.9184943157818187,
+     "ci95": [
+      0.9173807206148139,
+      0.9196092627258645
+     ]
+    }
+   },
+   "C_losers_only_normal_time_axis": {
+    "n_player_games": 5657830,
+    "events": 2854032,
+    "sd_elo": 406.4176178392352,
+    "sd_diff": 110.08638294321177,
+    "elo": {
+     "hr_per_sd": 0.9043730667197999,
+     "ci95": [
+      0.9032946466238349,
+      0.9054527743136017
+     ],
+     "hr_per_100_points": 0.9755717828192371
+    },
+    "diff": {
+     "hr_per_sd": 1.0415570832248897,
+     "ci95": [
+      1.040243319254138,
+      1.0428725063995397
+     ],
+     "hr_per_100_points": 1.037678718790295
+    },
+    "elo_x_diff": {
+     "hr_per_sd": 0.9625083074100561,
+     "ci95": [
+      0.9613586083027617,
+      0.9636593814548877
+     ]
+    }
+   },
+   "D_losers_only_normal_no_time_axis_logit": {
+    "n": 5657830,
+    "events": 2854032,
+    "elo": {
+     "or_per_sd": 1.1273794085437991,
+     "ci95": [
+      1.1254839938207744,
+      1.1292780153130832
+     ],
+     "or_per_100_points": 1.0299401031510038
+    },
+    "diff": {
+     "or_per_sd": 1.0315791686988258,
+     "ci95": [
+      1.029782060775108,
+      1.033379412817096
+     ],
+     "or_per_100_points": 1.0286447781754409
+    },
+    "elo_x_diff": {
+     "or_per_sd": 0.9401454199635886,
+     "ci95": [
+      0.938644576438236,
+      0.9416486632591461
+     ]
+    }
+   },
+   "E_losers_only_all_decisive_no_time_axis_logit": {
+    "n": 12070609,
+    "events": 2854032,
+    "elo": {
+     "or_per_sd": 1.2268328227558944,
+     "ci95": [
+      1.2251545118957936,
+      1.228513432695267
+     ],
+     "or_per_100_points": 1.051603225831054
+    },
+    "diff": {
+     "or_per_sd": 1.0165774702654653,
+     "ci95": [
+      1.0151180963198772,
+      1.018038942264788
+     ],
+     "or_per_100_points": 1.0150090984278561
+    },
+    "elo_x_diff": {
+     "or_per_sd": 0.9437546870862861,
+     "ci95": [
+      0.9424422070382797,
+      0.945068994942792
+     ]
+    }
+   },
+   "F_both_players_normal_no_time_axis_logit": {
+    "n": 11315660,
+    "events": 2854032,
+    "elo": {
+     "or_per_sd": 1.0795970222384306,
+     "ci95": [
+      1.078117098986729,
+      1.0810789769696745
+     ],
+     "or_per_100_points": 1.0188834481662299
+    },
+    "diff": {
+     "or_per_sd": 0.8149718419937416,
+     "ci95": [
+      0.8137494355958254,
+      0.816196084678525
+     ],
+     "or_per_100_points": 0.8324841417202556
+    },
+    "elo_x_diff": {
+     "or_per_sd": 0.8924705112149514,
+     "ci95": [
+      0.8912399626847821,
+      0.8937027587821347
+     ]
+    }
+   },
+   "by_own_rating_band": {
+    "<1200": {
+     "losses": 1142407,
+     "share_resign_of_all_losses": 0.17566418973273099,
+     "share_time_of_all_losses": 0.6124813660980719,
+     "share_mate_of_all_losses": 0.21185444416919713,
+     "share_resign_of_normal_losses": 0.45330514293975205,
+     "share_lost_of_normal_games": 0.5128287107345536,
+     "mean_plies_normal_games": 46.73153364169965,
+     "mean_plies_resigned_games": 41.42095375722543,
+     "resignations_per_1000_plies_normal_games": 4.974540185338556
+    },
+    "1200-1599": {
+     "losses": 2920653,
+     "share_resign_of_all_losses": 0.21329476661554797,
+     "share_time_of_all_losses": 0.5596539540986211,
+     "share_mate_of_all_losses": 0.22705127928583094,
+     "share_resign_of_normal_losses": 0.4843798839590762,
+     "share_lost_of_normal_games": 0.5067931109760817,
+     "mean_plies_normal_games": 53.107228620358924,
+     "mean_plies_resigned_games": 48.60470335174008,
+     "resignations_per_1000_plies_normal_games": 4.622353579033261
+    },
+    "1600-1999": {
+     "losses": 4438214,
+     "share_resign_of_all_losses": 0.230127704522585,
+     "share_time_of_all_losses": 0.5319693912911816,
+     "share_mate_of_all_losses": 0.23790290418623347,
+     "share_resign_of_normal_losses": 0.49169370601091844,
+     "share_lost_of_normal_games": 0.506294003549776,
+     "mean_plies_normal_games": 57.00762382902968,
+     "mean_plies_resigned_games": 51.736699054981806,
+     "resignations_per_1000_plies_normal_games": 4.366811984360017
+    },
+    "2000+": {
+     "losses": 3569335,
+     "share_resign_of_all_losses": 0.28269579627577684,
+     "share_time_of_all_losses": 0.48118963336307746,
+     "share_mate_of_all_losses": 0.2361145703611457,
+     "share_resign_of_normal_losses": 0.5448923430506835,
+     "share_lost_of_normal_games": 0.48579798624776327,
+     "mean_plies_normal_games": 62.150100383300774,
+     "mean_plies_resigned_games": 55.247232011543694,
+     "resignations_per_1000_plies_normal_games": 4.259166137195367
+    }
+   }
+  },
+  "blitz": {
+   "losses_in_sample": 15478912,
+   "class_counts": {
+    "resign": 7846392,
+    "mate": 3923577,
+    "time": 3708943
+   },
+   "A_their_design_normal_games_both_players_time_axis": {
+    "n_player_games": 23539938,
+    "events": 7846392,
+    "sd_elo": 362.4779958133492,
+    "sd_diff": 104.4587529375276,
+    "elo": {
+     "hr_per_sd": 0.9771261434542768,
+     "ci95": [
+      0.976417274025778,
+      0.9778355275150749
+     ],
+     "hr_per_100_points": 0.9936366285767588
+    },
+    "diff": {
+     "hr_per_sd": 0.8678278225556861,
+     "ci95": [
+      0.8672062185163568,
+      0.8684498721540687
+     ],
+     "hr_per_100_points": 0.873094981554106
+    },
+    "elo_x_diff": {
+     "hr_per_sd": 0.9410020437412787,
+     "ci95": [
+      0.9403757083134815,
+      0.9416287963385803
+     ]
+    }
+   },
+   "A2_same_without_interaction": {
+    "n_player_games": 23539938,
+    "events": 7846392,
+    "sd_elo": 362.4779958133492,
+    "sd_diff": 104.4587529375276,
+    "elo": {
+     "hr_per_sd": 0.9842969496837759,
+     "ci95": [
+      0.9835873447120808,
+      0.9850070665970068
+     ],
+     "hr_per_100_points": 0.9956430062166122
+    },
+    "diff": {
+     "hr_per_sd": 0.8758456309331737,
+     "ci95": [
+      0.8752634732810037,
+      0.8764281757916449
+     ],
+     "hr_per_100_points": 0.8808156231052949
+    }
+   },
+   "A3_same_own_rating_only": {
+    "n_player_games": 23539938,
+    "events": 7846392,
+    "sd_elo": 362.4779958133492,
+    "sd_diff": 104.4587529375276,
+    "elo": {
+     "hr_per_sd": 0.9651360343132982,
+     "ci95": [
+      0.9644486578777741,
+      0.9658239006518983
+     ],
+     "hr_per_100_points": 0.9902578688788659
+    }
+   },
+   "B_all_decisive_games_both_players_time_axis": {
+    "n_player_games": 30957824,
+    "events": 7846392,
+    "sd_elo": 365.3940398222213,
+    "sd_diff": 103.78310123579455,
+    "elo": {
+     "hr_per_sd": 0.9496328080397523,
+     "ci95": [
+      0.9489439713133545,
+      0.9503221447914939
+     ],
+     "hr_per_100_points": 0.9859559466285589
+    },
+    "diff": {
+     "hr_per_sd": 0.8684784744500927,
+     "ci95": [
+      0.8678532813048341,
+      0.8691041179784718
+     ],
+     "hr_per_100_points": 0.8729541085986572
+    },
+    "elo_x_diff": {
+     "hr_per_sd": 0.9413816797129686,
+     "ci95": [
+      0.9407446431238615,
+      0.9420191476790907
+     ]
+    }
+   },
+   "C_losers_only_normal_time_axis": {
+    "n_player_games": 11769969,
+    "events": 7846392,
+    "sd_elo": 360.5202492887898,
+    "sd_diff": 102.93902730904941,
+    "elo": {
+     "hr_per_sd": 0.9825380661038453,
+     "ci95": [
+      0.981826204495374,
+      0.9832504438392515
+     ],
+     "hr_per_100_points": 0.9951255934466253
+    },
+    "diff": {
+     "hr_per_sd": 1.021975004305107,
+     "ci95": [
+      1.0211980320659442,
+      1.0227525676988172
+     ],
+     "hr_per_100_points": 1.021340945761835
+    },
+    "elo_x_diff": {
+     "hr_per_sd": 0.9768813182332531,
+     "ci95": [
+      0.9762039252704748,
+      0.9775591812425185
+     ]
+    }
+   },
+   "D_losers_only_normal_no_time_axis_logit": {
+    "n": 11769969,
+    "events": 7846392,
+    "elo": {
+     "or_per_sd": 1.3436915661556648,
+     "ci95": [
+      1.341993267275596,
+      1.3453920142410656
+     ],
+     "or_per_100_points": 1.0853938257325744
+    },
+    "diff": {
+     "or_per_sd": 1.033131722876867,
+     "ci95": [
+      1.0317833402164303,
+      1.0344818676667433
+     ],
+     "or_per_100_points": 1.032170721211989
+    },
+    "elo_x_diff": {
+     "or_per_sd": 0.9549153115388538,
+     "ci95": [
+      0.9538510906140015,
+      0.9559807198253268
+     ]
+    }
+   },
+   "E_losers_only_all_decisive_no_time_axis_logit": {
+    "n": 15478912,
+    "events": 7846392,
+    "elo": {
+     "or_per_sd": 1.18687858167815,
+     "ci95": [
+      1.1856634036851899,
+      1.1880950050983958
+     ],
+     "or_per_100_points": 1.0482299641452086
+    },
+    "diff": {
+     "or_per_sd": 1.0022731227786066,
+     "ci95": [
+      1.0012144544876034,
+      1.0033329104886768
+     ],
+     "or_per_100_points": 1.0022187793035744
+    },
+    "elo_x_diff": {
+     "or_per_sd": 0.9473057807943001,
+     "ci95": [
+      0.9464177456289156,
+      0.9481946492137718
+     ]
+    }
+   },
+   "F_both_players_normal_no_time_axis_logit": {
+    "n": 23539938,
+    "events": 7846392,
+    "elo": {
+     "or_per_sd": 1.1570071237538022,
+     "ci95": [
+      1.155986290831546,
+      1.158028858157212
+     ],
+     "or_per_100_points": 1.0410535506640408
+    },
+    "diff": {
+     "or_per_sd": 0.7745493728802696,
+     "ci95": [
+      0.7737738793672045,
+      0.7753256436103032
+     ],
+     "or_per_100_points": 0.7830418474504822
+    },
+    "elo_x_diff": {
+     "or_per_sd": 0.8974892587848147,
+     "ci95": [
+      0.8967238052292203,
+      0.8982553657401987
+     ]
+    }
+   },
+   "by_own_rating_band": {
+    "<1200": {
+     "losses": 2281047,
+     "share_resign_of_all_losses": 0.4143531457265019,
+     "share_time_of_all_losses": 0.24016997457746378,
+     "share_mate_of_all_losses": 0.3454768796960343,
+     "share_resign_of_normal_losses": 0.5453234695431823,
+     "share_lost_of_normal_games": 0.511918169082849,
+     "mean_plies_normal_games": 55.71346449034517,
+     "mean_plies_resigned_games": 50.14796346434833,
+     "resignations_per_1000_plies_normal_games": 5.010655765893534
+    },
+    "1200-1599": {
+     "losses": 5114942,
+     "share_resign_of_all_losses": 0.4979370245058497,
+     "share_time_of_all_losses": 0.22499668617943272,
+     "share_mate_of_all_losses": 0.27706628931471755,
+     "share_resign_of_normal_losses": 0.6424966392093836,
+     "share_lost_of_normal_games": 0.5074815856798448,
+     "mean_plies_normal_games": 61.4566040890442,
+     "mean_plies_resigned_games": 57.72152863911259,
+     "resignations_per_1000_plies_normal_games": 5.305454443716565
+    },
+    "1600-1999": {
+     "losses": 5958732,
+     "share_resign_of_all_losses": 0.5302817780695624,
+     "share_time_of_all_losses": 0.24183500785066353,
+     "share_mate_of_all_losses": 0.22788321407977402,
+     "share_resign_of_normal_losses": 0.6994279392487597,
+     "share_lost_of_normal_games": 0.4989781759410606,
+     "mean_plies_normal_games": 65.43742331349328,
+     "mean_plies_resigned_games": 62.32181933896596,
+     "resignations_per_1000_plies_normal_games": 5.333328539795926
+    },
+    "2000+": {
+     "losses": 2124191,
+     "share_resign_of_all_losses": 0.5623350254285043,
+     "share_time_of_all_losses": 0.26797449005291896,
+     "share_mate_of_all_losses": 0.1696904845185767,
+     "share_resign_of_normal_losses": 0.768190476680459,
+     "share_lost_of_normal_games": 0.47277566535299725,
+     "mean_plies_normal_games": 68.75198068960653,
+     "mean_plies_resigned_games": 65.51184212398923,
+     "resignations_per_1000_plies_normal_games": 5.282491647332912
+    }
+   }
+  },
+  "rapid": {
+   "losses_in_sample": 5649030,
+   "class_counts": {
+    "resign": 3284211,
+    "mate": 1757684,
+    "time": 607135
+   },
+   "A_their_design_normal_games_both_players_time_axis": {
+    "n_player_games": 10083790,
+    "events": 3284211,
+    "sd_elo": 359.8665930653602,
+    "sd_diff": 123.4963182675688,
+    "elo": {
+     "hr_per_sd": 1.019221730696933,
+     "ci95": [
+      1.0180669458981078,
+      1.0203778253584708
+     ],
+     "hr_per_100_points": 1.005304682782455
+    },
+    "diff": {
+     "hr_per_sd": 0.8502259810047695,
+     "ci95": [
+      0.8492188070060842,
+      0.8512343495124028
+     ],
+     "hr_per_100_points": 0.8768819090492913
+    },
+    "elo_x_diff": {
+     "hr_per_sd": 0.9397378738425664,
+     "ci95": [
+      0.9387630167837403,
+      0.9407137432402556
+     ]
+    }
+   },
+   "A2_same_without_interaction": {
+    "n_player_games": 10083790,
+    "events": 3284211,
+    "sd_elo": 359.8665930653602,
+    "sd_diff": 123.4963182675688,
+    "elo": {
+     "hr_per_sd": 1.0284396021425601,
+     "ci95": [
+      1.0272836077499579,
+      1.0295968973668177
+     ],
+     "hr_per_100_points": 1.0078229685248348
+    },
+    "diff": {
+     "hr_per_sd": 0.8661332730753407,
+     "ci95": [
+      0.8651923377899567,
+      0.8670752316698462
+     ],
+     "hr_per_100_points": 0.890143053791665
+    }
+   },
+   "A3_same_own_rating_only": {
+    "n_player_games": 10083790,
+    "events": 3284211,
+    "sd_elo": 359.8665930653602,
+    "sd_diff": 123.4963182675688,
+    "elo": {
+     "hr_per_sd": 1.002323164013274,
+     "ci95": [
+      1.001216281841333,
+      1.0034312698849936
+     ],
+     "hr_per_100_points": 1.0006450217889
+    }
+   },
+   "B_all_decisive_games_both_players_time_axis": {
+    "n_player_games": 11298060,
+    "events": 3284211,
+    "sd_elo": 361.7937657891452,
+    "sd_diff": 122.42113978923543,
+    "elo": {
+     "hr_per_sd": 1.0048564633900805,
+     "ci95": [
+      1.0037193723530538,
+      1.005994842611895
+     ],
+     "hr_per_100_points": 1.0013399772044702
+    },
+    "diff": {
+     "hr_per_sd": 0.8515519610703934,
+     "ci95": [
+      0.8505458462955726,
+      0.8525592659832233
+     ],
+     "hr_per_100_points": 0.8769863105694515
+    },
+    "elo_x_diff": {
+     "hr_per_sd": 0.9421826038406051,
+     "ci95": [
+      0.9412093074180597,
+      0.943156906740582
+     ]
+    }
+   },
+   "C_losers_only_normal_time_axis": {
+    "n_player_games": 5041895,
+    "events": 3284211,
+    "sd_elo": 360.52466197010074,
+    "sd_diff": 121.3580545301492,
+    "elo": {
+     "hr_per_sd": 1.0210315849668523,
+     "ci95": [
+      1.0198658942470793,
+      1.0221986080528334
+     ],
+     "hr_per_100_points": 1.0057898033664527
+    },
+    "diff": {
+     "hr_per_sd": 1.0178128461798293,
+     "ci95": [
+      1.0165457501087825,
+      1.01908152165097
+     ],
+     "hr_per_100_points": 1.0146550786603041
+    },
+    "elo_x_diff": {
+     "hr_per_sd": 0.9681637106682567,
+     "ci95": [
+      0.9671190586508884,
+      0.96920949108634
+     ]
+    }
+   },
+   "D_losers_only_normal_no_time_axis_logit": {
+    "n": 5041895,
+    "events": 3284211,
+    "elo": {
+     "or_per_sd": 1.5503149687261166,
+     "ci95": [
+      1.5472361907464067,
+      1.5533998730321785
+     ],
+     "or_per_100_points": 1.1293211247483863
+    },
+    "diff": {
+     "or_per_sd": 1.0117410203502355,
+     "ci95": [
+      1.0095934873449903,
+      1.0138931214297267
+     ],
+     "or_per_100_points": 1.0096647441168976
+    },
+    "elo_x_diff": {
+     "or_per_sd": 0.9367685218871853,
+     "ci95": [
+      0.9351742296968677,
+      0.9383655320390413
+     ]
+    }
+   },
+   "E_losers_only_all_decisive_no_time_axis_logit": {
+    "n": 5649030,
+    "events": 3284211,
+    "elo": {
+     "or_per_sd": 1.4382097853138727,
+     "ci95": [
+      1.4356391381557216,
+      1.440785035457994
+     ],
+     "or_per_100_points": 1.105472874651495
+    },
+    "diff": {
+     "or_per_sd": 0.9917310199640151,
+     "ci95": [
+      0.9898528028742268,
+      0.9936128009164568
+     ],
+     "or_per_100_points": 0.9931306902247562
+    },
+    "elo_x_diff": {
+     "or_per_sd": 0.9356959608499884,
+     "ci95": [
+      0.9342564467402441,
+      0.9371376929812184
+     ]
+    }
+   },
+   "F_both_players_normal_no_time_axis_logit": {
+    "n": 10083790,
+    "events": 3284211,
+    "elo": {
+     "or_per_sd": 1.2536288388543877,
+     "ci95": [
+      1.2519011812668037,
+      1.2553588806563047
+     ],
+     "or_per_100_points": 1.0648275242968595
+    },
+    "diff": {
+     "or_per_sd": 0.7532073004505784,
+     "ci95": [
+      0.7519990443947085,
+      0.7544174978422882
+     ],
+     "or_per_100_points": 0.7949369296982869
+    },
+    "elo_x_diff": {
+     "or_per_sd": 0.8931839043011066,
+     "ci95": [
+      0.8920197990730336,
+      0.894349528711807
+     ]
+    }
+   },
+   "by_own_rating_band": {
+    "<1200": {
+     "losses": 1411544,
+     "share_resign_of_all_losses": 0.44886450581774284,
+     "share_time_of_all_losses": 0.11107907369518769,
+     "share_mate_of_all_losses": 0.4400564204870695,
+     "share_resign_of_normal_losses": 0.5049543694326604,
+     "share_lost_of_normal_games": 0.5163335757084947,
+     "mean_plies_normal_games": 55.795510257325056,
+     "mean_plies_resigned_games": 48.93257964115708,
+     "resignations_per_1000_plies_normal_games": 4.672865145176528
+    },
+    "1200-1599": {
+     "losses": 2123512,
+     "share_resign_of_all_losses": 0.5787059362037983,
+     "share_time_of_all_losses": 0.10284613414004724,
+     "share_mate_of_all_losses": 0.31844792965615454,
+     "share_resign_of_normal_losses": 0.645046472211418,
+     "share_lost_of_normal_games": 0.5023009507538007,
+     "mean_plies_normal_games": 61.94736947568802,
+     "mean_plies_resigned_games": 58.034226850431565,
+     "resignations_per_1000_plies_normal_games": 5.230366664711096
+    },
+    "1600-1999": {
+     "losses": 1800226,
+     "share_resign_of_all_losses": 0.6665046499717258,
+     "share_time_of_all_losses": 0.10788423231305402,
+     "share_mate_of_all_losses": 0.2256111177152202,
+     "share_resign_of_normal_losses": 0.7471055597412221,
+     "share_lost_of_normal_games": 0.49355630302201475,
+     "mean_plies_normal_games": 67.10730603219774,
+     "mean_plies_resigned_games": 64.81931460279917,
+     "resignations_per_1000_plies_normal_games": 5.4947617455564615
+    },
+    "2000+": {
+     "losses": 313748,
+     "share_resign_of_all_losses": 0.7071630735494728,
+     "share_time_of_all_losses": 0.12025893392149113,
+     "share_mate_of_all_losses": 0.17257799252903605,
+     "share_resign_of_normal_losses": 0.8038309234576131,
+     "share_lost_of_normal_games": 0.454769679934359,
+     "mean_plies_normal_games": 69.90005568937849,
+     "mean_plies_resigned_games": 67.72097750494657,
+     "resignations_per_1000_plies_normal_games": 5.229723040659988
+    }
+   }
+  },
+  "classical": {
+   "losses_in_sample": 202603,
+   "class_counts": {
+    "resign": 121591,
+    "mate": 65181,
+    "time": 15831
+   },
+   "A_their_design_normal_games_both_players_time_axis": {
+    "n_player_games": 373544,
+    "events": 121591,
+    "sd_elo": 279.3166579771721,
+    "sd_diff": 156.1651761504776,
+    "elo": {
+     "hr_per_sd": 0.9982455799718305,
+     "ci95": [
+      0.9922047578655458,
+      1.0043231803050188
+     ],
+     "hr_per_100_points": 0.9993715344441543
+    },
+    "diff": {
+     "hr_per_sd": 0.7706850394362195,
+     "ci95": [
+      0.7660423188272648,
+      0.7753558979875868
+     ],
+     "hr_per_100_points": 0.8463732125080844
+    },
+    "elo_x_diff": {
+     "hr_per_sd": 0.8955221269331135,
+     "ci95": [
+      0.8907387007953075,
+      0.9003312409248271
+     ]
+    }
+   },
+   "A2_same_without_interaction": {
+    "n_player_games": 373544,
+    "events": 121591,
+    "sd_elo": 279.3166579771721,
+    "sd_diff": 156.1651761504776,
+    "elo": {
+     "hr_per_sd": 1.025554249754323,
+     "ci95": [
+      1.0194914656327374,
+      1.0316530884703254
+     ],
+     "hr_per_100_points": 1.0090748325700039
+    },
+    "diff": {
+     "hr_per_sd": 0.7898293833532105,
+     "ci95": [
+      0.7853725334872266,
+      0.7943115250518993
+     ],
+     "hr_per_100_points": 0.8597767228433301
+    }
+   },
+   "A3_same_own_rating_only": {
+    "n_player_games": 373544,
+    "events": 121591,
+    "sd_elo": 279.3166579771721,
+    "sd_diff": 156.1651761504776,
+    "elo": {
+     "hr_per_sd": 0.9596609676807457,
+     "ci95": [
+      0.9542274382464394,
+      0.9651254365336122
+     ],
+     "hr_per_100_points": 0.9853667120002313
+    }
+   },
+   "B_all_decisive_games_both_players_time_axis": {
+    "n_player_games": 405206,
+    "events": 121591,
+    "sd_elo": 279.2725510752883,
+    "sd_diff": 154.62064797564764,
+    "elo": {
+     "hr_per_sd": 0.9962601024950988,
+     "ci95": [
+      0.9902241019828538,
+      1.002332895994013
+     ],
+     "hr_per_100_points": 0.9986592323648673
+    },
+    "diff": {
+     "hr_per_sd": 0.7708270651476091,
+     "ci95": [
+      0.7662065261164187,
+      0.7754754679207687
+     ],
+     "hr_per_100_points": 0.8450649158718451
+    },
+    "elo_x_diff": {
+     "hr_per_sd": 0.899271387329555,
+     "ci95": [
+      0.8945029499032361,
+      0.9040652444545917
+     ]
+    }
+   },
+   "C_losers_only_normal_time_axis": {
+    "n_player_games": 186772,
+    "events": 121591,
+    "sd_elo": 275.42972920846285,
+    "sd_diff": 150.51397237092814,
+    "elo": {
+     "hr_per_sd": 1.0092706436529726,
+     "ci95": [
+      1.0031869687903048,
+      1.0153912120369741
+     ],
+     "hr_per_100_points": 1.003355996038547
+    },
+    "diff": {
+     "hr_per_sd": 0.9943933755655635,
+     "ci95": [
+      0.9882510614817724,
+      1.0005738662056713
+     ],
+     "hr_per_100_points": 0.9962715006615933
+    },
+    "elo_x_diff": {
+     "hr_per_sd": 0.9460116214889068,
+     "ci95": [
+      0.9409066089020497,
+      0.9511443319931401
+     ]
+    }
+   },
+   "D_losers_only_normal_no_time_axis_logit": {
+    "n": 186772,
+    "events": 121591,
+    "elo": {
+     "or_per_sd": 1.5567444390510337,
+     "ci95": [
+      1.5402110996738974,
+      1.5734552549513667
+     ],
+     "or_per_100_points": 1.1743245868267254
+    },
+    "diff": {
+     "or_per_sd": 0.9548974951235297,
+     "ci95": [
+      0.9446774562030334,
+      0.965228100031232
+     ],
+     "or_per_100_points": 0.9698028698379833
+    },
+    "elo_x_diff": {
+     "or_per_sd": 0.9032855871062831,
+     "ci95": [
+      0.895211108790491,
+      0.911432894277115
+     ]
+    }
+   },
+   "E_losers_only_all_decisive_no_time_axis_logit": {
+    "n": 202603,
+    "events": 121591,
+    "elo": {
+     "or_per_sd": 1.499046710745321,
+     "ci95": [
+      1.484290926009661,
+      1.5139491871971058
+     ],
+     "or_per_100_points": 1.158326738466254
+    },
+    "diff": {
+     "or_per_sd": 0.9374008263202196,
+     "ci95": [
+      0.9281508484080319,
+      0.9467429897769476
+     ],
+     "or_per_100_points": 0.9576351891687122
+    },
+    "elo_x_diff": {
+     "or_per_sd": 0.9094029146948409,
+     "ci95": [
+      0.9018607885186359,
+      0.9170081145382702
+     ]
+    }
+   },
+   "F_both_players_normal_no_time_axis_logit": {
+    "n": 373544,
+    "events": 121591,
+    "elo": {
+     "or_per_sd": 1.254765359156053,
+     "ci95": [
+      1.2453768015630955,
+      1.2642246945357538
+     ],
+     "or_per_100_points": 1.0846435010029096
+    },
+    "diff": {
+     "or_per_sd": 0.622992760033463,
+     "ci95": [
+      0.6176331943402473,
+      0.6283988338235283
+     ],
+     "or_per_100_points": 0.7385802266069555
+    },
+    "elo_x_diff": {
+     "or_per_sd": 0.8235924716319865,
+     "ci95": [
+      0.8177342926406377,
+      0.8294926181198723
+     ]
+    }
+   },
+   "by_own_rating_band": {
+    "<1200": {
+     "losses": 24693,
+     "share_resign_of_all_losses": 0.4216174624387478,
+     "share_time_of_all_losses": 0.0856113068480946,
+     "share_mate_of_all_losses": 0.4927712307131576,
+     "share_resign_of_normal_losses": 0.461092165286328,
+     "share_lost_of_normal_games": 0.5440329614726647,
+     "mean_plies_normal_games": 54.89253788882731,
+     "mean_plies_resigned_games": 47.402266833157235,
+     "resignations_per_1000_plies_normal_games": 4.569825805842758
+    },
+    "1200-1599": {
+     "losses": 95195,
+     "share_resign_of_all_losses": 0.556562844687221,
+     "share_time_of_all_losses": 0.08172698145911025,
+     "share_mate_of_all_losses": 0.36171017385366877,
+     "share_resign_of_normal_losses": 0.6060973517130928,
+     "share_lost_of_normal_games": 0.520160186606686,
+     "mean_plies_normal_games": 61.02060647172932,
+     "mean_plies_resigned_games": 56.72813408327357,
+     "resignations_per_1000_plies_normal_games": 5.166577813594218
+    },
+    "1600-1999": {
+     "losses": 74905,
+     "share_resign_of_all_losses": 0.6978305854081837,
+     "share_time_of_all_losses": 0.07249182297576931,
+     "share_mate_of_all_losses": 0.229677591616047,
+     "share_resign_of_normal_losses": 0.7523713566030946,
+     "share_lost_of_normal_games": 0.47940573699790917,
+     "mean_plies_normal_games": 67.44144660120482,
+     "mean_plies_resigned_games": 65.64638135868837,
+     "resignations_per_1000_plies_normal_games": 5.348211862080369
+    },
+    "2000+": {
+     "losses": 7810,
+     "share_resign_of_all_losses": 0.758898847631242,
+     "share_time_of_all_losses": 0.06491677336747759,
+     "share_mate_of_all_losses": 0.17618437900128042,
+     "share_resign_of_normal_losses": 0.8115842804326989,
+     "share_lost_of_normal_games": 0.3829976924690581,
+     "mean_plies_normal_games": 72.6098699391651,
+     "mean_plies_resigned_games": 72.14661717563692,
+     "resignations_per_1000_plies_normal_games": 4.280890558133656
+    }
+   }
+  }
+ }
+}

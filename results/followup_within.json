@@ -1,0 +1,472 @@
+{
+ "note": "Exploratory, not preregistered. Written after the confirmatory results of preregistration 2 were seen.",
+ "months": [
+  "2026-06",
+  "2026-07",
+  "2026-08",
+  "2026-09"
+ ],
+ "min_positions_per_player_month": 20,
+ "speeds": {
+  "bullet": {
+   "n_positions": 19347916,
+   "n_events": 156698,
+   "expected_events": 157215.9215344786,
+   "observed_over_expected_by_band": {
+    "<1200": 0.5337079834120457,
+    "1200-1599": 0.7747429167487148,
+    "1600-1999": 1.0507896259281893,
+    "2000+": 1.541376415575395
+   },
+   "player_months": 279485,
+   "players": 192570,
+   "between": {
+    "b_per_100": 0.09246453890449774,
+    "ci99": [
+     0.0889801818620562,
+     0.09516753105139457
+    ],
+    "ratio_per_100": 1.0968742445083035
+   },
+   "within": {
+    "b_per_100": 0.0015255624702348151,
+    "ci99": [
+     -0.021237600054017196,
+     0.029818224614279826
+    ],
+    "ratio_per_100": 1.0015267267326364,
+    "players": 58800,
+    "player_months": 145715,
+    "players_with_events": 29835,
+    "sd_of_within_player_rating_deviation": 44.46439798517055,
+    "difference_within_minus_between_ci99": [
+     -0.11326824964004559,
+     -0.06337855508532353
+    ]
+   },
+   "movers_first_vs_last_month": {
+    "<= -100": {
+     "players": 3303,
+     "mean_rating_change": -148.5811576195639,
+     "O_over_E_first": 0.8793912606282116,
+     "O_over_E_last": 0.7490487446543354,
+     "log_change": -0.16042585777225749,
+     "ci99": [
+      -0.27863344828720915,
+      -0.04103326876747516
+     ]
+    },
+    "-100 to -25": {
+     "players": 13545,
+     "mean_rating_change": -54.65472908611543,
+     "O_over_E_first": 0.9501562450368525,
+     "O_over_E_last": 0.8246095499511894,
+     "log_change": -0.14171643801164638,
+     "ci99": [
+      -0.187704253006422,
+      -0.09662265506670475
+     ]
+    },
+    "-25 to +25": {
+     "players": 16995,
+     "mean_rating_change": 0.08818011912291597,
+     "O_over_E_first": 0.9423646491772061,
+     "O_over_E_last": 0.7993743526153897,
+     "log_change": -0.1645629382401495,
+     "ci99": [
+      -0.20299910574386743,
+      -0.12265494179787538
+     ]
+    },
+    "+25 to +100": {
+     "players": 16977,
+     "mean_rating_change": 56.91908444958899,
+     "O_over_E_first": 0.8955066638503049,
+     "O_over_E_last": 0.7503032896709017,
+     "log_change": -0.1769121519424724,
+     "ci99": [
+      -0.2161398114602704,
+      -0.14809314650448044
+     ]
+    },
+    ">= +100": {
+     "players": 7980,
+     "mean_rating_change": 165.891724938351,
+     "O_over_E_first": 0.7493218305714073,
+     "O_over_E_last": 0.6594962096383369,
+     "log_change": -0.1276923467521147,
+     "ci99": [
+      -0.19064778636108468,
+      -0.06301521356971436
+     ]
+    }
+   },
+   "starters_among_non_resigners": {
+    "<= -100": {
+     "players": 449,
+     "share_resigning_in_last_month": 0.22939866369710468
+    },
+    "-100 to -25": {
+     "players": 2233,
+     "share_resigning_in_last_month": 0.2283922973578146
+    },
+    "-25 to +25": {
+     "players": 2985,
+     "share_resigning_in_last_month": 0.23685092127303184
+    },
+    "+25 to +100": {
+     "players": 3155,
+     "share_resigning_in_last_month": 0.23201267828843106
+    },
+    ">= +100": {
+     "players": 1594,
+     "share_resigning_in_last_month": 0.20890840652446674
+    }
+   }
+  },
+  "blitz": {
+   "n_positions": 41406832,
+   "n_events": 751681,
+   "expected_events": 747555.194636381,
+   "observed_over_expected_by_band": {
+    "<1200": 0.5669960078418604,
+    "1200-1599": 0.8804222186010151,
+    "1600-1999": 1.146399700723042,
+    "2000+": 1.630105032334812
+   },
+   "player_months": 599712,
+   "players": 403043,
+   "between": {
+    "b_per_100": 0.09288564965268657,
+    "ci99": [
+     0.09159564050036934,
+     0.09414598425342019
+    ],
+    "ratio_per_100": 1.0973362473124233
+   },
+   "within": {
+    "b_per_100": -0.0024891787662312697,
+    "ci99": [
+     -0.016903224188689555,
+     0.011934921562242556
+    ],
+    "ratio_per_100": 0.9975139166703362,
+    "players": 133704,
+    "player_months": 330373,
+    "players_with_events": 108162,
+    "sd_of_within_player_rating_deviation": 36.60164894016788,
+    "difference_within_minus_between_ci99": [
+     -0.10956435856270935,
+     -0.08120240735666905
+    ]
+   },
+   "movers_first_vs_last_month": {
+    "<= -100": {
+     "players": 5425,
+     "mean_rating_change": -155.63679337290486,
+     "O_over_E_first": 0.8635245959943879,
+     "O_over_E_last": 0.7186319804336354,
+     "log_change": -0.1836730037577375,
+     "ci99": [
+      -0.22649582928434547,
+      -0.13880168099834828
+     ]
+    },
+    "-100 to -25": {
+     "players": 31558,
+     "mean_rating_change": -52.889000307273854,
+     "O_over_E_first": 1.030757437738005,
+     "O_over_E_last": 0.8524302513133404,
+     "log_change": -0.18995779824230952,
+     "ci99": [
+      -0.20497808425079547,
+      -0.17303816541431347
+     ]
+    },
+    "-25 to +25": {
+     "players": 45471,
+     "mean_rating_change": 0.2418008966875739,
+     "O_over_E_first": 1.0509927128430838,
+     "O_over_E_last": 0.8732175181884635,
+     "log_change": -0.1853057507749654,
+     "ci99": [
+      -0.20112683364449516,
+      -0.16988240021172044
+     ]
+    },
+    "+25 to +100": {
+     "players": 40282,
+     "mean_rating_change": 54.995135702828634,
+     "O_over_E_first": 0.9743613551423004,
+     "O_over_E_last": 0.7991195678433921,
+     "log_change": -0.19827165457829146,
+     "ci99": [
+      -0.21546288512383882,
+      -0.18150138867828045
+     ]
+    },
+    ">= +100": {
+     "players": 10968,
+     "mean_rating_change": 149.4912062525516,
+     "O_over_E_first": 0.7909651440473877,
+     "O_over_E_last": 0.6691513160759149,
+     "log_change": -0.1672436840890337,
+     "ci99": [
+      -0.21059013348815903,
+      -0.12415066349023185
+     ]
+    }
+   },
+   "starters_among_non_resigners": {
+    "<= -100": {
+     "players": 493,
+     "share_resigning_in_last_month": 0.4056795131845842
+    },
+    "-100 to -25": {
+     "players": 2590,
+     "share_resigning_in_last_month": 0.46756756756756757
+    },
+    "-25 to +25": {
+     "players": 3954,
+     "share_resigning_in_last_month": 0.4516944865958523
+    },
+    "+25 to +100": {
+     "players": 3872,
+     "share_resigning_in_last_month": 0.453254132231405
+    },
+    ">= +100": {
+     "players": 1224,
+     "share_resigning_in_last_month": 0.4624183006535948
+    }
+   }
+  },
+  "rapid": {
+   "n_positions": 32068733,
+   "n_events": 583787,
+   "expected_events": 582263.4849128465,
+   "observed_over_expected_by_band": {
+    "<1200": 0.5736499043835334,
+    "1200-1599": 0.9460612613808916,
+    "1600-1999": 1.3574958555380852,
+    "2000+": 1.7697848166387307
+   },
+   "player_months": 467468,
+   "players": 328525,
+   "between": {
+    "b_per_100": 0.10312781543763216,
+    "ci99": [
+     0.10178106812449322,
+     0.10460571464020725
+    ],
+    "ratio_per_100": 1.108633100445549
+   },
+   "within": {
+    "b_per_100": 0.006773527633512698,
+    "ci99": [
+     -0.004520904447057751,
+     0.01859878604179452
+    ],
+    "ratio_per_100": 1.0067965198553144,
+    "players": 95145,
+    "player_months": 234088,
+    "players_with_events": 77773,
+    "sd_of_within_player_rating_deviation": 44.66315894993957,
+    "difference_within_minus_between_ci99": [
+     -0.10842445262010386,
+     -0.08446220460312448
+    ]
+   },
+   "movers_first_vs_last_month": {
+    "<= -100": {
+     "players": 4539,
+     "mean_rating_change": -199.5362255119028,
+     "O_over_E_first": 0.7262192035610702,
+     "O_over_E_last": 0.6619662642255386,
+     "log_change": -0.0926373082777265,
+     "ci99": [
+      -0.15592975983844928,
+      -0.04082269740251268
+     ]
+    },
+    "-100 to -25": {
+     "players": 19522,
+     "mean_rating_change": -52.422894673116566,
+     "O_over_E_first": 1.060355772855367,
+     "O_over_E_last": 0.9061397310117386,
+     "log_change": -0.15716624292181158,
+     "ci99": [
+      -0.17991181092845082,
+      -0.13450198665958948
+     ]
+    },
+    "-25 to +25": {
+     "players": 30588,
+     "mean_rating_change": 0.5349178448021537,
+     "O_over_E_first": 1.0587171539054483,
+     "O_over_E_last": 0.9166424236776127,
+     "log_change": -0.14409576727346582,
+     "ci99": [
+      -0.16111897011728593,
+      -0.12597431970646464
+     ]
+    },
+    "+25 to +100": {
+     "players": 28934,
+     "mean_rating_change": 55.86699720596767,
+     "O_over_E_first": 0.9729851429238733,
+     "O_over_E_last": 0.8243807038697041,
+     "log_change": -0.1657363702501038,
+     "ci99": [
+      -0.18071808955395954,
+      -0.14619137241384983
+     ]
+    },
+    ">= +100": {
+     "players": 11562,
+     "mean_rating_change": 163.03639297413372,
+     "O_over_E_first": 0.7750222399098478,
+     "O_over_E_last": 0.7057926984213649,
+     "log_change": -0.09357015952181105,
+     "ci99": [
+      -0.12959773189266435,
+      -0.05380709288957813
+     ]
+    }
+   },
+   "starters_among_non_resigners": {
+    "<= -100": {
+     "players": 459,
+     "share_resigning_in_last_month": 0.42919389978213507
+    },
+    "-100 to -25": {
+     "players": 1633,
+     "share_resigning_in_last_month": 0.44580526638089407
+    },
+    "-25 to +25": {
+     "players": 2693,
+     "share_resigning_in_last_month": 0.42777571481619014
+    },
+    "+25 to +100": {
+     "players": 2933,
+     "share_resigning_in_last_month": 0.441527446300716
+    },
+    ">= +100": {
+     "players": 1444,
+     "share_resigning_in_last_month": 0.46883656509695293
+    }
+   }
+  },
+  "classical": {
+   "n_positions": 2059941,
+   "n_events": 39212,
+   "expected_events": 39448.496908006906,
+   "observed_over_expected_by_band": {
+    "<1200": 0.5056983970493291,
+    "1200-1599": 0.8283786133804881,
+    "1600-1999": 1.2283089825812892,
+    "2000+": 1.4956452739653852
+   },
+   "player_months": 31716,
+   "players": 24363,
+   "between": {
+    "b_per_100": 0.10207505787150732,
+    "ci99": [
+     0.09590970039034795,
+     0.10889578100076938
+    ],
+    "ratio_per_100": 1.107466592693666
+   },
+   "within": {
+    "b_per_100": 0.010199834442591553,
+    "ci99": [
+     -0.06432001352786551,
+     0.08241251457477604
+    ],
+    "ratio_per_100": 1.0102520300652131,
+    "players": 5066,
+    "player_months": 12419,
+    "players_with_events": 4154,
+    "sd_of_within_player_rating_deviation": 35.805111858795776,
+    "difference_within_minus_between_ci99": [
+     -0.16856912022990087,
+     -0.01787480432328238
+    ]
+   },
+   "movers_first_vs_last_month": {
+    "<= -100": {
+     "players": 232,
+     "mean_rating_change": -180.47129303054095,
+     "O_over_E_first": 0.6531692648117517,
+     "O_over_E_last": 0.6318982451182699,
+     "log_change": -0.03310793010655063,
+     "ci99": [
+      -0.29521984791899253,
+      0.20712574047351903
+     ]
+    },
+    "-100 to -25": {
+     "players": 1215,
+     "mean_rating_change": -50.194385205403464,
+     "O_over_E_first": 0.9895453519192108,
+     "O_over_E_last": 0.8760686717529687,
+     "log_change": -0.12180111688385055,
+     "ci99": [
+      -0.1953655904794354,
+      -0.035131450398888424
+     ]
+    },
+    "-25 to +25": {
+     "players": 1902,
+     "mean_rating_change": -0.387761031366081,
+     "O_over_E_first": 1.0418685611192502,
+     "O_over_E_last": 0.8440788614448993,
+     "log_change": -0.21052514543461218,
+     "ci99": [
+      -0.2691084078698344,
+      -0.14962867983759823
+     ]
+    },
+    "+25 to +100": {
+     "players": 1384,
+     "mean_rating_change": 52.592057977739074,
+     "O_over_E_first": 0.9255066909404507,
+     "O_over_E_last": 0.774363843178577,
+     "log_change": -0.17829951676665337,
+     "ci99": [
+      -0.2553380680127048,
+      -0.10488380305842512
+     ]
+    },
+    ">= +100": {
+     "players": 333,
+     "mean_rating_change": 155.2993954706476,
+     "O_over_E_first": 0.765369407983288,
+     "O_over_E_last": 0.7193295571784449,
+     "log_change": -0.062038995911195466,
+     "ci99": [
+      -0.32329331215528706,
+      0.2186690812880208
+     ]
+    }
+   },
+   "starters_among_non_resigners": {
+    "-100 to -25": {
+     "players": 100,
+     "share_resigning_in_last_month": 0.39
+    },
+    "-25 to +25": {
+     "players": 148,
+     "share_resigning_in_last_month": 0.3918918918918919
+    },
+    "+25 to +100": {
+     "players": 143,
+     "share_resigning_in_last_month": 0.3006993006993007
+    },
+    ">= +100": {
+     "players": 52,
+     "share_resigning_in_last_month": 0.5
+    }
+   }
+  }
+ }
+}

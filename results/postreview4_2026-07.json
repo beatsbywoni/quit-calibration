@@ -1,0 +1,2182 @@
+{
+ "note": "Third set of post-review sensitivity analyses (deviations log D12). Exploratory, not preregistered; the registered tests are not altered.",
+ "dir": "03_work/chess_2026-07",
+ "boot": 500,
+ "speeds": {
+  "bullet": {
+   "n_positions": 4583114,
+   "registered_event": {
+    "K1_ratio_V0.05": {
+     "est": 1.8397926373459939,
+     "ci99": [
+      1.7197259603064325,
+      1.973008575458463
+     ]
+    },
+    "K1_ratio_V0.40": {
+     "est": 1.9917500578952863,
+     "ci99": [
+      1.8520980232452908,
+      2.1354136250117386
+     ]
+    },
+    "K2_slope_top_minus_bottom": {
+     "est": 0.04136703262329988,
+     "ci99": [
+      0.002080897568134811,
+      0.07920383226085213
+     ]
+    },
+    "K4_share_bottom_minus_top": {
+     "est": 0.08477028233965064,
+     "ci99": [
+      0.07039501069311234,
+      0.10321348508647436
+     ]
+    },
+    "raw_ratio_decile_1": {
+     "est": 2.3235437476804304,
+     "ci99": [
+      2.0518764284777045,
+      2.638533631933166
+     ]
+    },
+    "raw_ratio_decile_4": {
+     "est": 2.052666658010226,
+     "ci99": [
+      1.7571015858751622,
+      2.359521992883019
+     ]
+    },
+    "raw_ratio_decile_7": {
+     "est": 1.1955222836133412,
+     "ci99": [
+      0.9754454184286944,
+      1.4348691054378282
+     ]
+    },
+    "raw_ratio_decile_10": {
+     "est": 0.359862338603991,
+     "ci99": [
+      0.12214892470008663,
+      0.6781149785329634
+     ]
+    }
+   },
+   "A_abandonment": {
+    "def1_share25": {
+     "abandonment_events": 2306,
+     "resignation_events": 37920,
+     "by_band": {
+      "<1200": {
+       "lost_player_games_with_at_risk_position": 22157,
+       "share_resigned": 0.14158053888161753,
+       "share_mated": 0.3071264160310511,
+       "share_lost_on_time": 0.5512930450873313,
+       "share_abandoned": 0.013314076815453355,
+       "share_resigned_or_abandoned": 0.15489461569707091,
+       "time_losses_with_final_position_at_risk": 7824,
+       "of_these_abandoned": 0.037704498977505115
+      },
+      "1200-1599": {
+       "lost_player_games_with_at_risk_position": 43801,
+       "share_resigned": 0.21045181616858064,
+       "share_mated": 0.32597429282436474,
+       "share_lost_on_time": 0.46357389100705465,
+       "share_abandoned": 0.015250793360882172,
+       "share_resigned_or_abandoned": 0.2257026095294628,
+       "time_losses_with_final_position_at_risk": 12965,
+       "of_these_abandoned": 0.05152333204782106
+      },
+      "1600-1999": {
+       "lost_player_games_with_at_risk_position": 49813,
+       "share_resigned": 0.2666372232148234,
+       "share_mated": 0.3360167024672274,
+       "share_lost_on_time": 0.3973460743179491,
+       "share_abandoned": 0.01581916367213378,
+       "share_resigned_or_abandoned": 0.28245638688695723,
+       "time_losses_with_final_position_at_risk": 12829,
+       "of_these_abandoned": 0.06142333775040923
+      },
+      "2000+": {
+       "lost_player_games_with_at_risk_position": 39763,
+       "share_resigned": 0.32756582752810404,
+       "share_mated": 0.31255186982873523,
+       "share_lost_on_time": 0.35988230264316073,
+       "share_abandoned": 0.013957699368759902,
+       "share_resigned_or_abandoned": 0.34152352689686394,
+       "time_losses_with_final_position_at_risk": 9474,
+       "of_these_abandoned": 0.05858138062064598
+      }
+     },
+     "broad_event_registered_VU": {
+      "K1_ratio_V0.05": {
+       "est": 1.7897511097923193,
+       "ci99": [
+        1.6546386321092907,
+        1.9212149492160444
+       ]
+      },
+      "K1_ratio_V0.40": {
+       "est": 1.8654354665472173,
+       "ci99": [
+        1.728608736119555,
+        2.016419167878362
+       ]
+      },
+      "K2_slope_top_minus_bottom": {
+       "est": 0.020136480792710576,
+       "ci99": [
+        -0.020776047576114093,
+        0.05543295448554868
+       ]
+      },
+      "K4_share_bottom_minus_top": {
+       "est": 0.09483806597035735,
+       "ci99": [
+        0.08149803043027226,
+        0.11282199446210989
+       ]
+      },
+      "raw_ratio_decile_1": {
+       "est": 2.29311465080917,
+       "ci99": [
+        2.01144504406367,
+        2.6006334144347276
+       ]
+      },
+      "raw_ratio_decile_4": {
+       "est": 1.9858350321802136,
+       "ci99": [
+        1.7226091284957172,
+        2.274154049969881
+       ]
+      },
+      "raw_ratio_decile_7": {
+       "est": 1.133432408046282,
+       "ci99": [
+        0.9481908839133596,
+        1.3655629666365192
+       ]
+      },
+      "raw_ratio_decile_10": {
+       "est": 0.3944736043722272,
+       "ci99": [
+        0.1478596353912484,
+        0.6977216537169358
+       ]
+      }
+     },
+     "broad_event_refitted_VU": {
+      "K1_ratio_V0.05": {
+       "est": 1.8080982016617575,
+       "ci99": [
+        1.6698620584082366,
+        1.9376443300582167
+       ]
+      },
+      "K1_ratio_V0.40": {
+       "est": 1.882897945969831,
+       "ci99": [
+        1.7505542266569125,
+        2.0136947987044143
+       ]
+      },
+      "K2_slope_top_minus_bottom": {
+       "est": 0.01964422638674812,
+       "ci99": [
+        -0.01581451040316855,
+        0.053305565592049325
+       ]
+      },
+      "K4_share_bottom_minus_top": {
+       "est": 0.10144238993887661,
+       "ci99": [
+        0.08639719451279142,
+        0.11948921529653377
+       ]
+      },
+      "raw_ratio_decile_1": {
+       "est": 2.345021494557761,
+       "ci99": [
+        2.083246881155083,
+        2.5957348310472956
+       ]
+      },
+      "raw_ratio_decile_4": {
+       "est": 1.8734561375605518,
+       "ci99": [
+        1.6352049835442617,
+        2.140375566070388
+       ]
+      },
+      "raw_ratio_decile_7": {
+       "est": 1.0807137026239066,
+       "ci99": [
+        0.931722235755682,
+        1.2406097360780886
+       ]
+      },
+      "raw_ratio_decile_10": {
+       "est": 0.29346926397193196,
+       "ci99": [
+        0.10256941835245087,
+        0.5256686201373071
+       ]
+      }
+     },
+     "players_without_event_100plus": {
+      "<1200": {
+       "players": 1237,
+       "share_without_event": 0.7526273241713823,
+       "ci99": [
+        0.717738017871649,
+        0.7813002544168153
+       ]
+      },
+      "1200-1599": {
+       "players": 2535,
+       "share_without_event": 0.6469428007889546,
+       "ci99": [
+        0.6255496118012422,
+        0.6680382350883978
+       ]
+      },
+      "1600-1999": {
+       "players": 2902,
+       "share_without_event": 0.5472088215024121,
+       "ci99": [
+        0.5231028116206594,
+        0.5703836605631598
+       ]
+      },
+      "2000+": {
+       "players": 2354,
+       "share_without_event": 0.43457943925233644,
+       "ci99": [
+        0.4153033204659277,
+        0.45611702513150515
+       ]
+      },
+      "bottom_minus_top": {
+       "d": 0.3180478849190459,
+       "ci99": [
+        0.2795060859723414,
+        0.3531985561225044
+       ]
+      }
+     }
+    },
+    "def2_share50": {
+     "abandonment_events": 1032,
+     "resignation_events": 37920,
+     "by_band": {
+      "<1200": {
+       "lost_player_games_with_at_risk_position": 22157,
+       "share_resigned": 0.14158053888161753,
+       "share_mated": 0.3071264160310511,
+       "share_lost_on_time": 0.5512930450873313,
+       "share_abandoned": 0.005912352755336914,
+       "share_resigned_or_abandoned": 0.14749289163695445,
+       "time_losses_with_final_position_at_risk": 7824,
+       "of_these_abandoned": 0.016743353783231083
+      },
+      "1200-1599": {
+       "lost_player_games_with_at_risk_position": 43801,
+       "share_resigned": 0.21045181616858064,
+       "share_mated": 0.32597429282436474,
+       "share_lost_on_time": 0.46357389100705465,
+       "share_abandoned": 0.006620853405173398,
+       "share_resigned_or_abandoned": 0.217072669573754,
+       "time_losses_with_final_position_at_risk": 12965,
+       "of_these_abandoned": 0.02236791361357501
+      },
+      "1600-1999": {
+       "lost_player_games_with_at_risk_position": 49813,
+       "share_resigned": 0.2666372232148234,
+       "share_mated": 0.3360167024672274,
+       "share_lost_on_time": 0.3973460743179491,
+       "share_abandoned": 0.007166803846385482,
+       "share_resigned_or_abandoned": 0.27380402706120893,
+       "time_losses_with_final_position_at_risk": 12829,
+       "of_these_abandoned": 0.027827578143269156
+      },
+      "2000+": {
+       "lost_player_games_with_at_risk_position": 39763,
+       "share_resigned": 0.32756582752810404,
+       "share_mated": 0.31255186982873523,
+       "share_lost_on_time": 0.35988230264316073,
+       "share_abandoned": 0.006387847999396424,
+       "share_resigned_or_abandoned": 0.33395367552750044,
+       "time_losses_with_final_position_at_risk": 9474,
+       "of_these_abandoned": 0.026810217437196537
+      }
+     },
+     "broad_event_registered_VU": {
+      "K1_ratio_V0.05": {
+       "est": 1.82327292718158,
+       "ci99": [
+        1.6568487764798114,
+        1.9759016785320929
+       ]
+      },
+      "K1_ratio_V0.40": {
+       "est": 1.9359924428760202,
+       "ci99": [
+        1.7609937402473168,
+        2.080649249315328
+       ]
+      },
+      "K2_slope_top_minus_bottom": {
+       "est": 0.030525065378071536,
+       "ci99": [
+        -0.0030758043235281367,
+        0.06439172077445231
+       ]
+      },
+      "K4_share_bottom_minus_top": {
+       "est": 0.09178967806712529,
+       "ci99": [
+        0.07658777943315513,
+        0.10504582778217443
+       ]
+      },
+      "raw_ratio_decile_1": {
+       "est": 2.315418607690173,
+       "ci99": [
+        2.0653566806675725,
+        2.642871337815767
+       ]
+      },
+      "raw_ratio_decile_4": {
+       "est": 2.0555386971184717,
+       "ci99": [
+        1.7646852595842022,
+        2.3888493507394672
+       ]
+      },
+      "raw_ratio_decile_7": {
+       "est": 1.1710575765862332,
+       "ci99": [
+        0.963677708269156,
+        1.4222885858114127
+       ]
+      },
+      "raw_ratio_decile_10": {
+       "est": 0.4020941171839635,
+       "ci99": [
+        0.16996936766625723,
+        0.7197315932660325
+       ]
+      }
+     },
+     "broad_event_refitted_VU": {
+      "K1_ratio_V0.05": {
+       "est": 1.8421209632990971,
+       "ci99": [
+        1.673937378983874,
+        1.9889142908035435
+       ]
+      },
+      "K1_ratio_V0.40": {
+       "est": 1.9274112597395658,
+       "ci99": [
+        1.7828728526767479,
+        2.094673353902551
+       ]
+      },
+      "K2_slope_top_minus_bottom": {
+       "est": 0.02223829239715991,
+       "ci99": [
+        -0.01291192369808362,
+        0.05598158606664246
+       ]
+      },
+      "K4_share_bottom_minus_top": {
+       "est": 0.09332844139084126,
+       "ci99": [
+        0.07913808542441497,
+        0.10807927998449071
+       ]
+      },
+      "raw_ratio_decile_1": {
+       "est": 2.4144318480404174,
+       "ci99": [
+        2.1315748381202106,
+        2.756280842903222
+       ]
+      },
+      "raw_ratio_decile_4": {
+       "est": 2.0442599741211307,
+       "ci99": [
+        1.710220376854795,
+        2.4842005114989005
+       ]
+      },
+      "raw_ratio_decile_7": {
+       "est": 1.1893335197060804,
+       "ci99": [
+        1.0221171281266765,
+        1.4188886095613316
+       ]
+      },
+      "raw_ratio_decile_10": {
+       "est": 0.36518057109045937,
+       "ci99": [
+        0.14317431306890047,
+        0.8137686385688575
+       ]
+      }
+     },
+     "players_without_event_100plus": {
+      "<1200": {
+       "players": 1237,
+       "share_without_event": 0.7631366208569119,
+       "ci99": [
+        0.7235440258955789,
+        0.7963627000071385
+       ]
+      },
+      "1200-1599": {
+       "players": 2535,
+       "share_without_event": 0.6635108481262327,
+       "ci99": [
+        0.6423332476921394,
+        0.684452194848328
+       ]
+      },
+      "1600-1999": {
+       "players": 2902,
+       "share_without_event": 0.562026188835286,
+       "ci99": [
+        0.5391037901163875,
+        0.5837655275950866
+       ]
+      },
+      "2000+": {
+       "players": 2354,
+       "share_without_event": 0.4468988954970263,
+       "ci99": [
+        0.42844898634254985,
+        0.4676232205645844
+       ]
+      },
+      "bottom_minus_top": {
+       "d": 0.3162377253598856,
+       "ci99": [
+        0.27148450970790133,
+        0.35231022016653024
+       ]
+      }
+     }
+    }
+   },
+   "players_without_resignation_100plus": {
+    "<1200": {
+     "players": 1237,
+     "share_without_event": 0.7687954729183508,
+     "ci99": [
+      0.736379924559933,
+      0.7968373888236281
+     ]
+    },
+    "1200-1599": {
+     "players": 2535,
+     "share_without_event": 0.672189349112426,
+     "ci99": [
+      0.6528301723944779,
+      0.6940266814586609
+     ]
+    },
+    "1600-1999": {
+     "players": 2902,
+     "share_without_event": 0.5720192970365265,
+     "ci99": [
+      0.5486437781323598,
+      0.5926059663396347
+     ]
+    },
+    "2000+": {
+     "players": 2354,
+     "share_without_event": 0.45454545454545453,
+     "ci99": [
+      0.4342823923186442,
+      0.4761058460057712
+     ]
+    },
+    "bottom_minus_top": {
+     "d": 0.3142500183728963,
+     "ci99": [
+      0.27333685022013704,
+      0.34873574303583404
+     ]
+    }
+   },
+   "B_same_value_same_state": {
+    "V_0.03_0.07": {
+     "composition_by_band": {
+      "<1200": {
+       "positions": 44206,
+       "hazard": 0.011197574989820387,
+       "mean_evaluation_pawns": -11.375641541872143,
+       "share_forced_mate": 0.3157037506220875,
+       "mean_own_clock_share": 0.33621588349342346,
+       "mean_opponent_clock_share": 0.6437842845916748,
+       "share_opponent_clock_below_10pct": 0.023933402705515087,
+       "share_own_clock_below_10pct": 0.3778898792019183,
+       "mean_rating_difference": -74.03816224041985,
+       "mean_ply": 52.588132832647155,
+       "share_player_to_move": 0.5052255349952495
+      },
+      "1200-1599": {
+       "positions": 93851,
+       "hazard": 0.01634505759128832,
+       "mean_evaluation_pawns": -11.46388956963698,
+       "share_forced_mate": 0.3227669390842932,
+       "mean_own_clock_share": 0.3457055985927582,
+       "mean_opponent_clock_share": 0.5392886996269226,
+       "share_opponent_clock_below_10pct": 0.04723444609007896,
+       "share_own_clock_below_10pct": 0.31664020628442957,
+       "mean_rating_difference": -24.08820364194308,
+       "mean_ply": 58.6724382265506,
+       "share_player_to_move": 0.48697403330811606
+      },
+      "1600-1999": {
+       "positions": 114441,
+       "hazard": 0.020988981221764926,
+       "mean_evaluation_pawns": -11.550763362780822,
+       "share_forced_mate": 0.326692356760252,
+       "mean_own_clock_share": 0.3613876402378082,
+       "mean_opponent_clock_share": 0.527330756187439,
+       "share_opponent_clock_below_10pct": 0.056553158396029396,
+       "share_own_clock_below_10pct": 0.2719742050488898,
+       "mean_rating_difference": 14.116977307084,
+       "mean_ply": 61.413977508060924,
+       "share_player_to_move": 0.4866088202654643
+      },
+      "2000+": {
+       "positions": 99527,
+       "hazard": 0.02290835652636973,
+       "mean_evaluation_pawns": -10.964396997799593,
+       "share_forced_mate": 0.3030534427843701,
+       "mean_own_clock_share": 0.3772091269493103,
+       "mean_opponent_clock_share": 0.5336835384368896,
+       "share_opponent_clock_below_10pct": 0.07883287952013021,
+       "share_own_clock_below_10pct": 0.2738352406884564,
+       "mean_rating_difference": 71.39974077386036,
+       "mean_ply": 66.54442513086902,
+       "share_player_to_move": 0.4786238910044511
+      }
+     },
+     "raw_ratio_top_vs_bottom": 2.045831936575152,
+     "within_cell_ratio_top_vs_bottom": {
+      "est": 2.4915796520703606,
+      "ci99": [
+       2.1808438206081417,
+       2.853287535206441
+      ]
+     },
+     "cells_with_both_bands": 137,
+     "cells": "evaluation (5 bins) x opponent clock share (4) x own clock share (4) x side to move x forced mate"
+    },
+    "V_0.30_0.50": {
+     "composition_by_band": {
+      "<1200": {
+       "positions": 177626,
+       "hazard": 0.002820533030074426,
+       "mean_evaluation_pawns": -6.808828043191875,
+       "share_forced_mate": 0.07424025761994303,
+       "mean_own_clock_share": 0.7685670256614685,
+       "mean_opponent_clock_share": 0.7048302292823792,
+       "share_opponent_clock_below_10pct": 0.062001058403612086,
+       "share_own_clock_below_10pct": 0.04175627441928546,
+       "mean_rating_difference": -36.124615765709976,
+       "mean_ply": 35.295587357706644,
+       "share_player_to_move": 0.4428124261087904
+      },
+      "1200-1599": {
+       "positions": 350661,
+       "hazard": 0.00360747274433142,
+       "mean_evaluation_pawns": -5.88555393955986,
+       "share_forced_mate": 0.043569145128771095,
+       "mean_own_clock_share": 0.7240535616874695,
+       "mean_opponent_clock_share": 0.6644626259803772,
+       "share_opponent_clock_below_10pct": 0.05758838308223612,
+       "share_own_clock_below_10pct": 0.03632568206900682,
+       "mean_rating_difference": -21.19541950772969,
+       "mean_ply": 38.69798466325026,
+       "share_player_to_move": 0.4403398153772447
+      },
+      "1600-1999": {
+       "positions": 368988,
+       "hazard": 0.0035773521090116753,
+       "mean_evaluation_pawns": -5.4173296421563855,
+       "share_forced_mate": 0.031784231465521916,
+       "mean_own_clock_share": 0.7833893895149231,
+       "mean_opponent_clock_share": 0.6999814510345459,
+       "share_opponent_clock_below_10pct": 0.06518911184103549,
+       "share_own_clock_below_10pct": 0.03514748447103971,
+       "mean_rating_difference": -6.8531984779992845,
+       "mean_ply": 42.10697366852038,
+       "share_player_to_move": 0.4323690743330406
+      },
+      "2000+": {
+       "positions": 256288,
+       "hazard": 0.003519478087151954,
+       "mean_evaluation_pawns": -5.366415633974279,
+       "share_forced_mate": 0.035503027843675865,
+       "mean_own_clock_share": 0.7472826242446899,
+       "mean_opponent_clock_share": 0.6551707983016968,
+       "share_opponent_clock_below_10pct": 0.09684027344237732,
+       "share_own_clock_below_10pct": 0.05624531776751155,
+       "mean_rating_difference": 24.776544356349106,
+       "mean_ply": 49.47505150455737,
+       "share_player_to_move": 0.43364886377824946
+      }
+     },
+     "raw_ratio_top_vs_bottom": 1.2478060173821417,
+     "within_cell_ratio_top_vs_bottom": {
+      "est": 1.4932145467531746,
+      "ci99": [
+       1.2678284561826803,
+       1.7269773708201552
+      ]
+     },
+     "cells_with_both_bands": 152,
+     "cells": "evaluation (5 bins) x opponent clock share (4) x own clock share (4) x side to move x forced mate"
+    }
+   },
+   "C_reweighted_to_all_games": {
+    "profile": {
+     "K1_ratio_V0.05": {
+      "est": 1.185309355442017,
+      "ci99": [
+       1.0992233404248204,
+       1.2867019671401532
+      ]
+     },
+     "K1_ratio_V0.40": {
+      "est": 1.0735311512579913,
+      "ci99": [
+       0.9869782113535052,
+       1.1592946789556198
+      ]
+     },
+     "K2_slope_top_minus_bottom": {
+      "est": -0.05633240080926594,
+      "ci99": [
+       -0.10128277161469243,
+       -0.011474546494726963
+      ]
+     },
+     "K4_share_bottom_minus_top": {
+      "est": 0.12458895777096476,
+      "ci99": [
+       0.10530806894170741,
+       0.14823795851302132
+      ]
+     },
+     "raw_ratio_decile_1": {
+      "est": 1.6183210882282273,
+      "ci99": [
+       1.4301652807301402,
+       1.8503647837592416
+      ]
+     },
+     "raw_ratio_decile_4": {
+      "est": 1.2240086156057313,
+      "ci99": [
+       1.0266687681890794,
+       1.4293001889227335
+      ]
+     },
+     "raw_ratio_decile_7": {
+      "est": 0.6276412241496602,
+      "ci99": [
+       0.5101107594393024,
+       0.8068595166953978
+      ]
+     },
+     "raw_ratio_decile_10": {
+      "est": 0.2130906968723739,
+      "ci99": [
+       0.07377967833855177,
+       0.4389579628619386
+      ]
+     }
+    },
+    "weights": {
+     "share_positions_matched_to_a_cell": 1.0,
+     "median": 15.363323782234957,
+     "p01_p99": [
+      6.644216290212183,
+      43.487608426270135
+     ],
+     "capped_at_p99": 43.487608426270135,
+     "mean_weight_by_band": {
+      "<1200": 9.814576417117813,
+      "1200-1599": 14.21874063381328,
+      "1600-1999": 19.50791492545121,
+      "2000+": 22.805067863769313
+     },
+     "mean_weight_by_ending": {
+      "mate": 14.823834191737545,
+      "time": 18.37188404913383,
+      "resign": 16.30876028514153,
+      "draw": 29.31409828903286
+     }
+    }
+   }
+  },
+  "blitz": {
+   "n_positions": 9903744,
+   "registered_event": {
+    "K1_ratio_V0.05": {
+     "est": 1.713470359603214,
+     "ci99": [
+      1.6597213535930646,
+      1.7685051112351002
+     ]
+    },
+    "K1_ratio_V0.40": {
+     "est": 1.9749501877613798,
+     "ci99": [
+      1.9288959648279265,
+      2.037247074834833
+     ]
+    },
+    "K2_slope_top_minus_bottom": {
+     "est": 0.07335664501336137,
+     "ci99": [
+      0.05034287792240902,
+      0.09557021419347995
+     ]
+    },
+    "K4_share_bottom_minus_top": {
+     "est": 0.003978993216146115,
+     "ci99": [
+      -0.005441958674394216,
+      0.013870478151187908
+     ]
+    },
+    "raw_ratio_decile_1": {
+     "est": 2.0617407658119116,
+     "ci99": [
+      1.9462434154560229,
+      2.1702779525383797
+     ]
+    },
+    "raw_ratio_decile_4": {
+     "est": 1.7999129957155302,
+     "ci99": [
+      1.7105600161265138,
+      1.883298086714792
+     ]
+    },
+    "raw_ratio_decile_7": {
+     "est": 1.9336599196776683,
+     "ci99": [
+      1.7784594304452404,
+      2.1649966400554184
+     ]
+    },
+    "raw_ratio_decile_10": {
+     "est": 1.323371020126706,
+     "ci99": [
+      1.11314750804247,
+      1.5998410317529763
+     ]
+    }
+   },
+   "A_abandonment": {
+    "def1_share25": {
+     "abandonment_events": 5854,
+     "resignation_events": 187043,
+     "by_band": {
+      "<1200": {
+       "lost_player_games_with_at_risk_position": 59674,
+       "share_resigned": 0.3863659215068539,
+       "share_mated": 0.42815966752689616,
+       "share_lost_on_time": 0.18547441096624995,
+       "share_abandoned": 0.021902336025739853,
+       "share_resigned_or_abandoned": 0.40826825753259377,
+       "time_losses_with_final_position_at_risk": 7381,
+       "of_these_abandoned": 0.17707627692724562
+      },
+      "1200-1599": {
+       "lost_player_games_with_at_risk_position": 108911,
+       "share_resigned": 0.5032549512905032,
+       "share_mated": 0.3337220299143337,
+       "share_lost_on_time": 0.163023018795163,
+       "share_abandoned": 0.01908898091101909,
+       "share_resigned_or_abandoned": 0.5223439322015223,
+       "time_losses_with_final_position_at_risk": 12492,
+       "of_these_abandoned": 0.16642651296829972
+      },
+      "1600-1999": {
+       "lost_player_games_with_at_risk_position": 116677,
+       "share_resigned": 0.5569649545325985,
+       "share_mated": 0.26671923343932397,
+       "share_lost_on_time": 0.1763158120280775,
+       "share_abandoned": 0.015084378240784388,
+       "share_resigned_or_abandoned": 0.5720493327733829,
+       "time_losses_with_final_position_at_risk": 14718,
+       "of_these_abandoned": 0.11958146487294469
+      },
+      "2000+": {
+       "lost_player_games_with_at_risk_position": 77615,
+       "share_resigned": 0.613811763190105,
+       "share_mated": 0.1883012304322618,
+       "share_lost_on_time": 0.19788700637763318,
+       "share_abandoned": 0.009121948077046962,
+       "share_resigned_or_abandoned": 0.6229337112671519,
+       "time_losses_with_final_position_at_risk": 11152,
+       "of_these_abandoned": 0.06348637015781923
+      }
+     },
+     "broad_event_registered_VU": {
+      "K1_ratio_V0.05": {
+       "est": 1.650894364875415,
+       "ci99": [
+        1.6040224521163708,
+        1.7037445087315928
+       ]
+      },
+      "K1_ratio_V0.40": {
+       "est": 1.8851268160490537,
+       "ci99": [
+        1.8307171974304222,
+        1.9402746701804243
+       ]
+      },
+      "K2_slope_top_minus_bottom": {
+       "est": 0.06842077569165439,
+       "ci99": [
+        0.04720372247906672,
+        0.08890196585278129
+       ]
+      },
+      "K4_share_bottom_minus_top": {
+       "est": 0.007282729689108258,
+       "ci99": [
+        -0.002001339900080189,
+        0.01668584733901668
+       ]
+      },
+      "raw_ratio_decile_1": {
+       "est": 1.9734331237550473,
+       "ci99": [
+        1.8833849586183513,
+        2.0679161089432845
+       ]
+      },
+      "raw_ratio_decile_4": {
+       "est": 1.739072140702697,
+       "ci99": [
+        1.6553773820244178,
+        1.8327733980805232
+       ]
+      },
+      "raw_ratio_decile_7": {
+       "est": 1.828296543337758,
+       "ci99": [
+        1.668838829920168,
+        2.009917447733499
+       ]
+      },
+      "raw_ratio_decile_10": {
+       "est": 1.2137744225171674,
+       "ci99": [
+        1.0447376480845891,
+        1.4300899533910383
+       ]
+      }
+     },
+     "broad_event_refitted_VU": {
+      "K1_ratio_V0.05": {
+       "est": 1.6649838839125393,
+       "ci99": [
+        1.6143065926859634,
+        1.720026996798915
+       ]
+      },
+      "K1_ratio_V0.40": {
+       "est": 1.85151144937698,
+       "ci99": [
+        1.789870690408113,
+        1.9077158351693912
+       ]
+      },
+      "K2_slope_top_minus_bottom": {
+       "est": 0.0534810745976001,
+       "ci99": [
+        0.033511264270417535,
+        0.07707651729693976
+       ]
+      },
+      "K4_share_bottom_minus_top": {
+       "est": 0.007421346429922815,
+       "ci99": [
+        -0.0015509994904018992,
+        0.01674071020810457
+       ]
+      },
+      "raw_ratio_decile_1": {
+       "est": 2.0586124459413773,
+       "ci99": [
+        1.9538066648305092,
+        2.1644697989689576
+       ]
+      },
+      "raw_ratio_decile_4": {
+       "est": 1.7354742508140757,
+       "ci99": [
+        1.650108144540413,
+        1.8280145913365193
+       ]
+      },
+      "raw_ratio_decile_7": {
+       "est": 1.8477838470497632,
+       "ci99": [
+        1.6961787668267152,
+        2.030411407432708
+       ]
+      },
+      "raw_ratio_decile_10": {
+       "est": 1.2498587861156552,
+       "ci99": [
+        1.0912078431203245,
+        1.4237606179526727
+       ]
+      }
+     },
+     "players_without_event_100plus": {
+      "<1200": {
+       "players": 3380,
+       "share_without_event": 0.44733727810650886,
+       "ci99": [
+        0.42842342725400157,
+        0.46893908410138246
+       ]
+      },
+      "1200-1599": {
+       "players": 5755,
+       "share_without_event": 0.305125977410947,
+       "ci99": [
+        0.2926337865835314,
+        0.3178025248547617
+       ]
+      },
+      "1600-1999": {
+       "players": 5932,
+       "share_without_event": 0.21797033041132838,
+       "ci99": [
+        0.2036280215646822,
+        0.231466223708561
+       ]
+      },
+      "2000+": {
+       "players": 4876,
+       "share_without_event": 0.12694831829368336,
+       "ci99": [
+        0.11352071744718732,
+        0.1399858798757264
+       ]
+      },
+      "bottom_minus_top": {
+       "d": 0.3203889598128255,
+       "ci99": [
+        0.2950258400177618,
+        0.3482323505213191
+       ]
+      }
+     }
+    },
+    "def2_share50": {
+     "abandonment_events": 3433,
+     "resignation_events": 187043,
+     "by_band": {
+      "<1200": {
+       "lost_player_games_with_at_risk_position": 59674,
+       "share_resigned": 0.3863659215068539,
+       "share_mated": 0.42815966752689616,
+       "share_lost_on_time": 0.18547441096624995,
+       "share_abandoned": 0.013523477561417032,
+       "share_resigned_or_abandoned": 0.3998893990682709,
+       "time_losses_with_final_position_at_risk": 7381,
+       "of_these_abandoned": 0.1093347784853001
+      },
+      "1200-1599": {
+       "lost_player_games_with_at_risk_position": 108911,
+       "share_resigned": 0.5032549512905032,
+       "share_mated": 0.3337220299143337,
+       "share_lost_on_time": 0.163023018795163,
+       "share_abandoned": 0.011862897228011864,
+       "share_resigned_or_abandoned": 0.5151178485185152,
+       "time_losses_with_final_position_at_risk": 12492,
+       "of_these_abandoned": 0.10342619276336855
+      },
+      "1600-1999": {
+       "lost_player_games_with_at_risk_position": 116677,
+       "share_resigned": 0.5569649545325985,
+       "share_mated": 0.26671923343932397,
+       "share_lost_on_time": 0.1763158120280775,
+       "share_abandoned": 0.008519245438261182,
+       "share_resigned_or_abandoned": 0.5654841999708597,
+       "time_losses_with_final_position_at_risk": 14718,
+       "of_these_abandoned": 0.06753635004756081
+      },
+      "2000+": {
+       "lost_player_games_with_at_risk_position": 77615,
+       "share_resigned": 0.613811763190105,
+       "share_mated": 0.1883012304322618,
+       "share_lost_on_time": 0.19788700637763318,
+       "share_abandoned": 0.004380596534175095,
+       "share_resigned_or_abandoned": 0.6181923597242801,
+       "time_losses_with_final_position_at_risk": 11152,
+       "of_these_abandoned": 0.03048780487804878
+      }
+     },
+     "broad_event_registered_VU": {
+      "K1_ratio_V0.05": {
+       "est": 1.672340944777447,
+       "ci99": [
+        1.620518285986858,
+        1.723253977163429
+       ]
+      },
+      "K1_ratio_V0.40": {
+       "est": 1.9101389110572247,
+       "ci99": [
+        1.8459823276451421,
+        1.9701165272851486
+       ]
+      },
+      "K2_slope_top_minus_bottom": {
+       "est": 0.06847835778793121,
+       "ci99": [
+        0.04557680345163712,
+        0.0895660235337748
+       ]
+      },
+      "K4_share_bottom_minus_top": {
+       "est": 0.0066218360090920525,
+       "ci99": [
+        -0.0026658110688916156,
+        0.0156285109657984
+       ]
+      },
+      "raw_ratio_decile_1": {
+       "est": 2.007773691164376,
+       "ci99": [
+        1.908248193578711,
+        2.109733603360775
+       ]
+      },
+      "raw_ratio_decile_4": {
+       "est": 1.754145144448054,
+       "ci99": [
+        1.668216790572906,
+        1.8446928833463052
+       ]
+      },
+      "raw_ratio_decile_7": {
+       "est": 1.8604453198821036,
+       "ci99": [
+        1.7120396460013902,
+        2.046473681274163
+       ]
+      },
+      "raw_ratio_decile_10": {
+       "est": 1.2629998454601878,
+       "ci99": [
+        1.052345839726937,
+        1.5062964150029863
+       ]
+      }
+     },
+     "broad_event_refitted_VU": {
+      "K1_ratio_V0.05": {
+       "est": 1.6806869056275495,
+       "ci99": [
+        1.6291140349922775,
+        1.740359394086229
+       ]
+      },
+      "K1_ratio_V0.40": {
+       "est": 1.8862919315348692,
+       "ci99": [
+        1.825084964749307,
+        1.9420903565770682
+       ]
+      },
+      "K2_slope_top_minus_bottom": {
+       "est": 0.0585802440720653,
+       "ci99": [
+        0.03171809023774263,
+        0.08084540759357263
+       ]
+      },
+      "K4_share_bottom_minus_top": {
+       "est": 0.006781423030651879,
+       "ci99": [
+        -0.0027648271582818356,
+        0.01634506689706549
+       ]
+      },
+      "raw_ratio_decile_1": {
+       "est": 2.111604503484653,
+       "ci99": [
+        2.006180488792427,
+        2.221149242228324
+       ]
+      },
+      "raw_ratio_decile_4": {
+       "est": 1.8078000947057877,
+       "ci99": [
+        1.7094966142297665,
+        1.9378218753151624
+       ]
+      },
+      "raw_ratio_decile_7": {
+       "est": 1.8877785780002792,
+       "ci99": [
+        1.7456064278416157,
+        2.051281982435539
+       ]
+      },
+      "raw_ratio_decile_10": {
+       "est": 1.194883212952694,
+       "ci99": [
+        1.023695433119059,
+        1.4182767633463262
+       ]
+      }
+     },
+     "players_without_event_100plus": {
+      "<1200": {
+       "players": 3380,
+       "share_without_event": 0.45532544378698225,
+       "ci99": [
+        0.4327851988035904,
+        0.47448430325405744
+       ]
+      },
+      "1200-1599": {
+       "players": 5755,
+       "share_without_event": 0.31277150304083406,
+       "ci99": [
+        0.30050693391739974,
+        0.3268551061809764
+       ]
+      },
+      "1600-1999": {
+       "players": 5932,
+       "share_without_event": 0.22269049224544843,
+       "ci99": [
+        0.2070524795236919,
+        0.23667620634612999
+       ]
+      },
+      "2000+": {
+       "players": 4876,
+       "share_without_event": 0.12940935192780967,
+       "ci99": [
+        0.11838632918915139,
+        0.14044082299776825
+       ]
+      },
+      "bottom_minus_top": {
+       "d": 0.3259160918591726,
+       "ci99": [
+        0.30093010545088117,
+        0.3483218795437053
+       ]
+      }
+     }
+    }
+   },
+   "players_without_resignation_100plus": {
+    "<1200": {
+     "players": 3380,
+     "share_without_event": 0.46331360946745564,
+     "ci99": [
+      0.44360998637085947,
+      0.4803246563176592
+     ]
+    },
+    "1200-1599": {
+     "players": 5755,
+     "share_without_event": 0.3212858384013901,
+     "ci99": [
+      0.30843812235191903,
+      0.33486930864222064
+     ]
+    },
+    "1600-1999": {
+     "players": 5932,
+     "share_without_event": 0.22859069453809844,
+     "ci99": [
+      0.21343052872583596,
+      0.24244380355429818
+     ]
+    },
+    "2000+": {
+     "players": 4876,
+     "share_without_event": 0.13166529942575883,
+     "ci99": [
+      0.11996658917988025,
+      0.14301094561992286
+     ]
+    },
+    "bottom_minus_top": {
+     "d": 0.3316483100416968,
+     "ci99": [
+      0.30969553343125444,
+      0.35262038999603235
+     ]
+    }
+   },
+   "B_same_value_same_state": {
+    "V_0.03_0.07": {
+     "composition_by_band": {
+      "<1200": {
+       "positions": 159551,
+       "hazard": 0.028273091362636397,
+       "mean_evaluation_pawns": -15.847340286178087,
+       "share_forced_mate": 0.6108203646482943,
+       "mean_own_clock_share": 0.4068908989429474,
+       "mean_opponent_clock_share": 0.49714162945747375,
+       "share_opponent_clock_below_10pct": 0.034609623255260076,
+       "share_own_clock_below_10pct": 0.200005014070736,
+       "mean_rating_difference": -79.69615358098665,
+       "mean_ply": 66.98755256939788,
+       "share_player_to_move": 0.5156595696673791
+      },
+      "1200-1599": {
+       "positions": 235016,
+       "hazard": 0.042869421656397864,
+       "mean_evaluation_pawns": -15.25620600299554,
+       "share_forced_mate": 0.5646892126493516,
+       "mean_own_clock_share": 0.36960628628730774,
+       "mean_opponent_clock_share": 0.45137566328048706,
+       "share_opponent_clock_below_10pct": 0.07967542635395036,
+       "share_own_clock_below_10pct": 0.25219134016407396,
+       "mean_rating_difference": -26.78191272083603,
+       "mean_ply": 75.61330717908568,
+       "share_player_to_move": 0.5164414337747217
+      },
+      "1600-1999": {
+       "positions": 242238,
+       "hazard": 0.05009536076090457,
+       "mean_evaluation_pawns": -13.913188599641673,
+       "share_forced_mate": 0.4690015604488148,
+       "mean_own_clock_share": 0.3030693233013153,
+       "mean_opponent_clock_share": 0.38847649097442627,
+       "share_opponent_clock_below_10pct": 0.1191637975874966,
+       "share_own_clock_below_10pct": 0.30702036839802177,
+       "mean_rating_difference": 3.684752185866792,
+       "mean_ply": 78.8702309299119,
+       "share_player_to_move": 0.5140605520190886
+      },
+      "2000+": {
+       "positions": 152323,
+       "hazard": 0.05292700380113312,
+       "mean_evaluation_pawns": -12.070045364127544,
+       "share_forced_mate": 0.3578907978440551,
+       "mean_own_clock_share": 0.19152498245239258,
+       "mean_opponent_clock_share": 0.30277755856513977,
+       "share_opponent_clock_below_10pct": 0.2021428149393066,
+       "share_own_clock_below_10pct": 0.46054765202891224,
+       "mean_rating_difference": 13.6019905070147,
+       "mean_ply": 84.39896798251085,
+       "share_player_to_move": 0.512942891093269
+      }
+     },
+     "raw_ratio_top_vs_bottom": 1.871992104516646,
+     "within_cell_ratio_top_vs_bottom": {
+      "est": 3.0862491096803435,
+      "ci99": [
+       2.916283823781469,
+       3.2516206403117427
+      ]
+     },
+     "cells_with_both_bands": 156,
+     "cells": "evaluation (5 bins) x opponent clock share (4) x own clock share (4) x side to move x forced mate"
+    },
+    "V_0.30_0.50": {
+     "composition_by_band": {
+      "<1200": {
+       "positions": 614816,
+       "hazard": 0.005281254879508666,
+       "mean_evaluation_pawns": -5.365564851923177,
+       "share_forced_mate": 0.020918453651173684,
+       "mean_own_clock_share": 0.6392110586166382,
+       "mean_opponent_clock_share": 0.6204367280006409,
+       "share_opponent_clock_below_10pct": 0.05982440274813928,
+       "share_own_clock_below_10pct": 0.02502862645084058,
+       "mean_rating_difference": -23.609486415447872,
+       "mean_ply": 40.25901733201478,
+       "share_player_to_move": 0.44283492947483477
+      },
+      "1200-1599": {
+       "positions": 1048988,
+       "hazard": 0.00760447211979546,
+       "mean_evaluation_pawns": -5.045394875823174,
+       "share_forced_mate": 0.011504421404248667,
+       "mean_own_clock_share": 0.6321976184844971,
+       "mean_opponent_clock_share": 0.6162000894546509,
+       "share_opponent_clock_below_10pct": 0.07190740027531296,
+       "share_own_clock_below_10pct": 0.03367531373094831,
+       "mean_rating_difference": -13.34604780988915,
+       "mean_ply": 46.6548997700641,
+       "share_player_to_move": 0.4508640708949959
+      },
+      "1600-1999": {
+       "positions": 968120,
+       "hazard": 0.008474156096351692,
+       "mean_evaluation_pawns": -4.864587592447217,
+       "share_forced_mate": 0.011385985208445235,
+       "mean_own_clock_share": 0.5915226340293884,
+       "mean_opponent_clock_share": 0.5662766695022583,
+       "share_opponent_clock_below_10pct": 0.10188612981861753,
+       "share_own_clock_below_10pct": 0.04913233896624385,
+       "mean_rating_difference": -6.529446762798,
+       "mean_ply": 51.77146634714705,
+       "share_player_to_move": 0.4440782134446143
+      },
+      "2000+": {
+       "positions": 552298,
+       "hazard": 0.010354917091859829,
+       "mean_evaluation_pawns": -4.854437658655291,
+       "share_forced_mate": 0.01753763366878026,
+       "mean_own_clock_share": 0.4939097762107849,
+       "mean_opponent_clock_share": 0.4549003541469574,
+       "share_opponent_clock_below_10pct": 0.17448189202206055,
+       "share_own_clock_below_10pct": 0.10170596308514607,
+       "mean_rating_difference": 15.719656779492231,
+       "mean_ply": 59.82318241239331,
+       "share_player_to_move": 0.437656844674433
+      }
+     },
+     "raw_ratio_top_vs_bottom": 1.9606925490449314,
+     "within_cell_ratio_top_vs_bottom": {
+      "est": 2.809846451385214,
+      "ci99": [
+       2.636598522542562,
+       2.990182350841593
+      ]
+     },
+     "cells_with_both_bands": 155,
+     "cells": "evaluation (5 bins) x opponent clock share (4) x own clock share (4) x side to move x forced mate"
+    }
+   },
+   "C_reweighted_to_all_games": {
+    "profile": {
+     "K1_ratio_V0.05": {
+      "est": 1.561936391240006,
+      "ci99": [
+       1.516387334380672,
+       1.61227645497368
+      ]
+     },
+     "K1_ratio_V0.40": {
+      "est": 1.6884065912620565,
+      "ci99": [
+       1.6200726493725948,
+       1.7520355138664627
+      ]
+     },
+     "K2_slope_top_minus_bottom": {
+      "est": 0.038772488057954524,
+      "ci99": [
+       0.02050454313605107,
+       0.060391506987574915
+      ]
+     },
+     "K4_share_bottom_minus_top": {
+      "est": 0.022823234716846302,
+      "ci99": [
+       0.012139938192131433,
+       0.03423088141636704
+      ]
+     },
+     "raw_ratio_decile_1": {
+      "est": 1.913333024660278,
+      "ci99": [
+       1.8335280408941197,
+       1.99719426795154
+      ]
+     },
+     "raw_ratio_decile_4": {
+      "est": 1.5734465093630465,
+      "ci99": [
+       1.4917338231132202,
+       1.6715422146283156
+      ]
+     },
+     "raw_ratio_decile_7": {
+      "est": 1.554834443141752,
+      "ci99": [
+       1.416694319607632,
+       1.7029924612943714
+      ]
+     },
+     "raw_ratio_decile_10": {
+      "est": 1.2095693830112964,
+      "ci99": [
+       1.0004434896143382,
+       1.443137966431042
+      ]
+     }
+    },
+    "weights": {
+     "share_positions_matched_to_a_cell": 1.0,
+     "median": 9.89294524327307,
+     "p01_p99": [
+      5.685566703089302,
+      21.714403700033035
+     ],
+     "capped_at_p99": 21.714403700033035,
+     "mean_weight_by_band": {
+      "<1200": 8.908910625246744,
+      "1200-1599": 11.359452520259326,
+      "1600-1999": 12.484986018990265,
+      "2000+": 6.885363343318998
+     },
+     "mean_weight_by_ending": {
+      "mate": 9.6030747434147,
+      "resign": 9.813481807848728,
+      "draw": 13.176561012615721,
+      "time": 12.021419733480824
+     }
+    }
+   }
+  },
+  "rapid": {
+   "n_positions": 7654861,
+   "registered_event": {
+    "K1_ratio_V0.05": {
+     "est": 2.3057462430251885,
+     "ci99": [
+      2.2033541945478854,
+      2.397834368500441
+     ]
+    },
+    "K1_ratio_V0.40": {
+     "est": 2.3284146679311566,
+     "ci99": [
+      2.2194381532588032,
+      2.447319287186951
+     ]
+    },
+    "K2_slope_top_minus_bottom": {
+     "est": -0.0056610222154913625,
+     "ci99": [
+      -0.031850740754268185,
+      0.025416791287229915
+     ]
+    },
+    "K4_share_bottom_minus_top": {
+     "est": 0.0026212661871044818,
+     "ci99": [
+      -0.00990963924394783,
+      0.013524570338371964
+     ]
+    },
+    "raw_ratio_decile_1": {
+     "est": 2.9807611184303004,
+     "ci99": [
+      2.801668609152375,
+      3.1365158649497697
+     ]
+    },
+    "raw_ratio_decile_4": {
+     "est": 2.25432767478222,
+     "ci99": [
+      2.097010911817489,
+      2.4172637940074777
+     ]
+    },
+    "raw_ratio_decile_7": {
+     "est": 2.550434586510536,
+     "ci99": [
+      2.288394262691868,
+      2.826141864662271
+     ]
+    },
+    "raw_ratio_decile_10": {
+     "est": 1.928774509783265,
+     "ci99": [
+      1.5230144568913775,
+      2.4018505738875633
+     ]
+    }
+   },
+   "A_abandonment": {
+    "def1_share25": {
+     "abandonment_events": 5795,
+     "resignation_events": 143458,
+     "by_band": {
+      "<1200": {
+       "lost_player_games_with_at_risk_position": 61442,
+       "share_resigned": 0.4027049900719378,
+       "share_mated": 0.5185703590377917,
+       "share_lost_on_time": 0.0787246508902705,
+       "share_abandoned": 0.030207350021158166,
+       "share_resigned_or_abandoned": 0.4329123400930959,
+       "time_losses_with_final_position_at_risk": 3538,
+       "of_these_abandoned": 0.5245901639344263
+      },
+      "1200-1599": {
+       "lost_player_games_with_at_risk_position": 93639,
+       "share_resigned": 0.5495680218712289,
+       "share_mated": 0.3764029944787962,
+       "share_lost_on_time": 0.0740289836499749,
+       "share_abandoned": 0.0245303773000566,
+       "share_resigned_or_abandoned": 0.5740983991712855,
+       "time_losses_with_final_position_at_risk": 5206,
+       "of_these_abandoned": 0.4412216673069535
+      },
+      "1600-1999": {
+       "lost_player_games_with_at_risk_position": 79890,
+       "share_resigned": 0.6584178245086995,
+       "share_mated": 0.26318688196269874,
+       "share_lost_on_time": 0.07839529352860183,
+       "share_abandoned": 0.016685442483414695,
+       "share_resigned_or_abandoned": 0.6751032669921142,
+       "time_losses_with_final_position_at_risk": 4642,
+       "of_these_abandoned": 0.2871607065919862
+      },
+      "2000+": {
+       "lost_player_games_with_at_risk_position": 24789,
+       "share_resigned": 0.7133405946185808,
+       "share_mated": 0.19718423494291823,
+       "share_lost_on_time": 0.08947517043850095,
+       "share_abandoned": 0.012465206341522449,
+       "share_resigned_or_abandoned": 0.7258058009601033,
+       "time_losses_with_final_position_at_risk": 1662,
+       "of_these_abandoned": 0.18592057761732853
+      }
+     },
+     "broad_event_registered_VU": {
+      "K1_ratio_V0.05": {
+       "est": 2.1870135848108365,
+       "ci99": [
+        2.1043900266568465,
+        2.283833345382099
+       ]
+      },
+      "K1_ratio_V0.40": {
+       "est": 2.1878413389442746,
+       "ci99": [
+        2.0901915126283086,
+        2.2859609837821653
+       ]
+      },
+      "K2_slope_top_minus_bottom": {
+       "est": -0.010616930027650184,
+       "ci99": [
+        -0.04457167566121767,
+        0.02381382340276802
+       ]
+      },
+      "K4_share_bottom_minus_top": {
+       "est": 0.005441731707811287,
+       "ci99": [
+        -0.008015140638451702,
+        0.01876481788866797
+       ]
+      },
+      "raw_ratio_decile_1": {
+       "est": 2.815651086589783,
+       "ci99": [
+        2.6713233187077354,
+        2.9792251908479965
+       ]
+      },
+      "raw_ratio_decile_4": {
+       "est": 2.1344961499335424,
+       "ci99": [
+        1.988221705754207,
+        2.2877340821050756
+       ]
+      },
+      "raw_ratio_decile_7": {
+       "est": 2.3401070954071836,
+       "ci99": [
+        2.148318730625748,
+        2.6062610888167685
+       ]
+      },
+      "raw_ratio_decile_10": {
+       "est": 1.7722499732145232,
+       "ci99": [
+        1.4029919018107935,
+        2.2162142935408182
+       ]
+      }
+     },
+     "broad_event_refitted_VU": {
+      "K1_ratio_V0.05": {
+       "est": 2.1466167453284473,
+       "ci99": [
+        2.062534411385879,
+        2.2224092713296946
+       ]
+      },
+      "K1_ratio_V0.40": {
+       "est": 2.191028367950011,
+       "ci99": [
+        2.1055104109400378,
+        2.28366035613967
+       ]
+      },
+      "K2_slope_top_minus_bottom": {
+       "est": 0.0011683820094808839,
+       "ci99": [
+        -0.02804359011994919,
+        0.033354812598314694
+       ]
+      },
+      "K4_share_bottom_minus_top": {
+       "est": -0.0002401802979868639,
+       "ci99": [
+        -0.012756762590091508,
+        0.01176528303130765
+       ]
+      },
+      "raw_ratio_decile_1": {
+       "est": 2.807224873093342,
+       "ci99": [
+        2.632958591218569,
+        2.962146876955916
+       ]
+      },
+      "raw_ratio_decile_4": {
+       "est": 2.016392601314896,
+       "ci99": [
+        1.8904725456437284,
+        2.154304719433137
+       ]
+      },
+      "raw_ratio_decile_7": {
+       "est": 2.461248005538998,
+       "ci99": [
+        2.1591090487566107,
+        2.8152062842638657
+       ]
+      },
+      "raw_ratio_decile_10": {
+       "est": 1.725465980270061,
+       "ci99": [
+        1.4148085761690374,
+        2.1060608305798927
+       ]
+      }
+     },
+     "players_without_event_100plus": {
+      "<1200": {
+       "players": 4068,
+       "share_without_event": 0.428220255653884,
+       "ci99": [
+        0.4115707356790885,
+        0.4450905830503901
+       ]
+      },
+      "1200-1599": {
+       "players": 5711,
+       "share_without_event": 0.2876904219926458,
+       "ci99": [
+        0.27480366211897134,
+        0.3013061816346774
+       ]
+      },
+      "1600-1999": {
+       "players": 4669,
+       "share_without_event": 0.18719211822660098,
+       "ci99": [
+        0.17131506562469417,
+        0.20393098137442894
+       ]
+      },
+      "2000+": {
+       "players": 1437,
+       "share_without_event": 0.12317327766179541,
+       "ci99": [
+        0.10500506002934572,
+        0.14330512122254974
+       ]
+      },
+      "bottom_minus_top": {
+       "d": 0.3050469779920886,
+       "ci99": [
+        0.27808476686004213,
+        0.3310293290685479
+       ]
+      }
+     }
+    },
+    "def2_share50": {
+     "abandonment_events": 4466,
+     "resignation_events": 143458,
+     "by_band": {
+      "<1200": {
+       "lost_player_games_with_at_risk_position": 61442,
+       "share_resigned": 0.4027049900719378,
+       "share_mated": 0.5185703590377917,
+       "share_lost_on_time": 0.0787246508902705,
+       "share_abandoned": 0.024494645356596467,
+       "share_resigned_or_abandoned": 0.42719963542853423,
+       "time_losses_with_final_position_at_risk": 3538,
+       "of_these_abandoned": 0.4253815715093273
+      },
+      "1200-1599": {
+       "lost_player_games_with_at_risk_position": 93639,
+       "share_resigned": 0.5495680218712289,
+       "share_mated": 0.3764029944787962,
+       "share_lost_on_time": 0.0740289836499749,
+       "share_abandoned": 0.018859663174531978,
+       "share_resigned_or_abandoned": 0.5684276850457608,
+       "time_losses_with_final_position_at_risk": 5206,
+       "of_these_abandoned": 0.33922397233960816
+      },
+      "1600-1999": {
+       "lost_player_games_with_at_risk_position": 79890,
+       "share_resigned": 0.6584178245086995,
+       "share_mated": 0.26318688196269874,
+       "share_lost_on_time": 0.07839529352860183,
+       "share_abandoned": 0.012379521842533483,
+       "share_resigned_or_abandoned": 0.6707973463512329,
+       "time_losses_with_final_position_at_risk": 4642,
+       "of_these_abandoned": 0.2130547177940543
+      },
+      "2000+": {
+       "lost_player_games_with_at_risk_position": 24789,
+       "share_resigned": 0.7133405946185808,
+       "share_mated": 0.19718423494291823,
+       "share_lost_on_time": 0.08947517043850095,
+       "share_abandoned": 0.008310137561014966,
+       "share_resigned_or_abandoned": 0.7216507321795957,
+       "time_losses_with_final_position_at_risk": 1662,
+       "of_these_abandoned": 0.12394705174488568
+      }
+     },
+     "broad_event_registered_VU": {
+      "K1_ratio_V0.05": {
+       "est": 2.2042930140069923,
+       "ci99": [
+        2.117026501177922,
+        2.2999701802065236
+       ]
+      },
+      "K1_ratio_V0.40": {
+       "est": 2.2041510197645824,
+       "ci99": [
+        2.11577621286687,
+        2.2996316137226205
+       ]
+      },
+      "K2_slope_top_minus_bottom": {
+       "est": -0.010884687036248897,
+       "ci99": [
+        -0.0374826235966319,
+        0.02112052866454967
+       ]
+      },
+      "K4_share_bottom_minus_top": {
+       "est": 0.006064621670588161,
+       "ci99": [
+        -0.0069647193836524235,
+        0.016943927573762636
+       ]
+      },
+      "raw_ratio_decile_1": {
+       "est": 2.842851776737072,
+       "ci99": [
+        2.6795260618242067,
+        3.015484636939845
+       ]
+      },
+      "raw_ratio_decile_4": {
+       "est": 2.1606572341396624,
+       "ci99": [
+        2.0204374668212712,
+        2.314110650221762
+       ]
+      },
+      "raw_ratio_decile_7": {
+       "est": 2.3507638770476214,
+       "ci99": [
+        2.106036886983076,
+        2.6080142911584763
+       ]
+      },
+      "raw_ratio_decile_10": {
+       "est": 1.770387445423682,
+       "ci99": [
+        1.4354541623358004,
+        2.1981264027913965
+       ]
+      }
+     },
+     "broad_event_refitted_VU": {
+      "K1_ratio_V0.05": {
+       "est": 2.199229634153084,
+       "ci99": [
+        2.1146472242549463,
+        2.2961452306011627
+       ]
+      },
+      "K1_ratio_V0.40": {
+       "est": 2.1838559741126713,
+       "ci99": [
+        2.082942824058778,
+        2.2732313010963328
+       ]
+      },
+      "K2_slope_top_minus_bottom": {
+       "est": -0.0147813184341824,
+       "ci99": [
+        -0.049056091996691545,
+        0.020022237060248457
+       ]
+      },
+      "K4_share_bottom_minus_top": {
+       "est": 0.004760332992663735,
+       "ci99": [
+        -0.007623398500342227,
+        0.015990630630551644
+       ]
+      },
+      "raw_ratio_decile_1": {
+       "est": 2.8502473147363903,
+       "ci99": [
+        2.6772869742138994,
+        3.033249211107463
+       ]
+      },
+      "raw_ratio_decile_4": {
+       "est": 2.105146380472069,
+       "ci99": [
+        1.9679501372946095,
+        2.24836742878052
+       ]
+      },
+      "raw_ratio_decile_7": {
+       "est": 2.32801266363083,
+       "ci99": [
+        2.084931626042375,
+        2.615004758333391
+       ]
+      },
+      "raw_ratio_decile_10": {
+       "est": 1.8820962819809455,
+       "ci99": [
+        1.5172717091328243,
+        2.4104332168730447
+       ]
+      }
+     },
+     "players_without_event_100plus": {
+      "<1200": {
+       "players": 4068,
+       "share_without_event": 0.43436578171091444,
+       "ci99": [
+        0.4192076379226575,
+        0.45245746584702395
+       ]
+      },
+      "1200-1599": {
+       "players": 5711,
+       "share_without_event": 0.2913675363333917,
+       "ci99": [
+        0.2775217984375525,
+        0.30386133756389916
+       ]
+      },
+      "1600-1999": {
+       "players": 4669,
+       "share_without_event": 0.18869136860141358,
+       "ci99": [
+        0.173016860245747,
+        0.20655487136188683
+       ]
+      },
+      "2000+": {
+       "players": 1437,
+       "share_without_event": 0.12456506610995129,
+       "ci99": [
+        0.10844396533561806,
+        0.14346774193548387
+       ]
+      },
+      "bottom_minus_top": {
+       "d": 0.3098007156009632,
+       "ci99": [
+        0.2846258536296814,
+        0.33285963665309326
+       ]
+      }
+     }
+    }
+   },
+   "players_without_resignation_100plus": {
+    "<1200": {
+     "players": 4068,
+     "share_without_event": 0.45378564405113075,
+     "ci99": [
+      0.4382975080495453,
+      0.47080524326570844
+     ]
+    },
+    "1200-1599": {
+     "players": 5711,
+     "share_without_event": 0.3023988793556295,
+     "ci99": [
+      0.29011161455243867,
+      0.31421012474500715
+     ]
+    },
+    "1600-1999": {
+     "players": 4669,
+     "share_without_event": 0.19361747697579781,
+     "ci99": [
+      0.17874175412414622,
+      0.210717547691689
+     ]
+    },
+    "2000+": {
+     "players": 1437,
+     "share_without_event": 0.12734864300626306,
+     "ci99": [
+      0.10917792927779442,
+      0.14616391500420392
+     ]
+    },
+    "bottom_minus_top": {
+     "d": 0.3264370010448677,
+     "ci99": [
+      0.30372299494945376,
+      0.3542717385463295
+     ]
+    }
+   },
+   "B_same_value_same_state": {
+    "V_0.03_0.07": {
+     "composition_by_band": {
+      "<1200": {
+       "positions": 216189,
+       "hazard": 0.023659853184019537,
+       "mean_evaluation_pawns": -16.64757309576343,
+       "share_forced_mate": 0.6546586551582181,
+       "mean_own_clock_share": 0.6494591236114502,
+       "mean_opponent_clock_share": 0.6883878111839294,
+       "share_opponent_clock_below_10pct": 0.011240164855751217,
+       "share_own_clock_below_10pct": 0.05684378021083404,
+       "mean_rating_difference": -102.25387970710813,
+       "mean_ply": 65.64511607898645,
+       "share_player_to_move": 0.5048452974018105
+      },
+      "1200-1599": {
+       "positions": 263177,
+       "hazard": 0.0406646477465736,
+       "mean_evaluation_pawns": -15.590420097500921,
+       "share_forced_mate": 0.5591940025154174,
+       "mean_own_clock_share": 0.5492794513702393,
+       "mean_opponent_clock_share": 0.5903413891792297,
+       "share_opponent_clock_below_10pct": 0.03517024664009393,
+       "share_own_clock_below_10pct": 0.0980480817092679,
+       "mean_rating_difference": -26.546392731887664,
+       "mean_ply": 75.88875927607656,
+       "share_player_to_move": 0.51107429600611
+      },
+      "1600-1999": {
+       "positions": 173322,
+       "hazard": 0.05738452129562317,
+       "mean_evaluation_pawns": -14.884346072627824,
+       "share_forced_mate": 0.49652092636826256,
+       "mean_own_clock_share": 0.4787690043449402,
+       "mean_opponent_clock_share": 0.5282934308052063,
+       "share_opponent_clock_below_10pct": 0.07597996792097945,
+       "share_own_clock_below_10pct": 0.1825388583099664,
+       "mean_rating_difference": -9.064763849944034,
+       "mean_ply": 83.62975271460057,
+       "share_player_to_move": 0.5202628633410646
+      },
+      "2000+": {
+       "positions": 48389,
+       "hazard": 0.061170927276860444,
+       "mean_evaluation_pawns": -13.33934943892207,
+       "share_forced_mate": 0.3965157370476761,
+       "mean_own_clock_share": 0.45536187291145325,
+       "mean_opponent_clock_share": 0.4760928452014923,
+       "share_opponent_clock_below_10pct": 0.15615119138647213,
+       "share_own_clock_below_10pct": 0.3409659220070677,
+       "mean_rating_difference": 5.655396887722416,
+       "mean_ply": 87.27404988737109,
+       "share_player_to_move": 0.5226187769947716
+      }
+     },
+     "raw_ratio_top_vs_bottom": 2.5854313972741316,
+     "within_cell_ratio_top_vs_bottom": {
+      "est": 3.423724379131421,
+      "ci99": [
+       3.1555617009711616,
+       3.7169366935710704
+      ]
+     },
+     "cells_with_both_bands": 166,
+     "cells": "evaluation (5 bins) x opponent clock share (4) x own clock share (4) x side to move x forced mate"
+    },
+    "V_0.30_0.50": {
+     "composition_by_band": {
+      "<1200": {
+       "positions": 678006,
+       "hazard": 0.004576655663814185,
+       "mean_evaluation_pawns": -5.106906472804075,
+       "share_forced_mate": 0.012480715509892243,
+       "mean_own_clock_share": 0.7485260963439941,
+       "mean_opponent_clock_share": 0.7411869764328003,
+       "share_opponent_clock_below_10pct": 0.020243183688639924,
+       "share_own_clock_below_10pct": 0.005909977197841907,
+       "mean_rating_difference": -17.048079220537872,
+       "mean_ply": 39.54196128057864,
+       "share_player_to_move": 0.44158901248661514
+      },
+      "1200-1599": {
+       "positions": 942599,
+       "hazard": 0.006962663868728908,
+       "mean_evaluation_pawns": -4.783973948625025,
+       "share_forced_mate": 0.006258228578642668,
+       "mean_own_clock_share": 0.7247024178504944,
+       "mean_opponent_clock_share": 0.7121294140815735,
+       "share_opponent_clock_below_10pct": 0.029946987000834927,
+       "share_own_clock_below_10pct": 0.008790588574781004,
+       "mean_rating_difference": -5.393696577229553,
+       "mean_ply": 45.31932030481679,
+       "share_player_to_move": 0.4582351562010993
+      },
+      "1600-1999": {
+       "positions": 726156,
+       "hazard": 0.00988768253653485,
+       "mean_evaluation_pawns": -4.73764556100893,
+       "share_forced_mate": 0.005610364715019913,
+       "mean_own_clock_share": 0.6890764236450195,
+       "mean_opponent_clock_share": 0.6693804264068604,
+       "share_opponent_clock_below_10pct": 0.05077283669073863,
+       "share_own_clock_below_10pct": 0.01930990035199048,
+       "mean_rating_difference": 1.053521557351313,
+       "mean_ply": 52.742821101801816,
+       "share_player_to_move": 0.46738441877502906
+      },
+      "2000+": {
+       "positions": 198162,
+       "hazard": 0.01184384493495221,
+       "mean_evaluation_pawns": -4.701529455697863,
+       "share_forced_mate": 0.009391306103087372,
+       "mean_own_clock_share": 0.6312088966369629,
+       "mean_opponent_clock_share": 0.5900784730911255,
+       "share_opponent_clock_below_10pct": 0.10891593746530616,
+       "share_own_clock_below_10pct": 0.052623610984951705,
+       "mean_rating_difference": 21.554127431091732,
+       "mean_ply": 59.24061121708501,
+       "share_player_to_move": 0.45922528032619775
+      }
+     },
+     "raw_ratio_top_vs_bottom": 2.58788202673774,
+     "within_cell_ratio_top_vs_bottom": {
+      "est": 3.3618269787393094,
+      "ci99": [
+       3.1235744654366773,
+       3.627742132677043
+      ]
+     },
+     "cells_with_both_bands": 147,
+     "cells": "evaluation (5 bins) x opponent clock share (4) x own clock share (4) x side to move x forced mate"
+    }
+   },
+   "C_reweighted_to_all_games": {
+    "profile": {
+     "K1_ratio_V0.05": {
+      "est": 2.295234922496263,
+      "ci99": [
+       2.2002480649470018,
+       2.3842920368176763
+      ]
+     },
+     "K1_ratio_V0.40": {
+      "est": 2.1728318939141715,
+      "ci99": [
+       2.069678983819809,
+       2.272178948671119
+      ]
+     },
+     "K2_slope_top_minus_bottom": {
+      "est": -0.041939310712143074,
+      "ci99": [
+       -0.07255790253913404,
+       -0.007637439466807151
+      ]
+     },
+     "K4_share_bottom_minus_top": {
+      "est": 0.01794653387956624,
+      "ci99": [
+       0.0047202785612706025,
+       0.033080683491932494
+      ]
+     },
+     "raw_ratio_decile_1": {
+      "est": 2.9888221103519124,
+      "ci99": [
+       2.8133766968963076,
+       3.142967378901724
+      ]
+     },
+     "raw_ratio_decile_4": {
+      "est": 2.1673800943546517,
+      "ci99": [
+       2.02032012073852,
+       2.3183002158688453
+      ]
+     },
+     "raw_ratio_decile_7": {
+      "est": 2.3089204877816045,
+      "ci99": [
+       2.062398491556025,
+       2.5811893338213032
+      ]
+     },
+     "raw_ratio_decile_10": {
+      "est": 1.8466478069177406,
+      "ci99": [
+       1.4048619332470738,
+       2.3013463765039543
+      ]
+     }
+    },
+    "weights": {
+     "share_positions_matched_to_a_cell": 1.0,
+     "median": 4.94445274003285,
+     "p01_p99": [
+      2.831634819532909,
+      9.832326283987916
+     ],
+     "capped_at_p99": 9.832326283987916,
+     "mean_weight_by_band": {
+      "<1200": 5.245241990538157,
+      "1200-1599": 5.460529599093762,
+      "1600-1999": 5.345598308346065,
+      "2000+": 3.2724624620501843
+     },
+     "mean_weight_by_ending": {
+      "resign": 5.167199337773007,
+      "time": 5.682629170212818,
+      "mate": 4.863647325254486,
+      "draw": 7.285161186666576
+     }
+    }
+   }
+  }
+ }
+}

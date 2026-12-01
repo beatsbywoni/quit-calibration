@@ -1,0 +1,1 @@
+{"games_this_run": 8793458, "unparsable_this_run": 0, "trail_rule": "walk back from the end while loser eval <= -300 cp, max 80 plies"}

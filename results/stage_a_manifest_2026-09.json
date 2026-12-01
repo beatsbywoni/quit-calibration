@@ -1,0 +1,21 @@
+{
+ "counts": {
+  "seen": 89360402,
+  "kept": 86921616,
+  "eval": 8793458,
+  "excl_bot": 433717,
+  "excl_termination": 209422,
+  "excl_short": 875564,
+  "excl_speed": 920083
+ },
+ "first": "2026.09.01 00:00:20",
+ "last": "2026.09.30 23:59:56",
+ "noeval_resignations": 31289557,
+ "reservoir": 60000,
+ "minply": 10,
+ "seed": 29,
+ "players_tracked": 2881901,
+ "hours": 0.495,
+ "prev_rule": "previous game of the same player in the same speed class that started within 3600 s",
+ "loss_sample_rule": "loser hash % 10 == 0"
+}

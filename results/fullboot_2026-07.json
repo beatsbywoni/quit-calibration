@@ -1,0 +1,3753 @@
+{
+ "speeds": {
+  "bullet": {
+   "samples": {
+    "by_band": {
+     "<1200": {
+      "players": 21685,
+      "games": 28904,
+      "positions": 707734,
+      "resignations": 3045,
+      "positions_from_games_the_player_resigned": 54651,
+      "K3_players_with_positions_in_both_value_strata_and_nonzero_weight": 951,
+      "K5_players_with_100plus_positions": 1237,
+      "K5_of_these_without_resignation": 951,
+      "positions_V_0.03_0.07": 44206,
+      "resignations_V_0.03_0.07": 495,
+      "positions_V_0.30_0.50": 177626,
+      "resignations_V_0.30_0.50": 501,
+      "training_population_positions_V_0.03_0.07": 40586,
+      "training_population_positions_V_0.30_0.50": 160956
+     },
+     "1200-1599": {
+      "players": 38230,
+      "games": 55560,
+      "positions": 1327647,
+      "resignations": 9001,
+      "positions_from_games_the_player_resigned": 161757,
+      "K3_players_with_positions_in_both_value_strata_and_nonzero_weight": 3253,
+      "K5_players_with_100plus_positions": 2535,
+      "K5_of_these_without_resignation": 1704,
+      "positions_V_0.03_0.07": 93851,
+      "resignations_V_0.03_0.07": 1534,
+      "positions_V_0.30_0.50": 350661,
+      "resignations_V_0.30_0.50": 1265,
+      "training_population_positions_V_0.03_0.07": 81430,
+      "training_population_positions_V_0.30_0.50": 299508
+     },
+     "1600-1999": {
+      "players": 39525,
+      "games": 61717,
+      "positions": 1449590,
+      "resignations": 13035,
+      "positions_from_games_the_player_resigned": 238748,
+      "K3_players_with_positions_in_both_value_strata_and_nonzero_weight": 5317,
+      "K5_players_with_100plus_positions": 2902,
+      "K5_of_these_without_resignation": 1660,
+      "positions_V_0.03_0.07": 114441,
+      "resignations_V_0.03_0.07": 2402,
+      "positions_V_0.30_0.50": 368988,
+      "resignations_V_0.30_0.50": 1320,
+      "training_population_positions_V_0.03_0.07": 93957,
+      "training_population_positions_V_0.30_0.50": 299389
+     },
+     "2000+": {
+      "players": 27696,
+      "games": 45550,
+      "positions": 1098143,
+      "resignations": 12839,
+      "positions_from_games_the_player_resigned": 219105,
+      "K3_players_with_positions_in_both_value_strata_and_nonzero_weight": 5166,
+      "K5_players_with_100plus_positions": 2354,
+      "K5_of_these_without_resignation": 1070,
+      "positions_V_0.03_0.07": 99527,
+      "resignations_V_0.03_0.07": 2280,
+      "positions_V_0.30_0.50": 256288,
+      "resignations_V_0.30_0.50": 902,
+      "training_population_positions_V_0.03_0.07": 79105,
+      "training_population_positions_V_0.30_0.50": 200416
+     }
+    },
+    "training": {
+     "positions_all": 4583114,
+     "positions_in_training_population": 3908853,
+     "games_in_training_population": 152049,
+     "rows_available_per_fold_before_cap": [
+      3126063,
+      3126788,
+      3129905,
+      3127375,
+      3125281
+     ],
+     "cap_rows_per_fold": 1200000,
+     "folds": "five, by game (game code modulo 5)",
+     "model_settings": {
+      "max_iter": 150,
+      "learning_rate": 0.1,
+      "max_leaf_nodes": 63,
+      "min_samples_leaf": 200,
+      "l2_regularization": 1.0,
+      "random_state": 29
+     },
+     "features": [
+      "cp",
+      "mate_against",
+      "mate_dist",
+      "elo",
+      "elo_diff",
+      "clk",
+      "clk_opp",
+      "clk_share",
+      "clk_opp_share",
+      "inc",
+      "ply",
+      "stm",
+      "mat",
+      "mat_opp",
+      "drop2",
+      "dur"
+     ]
+    },
+    "split": {
+     "classified_in_half_0": {
+      "<1200": {
+       "no_resignation_observed": {
+        "players": 1886,
+        "positions_evaluation_half": 89526,
+        "resignations_evaluation_half": 180,
+        "share_of_band_positions_evaluation_half": 0.25099316767922575,
+        "share_of_band_positions_V_0.03_0.07": 0.23231147907809355,
+        "share_of_band_positions_V_0.30_0.50": 0.2534074764695436,
+        "positions_per_player_classifying_half_q10_25_50_75_90": [
+         33.0,
+         39.0,
+         53.0,
+         79.0,
+         119.0
+        ],
+        "positions_per_player_evaluation_half_q10_25_50_75_90": [
+         4.0,
+         14.0,
+         32.0,
+         60.0,
+         106.0
+        ],
+        "share_of_players_with_resignation_in_evaluation_half": 0.08271474019088017
+       },
+       "not_classified": {
+        "players": 10943,
+        "positions_evaluation_half": 252012,
+        "resignations_evaluation_half": 1204,
+        "share_of_band_positions_evaluation_half": 0.7065354218124014,
+        "share_of_band_positions_V_0.03_0.07": 0.7290669053479526,
+        "share_of_band_positions_V_0.30_0.50": 0.7025284141360327,
+        "positions_per_player_classifying_half_q10_25_50_75_90": [
+         0.0,
+         0.0,
+         0.0,
+         0.0,
+         14.0
+        ],
+        "positions_per_player_evaluation_half_q10_25_50_75_90": [
+         2.0,
+         6.0,
+         17.0,
+         33.0,
+         50.0
+        ],
+        "share_of_players_with_resignation_in_evaluation_half": 0.10509001187974047
+       },
+       "resignation_observed": {
+        "players": 331,
+        "positions_evaluation_half": 15149,
+        "resignations_evaluation_half": 125,
+        "share_of_band_positions_evaluation_half": 0.04247141050837289,
+        "share_of_band_positions_V_0.03_0.07": 0.0386216155739539,
+        "share_of_band_positions_V_0.30_0.50": 0.04406410939442373,
+        "positions_per_player_classifying_half_q10_25_50_75_90": [
+         34.0,
+         41.0,
+         60.0,
+         101.0,
+         159.0
+        ],
+        "positions_per_player_evaluation_half_q10_25_50_75_90": [
+         3.0,
+         9.0,
+         25.0,
+         53.0,
+         112.0
+        ],
+        "share_of_players_with_resignation_in_evaluation_half": 0.2930513595166163
+       }
+      },
+      "1200-1599": {
+       "no_resignation_observed": {
+        "players": 3601,
+        "positions_evaluation_half": 174894,
+        "resignations_evaluation_half": 468,
+        "share_of_band_positions_evaluation_half": 0.2629534185117138,
+        "share_of_band_positions_V_0.03_0.07": 0.2511945972349056,
+        "share_of_band_positions_V_0.30_0.50": 0.2528440156871726,
+        "positions_per_player_classifying_half_q10_25_50_75_90": [
+         33.0,
+         40.0,
+         55.0,
+         84.0,
+         130.0
+        ],
+        "positions_per_player_evaluation_half_q10_25_50_75_90": [
+         4.0,
+         13.0,
+         33.0,
+         64.0,
+         105.0
+        ],
+        "share_of_players_with_resignation_in_evaluation_half": 0.11635656762010553
+       },
+       "not_classified": {
+        "players": 19120,
+        "positions_evaluation_half": 438596,
+        "resignations_evaluation_half": 3557,
+        "share_of_band_positions_evaluation_half": 0.6594298120322231,
+        "share_of_band_positions_V_0.03_0.07": 0.6824388897147833,
+        "share_of_band_positions_V_0.30_0.50": 0.6644777144820084,
+        "positions_per_player_classifying_half_q10_25_50_75_90": [
+         0.0,
+         0.0,
+         0.0,
+         1.0,
+         16.0
+        ],
+        "positions_per_player_evaluation_half_q10_25_50_75_90": [
+         2.0,
+         5.0,
+         16.0,
+         33.0,
+         52.0
+        ],
+        "share_of_players_with_resignation_in_evaluation_half": 0.17280334728033472
+       },
+       "resignation_observed": {
+        "players": 1005,
+        "positions_evaluation_half": 51624,
+        "resignations_evaluation_half": 498,
+        "share_of_band_positions_evaluation_half": 0.07761676945606318,
+        "share_of_band_positions_V_0.03_0.07": 0.06636651305031113,
+        "share_of_band_positions_V_0.30_0.50": 0.082678269830819,
+        "positions_per_player_classifying_half_q10_25_50_75_90": [
+         34.0,
+         42.0,
+         62.0,
+         103.0,
+         159.60000000000002
+        ],
+        "positions_per_player_evaluation_half_q10_25_50_75_90": [
+         3.0,
+         12.0,
+         31.0,
+         64.0,
+         119.60000000000002
+        ],
+        "share_of_players_with_resignation_in_evaluation_half": 0.34228855721393037
+       }
+      },
+      "1600-1999": {
+       "no_resignation_observed": {
+        "players": 3669,
+        "positions_evaluation_half": 176562,
+        "resignations_evaluation_half": 723,
+        "share_of_band_positions_evaluation_half": 0.24144438336382806,
+        "share_of_band_positions_V_0.03_0.07": 0.2359135929258995,
+        "share_of_band_positions_V_0.30_0.50": 0.23174282008922084,
+        "positions_per_player_classifying_half_q10_25_50_75_90": [
+         33.0,
+         40.0,
+         55.0,
+         82.0,
+         122.0
+        ],
+        "positions_per_player_evaluation_half_q10_25_50_75_90": [
+         4.0,
+         13.0,
+         32.0,
+         62.0,
+         110.0
+        ],
+        "share_of_players_with_resignation_in_evaluation_half": 0.16789315889888254
+       },
+       "not_classified": {
+        "players": 19887,
+        "positions_evaluation_half": 473972,
+        "resignations_evaluation_half": 4902,
+        "share_of_band_positions_evaluation_half": 0.6481455651370075,
+        "share_of_band_positions_V_0.03_0.07": 0.6573308499712789,
+        "share_of_band_positions_V_0.30_0.50": 0.6559346933504098,
+        "positions_per_player_classifying_half_q10_25_50_75_90": [
+         0.0,
+         0.0,
+         0.0,
+         3.0,
+         17.0
+        ],
+        "positions_per_player_evaluation_half_q10_25_50_75_90": [
+         2.0,
+         5.0,
+         17.0,
+         34.0,
+         55.0
+        ],
+        "share_of_players_with_resignation_in_evaluation_half": 0.22532307537587368
+       },
+       "resignation_observed": {
+        "players": 1602,
+        "positions_evaluation_half": 80740,
+        "resignations_evaluation_half": 980,
+        "share_of_band_positions_evaluation_half": 0.11041005149916447,
+        "share_of_band_positions_V_0.03_0.07": 0.10675555710282163,
+        "share_of_band_positions_V_0.30_0.50": 0.11232248656036936,
+        "positions_per_player_classifying_half_q10_25_50_75_90": [
+         34.0,
+         42.0,
+         62.0,
+         100.0,
+         161.0
+        ],
+        "positions_per_player_evaluation_half_q10_25_50_75_90": [
+         3.1000000000000227,
+         12.0,
+         31.5,
+         64.0,
+         113.90000000000009
+        ],
+        "share_of_players_with_resignation_in_evaluation_half": 0.41385767790262173
+       }
+      },
+      "2000+": {
+       "no_resignation_observed": {
+        "players": 2346,
+        "positions_evaluation_half": 111131,
+        "resignations_evaluation_half": 727,
+        "share_of_band_positions_evaluation_half": 0.20160330602500562,
+        "share_of_band_positions_V_0.03_0.07": 0.20899243980770382,
+        "share_of_band_positions_V_0.30_0.50": 0.189514810952166,
+        "positions_per_player_classifying_half_q10_25_50_75_90": [
+         34.0,
+         41.0,
+         56.0,
+         83.0,
+         124.0
+        ],
+        "positions_per_player_evaluation_half_q10_25_50_75_90": [
+         4.0,
+         12.0,
+         32.0,
+         62.75,
+         111.0
+        ],
+        "share_of_players_with_resignation_in_evaluation_half": 0.24978687127024723
+       },
+       "not_classified": {
+        "players": 14037,
+        "positions_evaluation_half": 353270,
+        "resignations_evaluation_half": 4720,
+        "share_of_band_positions_evaluation_half": 0.6408688837448933,
+        "share_of_band_positions_V_0.03_0.07": 0.6387464842113663,
+        "share_of_band_positions_V_0.30_0.50": 0.6515962828635027,
+        "positions_per_player_classifying_half_q10_25_50_75_90": [
+         0.0,
+         0.0,
+         0.0,
+         4.0,
+         17.0
+        ],
+        "positions_per_player_evaluation_half_q10_25_50_75_90": [
+         2.0,
+         6.0,
+         17.0,
+         35.0,
+         59.0
+        ],
+        "share_of_players_with_resignation_in_evaluation_half": 0.2984968298069388
+       },
+       "resignation_observed": {
+        "players": 1448,
+        "positions_evaluation_half": 86835,
+        "resignations_evaluation_half": 1043,
+        "share_of_band_positions_evaluation_half": 0.1575278102301011,
+        "share_of_band_positions_V_0.03_0.07": 0.15226107598092997,
+        "share_of_band_positions_V_0.30_0.50": 0.15888890618433138,
+        "positions_per_player_classifying_half_q10_25_50_75_90": [
+         34.0,
+         44.0,
+         65.0,
+         104.0,
+         171.29999999999995
+        ],
+        "positions_per_player_evaluation_half_q10_25_50_75_90": [
+         4.0,
+         15.0,
+         36.5,
+         78.0,
+         135.29999999999995
+        ],
+        "share_of_players_with_resignation_in_evaluation_half": 0.46408839779005523
+       }
+      }
+     },
+     "classified_in_half_1": {
+      "<1200": {
+       "no_resignation_observed": {
+        "players": 1892,
+        "positions_evaluation_half": 87049,
+        "resignations_evaluation_half": 146,
+        "share_of_band_positions_evaluation_half": 0.24796964509025857,
+        "share_of_band_positions_V_0.03_0.07": 0.24148026165317232,
+        "share_of_band_positions_V_0.30_0.50": 0.2430023991774249,
+        "positions_per_player_classifying_half_q10_25_50_75_90": [
+         33.0,
+         39.0,
+         53.0,
+         79.0,
+         126.90000000000009
+        ],
+        "positions_per_player_evaluation_half_q10_25_50_75_90": [
+         4.0,
+         13.0,
+         32.0,
+         60.0,
+         100.90000000000009
+        ],
+        "share_of_players_with_resignation_in_evaluation_half": 0.06923890063424948
+       },
+       "not_classified": {
+        "players": 10807,
+        "positions_evaluation_half": 248186,
+        "resignations_evaluation_half": 1262,
+        "share_of_band_positions_evaluation_half": 0.7069879531800585,
+        "share_of_band_positions_V_0.03_0.07": 0.7201408901697086,
+        "share_of_band_positions_V_0.30_0.50": 0.7091854221409802,
+        "positions_per_player_classifying_half_q10_25_50_75_90": [
+         0.0,
+         0.0,
+         0.0,
+         0.0,
+         14.0
+        ],
+        "positions_per_player_evaluation_half_q10_25_50_75_90": [
+         2.0,
+         6.0,
+         17.0,
+         33.0,
+         51.0
+        ],
+        "share_of_players_with_resignation_in_evaluation_half": 0.11029888035532526
+       },
+       "resignation_observed": {
+        "players": 321,
+        "positions_evaluation_half": 15812,
+        "resignations_evaluation_half": 128,
+        "share_of_band_positions_evaluation_half": 0.04504240172968292,
+        "share_of_band_positions_V_0.03_0.07": 0.03837884817711907,
+        "share_of_band_positions_V_0.30_0.50": 0.04781217868159488,
+        "positions_per_player_classifying_half_q10_25_50_75_90": [
+         35.0,
+         42.0,
+         62.0,
+         99.0,
+         156.0
+        ],
+        "positions_per_player_evaluation_half_q10_25_50_75_90": [
+         3.0,
+         11.0,
+         31.0,
+         56.0,
+         101.0
+        ],
+        "share_of_players_with_resignation_in_evaluation_half": 0.27102803738317754
+       }
+      },
+      "1200-1599": {
+       "no_resignation_observed": {
+        "players": 3608,
+        "positions_evaluation_half": 179750,
+        "resignations_evaluation_half": 490,
+        "share_of_band_positions_evaluation_half": 0.2713072405449993,
+        "share_of_band_positions_V_0.03_0.07": 0.24741253956034556,
+        "share_of_band_positions_V_0.30_0.50": 0.26824473283483713,
+        "positions_per_player_classifying_half_q10_25_50_75_90": [
+         34.0,
+         40.0,
+         56.0,
+         85.0,
+         129.0
+        ],
+        "positions_per_player_evaluation_half_q10_25_50_75_90": [
+         3.0,
+         13.0,
+         33.0,
+         63.0,
+         112.0
+        ],
+        "share_of_players_with_resignation_in_evaluation_half": 0.11529933481152993
+       },
+       "not_classified": {
+        "players": 18935,
+        "positions_evaluation_half": 436276,
+        "resignations_evaluation_half": 3464,
+        "share_of_band_positions_evaluation_half": 0.6584970107149379,
+        "share_of_band_positions_V_0.03_0.07": 0.6872594303310239,
+        "share_of_band_positions_V_0.30_0.50": 0.6564353735312166,
+        "positions_per_player_classifying_half_q10_25_50_75_90": [
+         0.0,
+         0.0,
+         0.0,
+         2.0,
+         16.0
+        ],
+        "positions_per_player_evaluation_half_q10_25_50_75_90": [
+         2.0,
+         5.0,
+         17.0,
+         33.0,
+         52.0
+        ],
+        "share_of_players_with_resignation_in_evaluation_half": 0.1679957750198046
+       },
+       "resignation_observed": {
+        "players": 1024,
+        "positions_evaluation_half": 46507,
+        "resignations_evaluation_half": 524,
+        "share_of_band_positions_evaluation_half": 0.07019574874006276,
+        "share_of_band_positions_V_0.03_0.07": 0.06532803010863057,
+        "share_of_band_positions_V_0.30_0.50": 0.07531989363394623,
+        "positions_per_player_classifying_half_q10_25_50_75_90": [
+         33.0,
+         40.75,
+         60.0,
+         92.0,
+         149.0
+        ],
+        "positions_per_player_evaluation_half_q10_25_50_75_90": [
+         3.0,
+         11.0,
+         28.5,
+         58.0,
+         106.0
+        ],
+        "share_of_players_with_resignation_in_evaluation_half": 0.3505859375
+       }
+      },
+      "1600-1999": {
+       "no_resignation_observed": {
+        "players": 3758,
+        "positions_evaluation_half": 168584,
+        "resignations_evaluation_half": 773,
+        "share_of_band_positions_evaluation_half": 0.23469336615083056,
+        "share_of_band_positions_V_0.03_0.07": 0.2153811061201572,
+        "share_of_band_positions_V_0.30_0.50": 0.2281976664828535,
+        "positions_per_player_classifying_half_q10_25_50_75_90": [
+         33.0,
+         40.0,
+         55.0,
+         85.0,
+         126.0
+        ],
+        "positions_per_player_evaluation_half_q10_25_50_75_90": [
+         4.0,
+         13.0,
+         31.0,
+         59.0,
+         100.0
+        ],
+        "share_of_players_with_resignation_in_evaluation_half": 0.1785524215007983
+       },
+       "not_classified": {
+        "players": 19533,
+        "positions_evaluation_half": 466342,
+        "resignations_evaluation_half": 4739,
+        "share_of_band_positions_evaluation_half": 0.6492156655288202,
+        "share_of_band_positions_V_0.03_0.07": 0.6797445255474452,
+        "share_of_band_positions_V_0.30_0.50": 0.6524347963768788,
+        "positions_per_player_classifying_half_q10_25_50_75_90": [
+         0.0,
+         0.0,
+         0.0,
+         3.0,
+         16.0
+        ],
+        "positions_per_player_evaluation_half_q10_25_50_75_90": [
+         2.0,
+         6.0,
+         17.0,
+         34.0,
+         55.0
+        ],
+        "share_of_players_with_resignation_in_evaluation_half": 0.22039625249577638
+       },
+       "resignation_observed": {
+        "players": 1587,
+        "positions_evaluation_half": 83390,
+        "resignations_evaluation_half": 918,
+        "share_of_band_positions_evaluation_half": 0.11609096832034926,
+        "share_of_band_positions_V_0.03_0.07": 0.10487436833239754,
+        "share_of_band_positions_V_0.30_0.50": 0.11936753714026764,
+        "positions_per_player_classifying_half_q10_25_50_75_90": [
+         34.0,
+         42.0,
+         62.0,
+         98.0,
+         163.4000000000001
+        ],
+        "positions_per_player_evaluation_half_q10_25_50_75_90": [
+         3.0,
+         13.0,
+         32.0,
+         67.0,
+         122.0
+        ],
+        "share_of_players_with_resignation_in_evaluation_half": 0.40516698172652804
+       }
+      },
+      "2000+": {
+       "no_resignation_observed": {
+        "players": 2359,
+        "positions_evaluation_half": 111795,
+        "resignations_evaluation_half": 731,
+        "share_of_band_positions_evaluation_half": 0.20441318176582124,
+        "share_of_band_positions_V_0.03_0.07": 0.21129241234108026,
+        "share_of_band_positions_V_0.30_0.50": 0.19697657313657063,
+        "positions_per_player_classifying_half_q10_25_50_75_90": [
+         34.0,
+         41.0,
+         55.0,
+         83.0,
+         124.0
+        ],
+        "positions_per_player_evaluation_half_q10_25_50_75_90": [
+         3.0,
+         12.0,
+         31.0,
+         62.5,
+         107.0
+        ],
+        "share_of_players_with_resignation_in_evaluation_half": 0.24247562526494276
+       },
+       "not_classified": {
+        "players": 13941,
+        "positions_evaluation_half": 348871,
+        "resignations_evaluation_half": 4565,
+        "share_of_band_positions_evaluation_half": 0.6378982166986343,
+        "share_of_band_positions_V_0.03_0.07": 0.6360838934326666,
+        "share_of_band_positions_V_0.30_0.50": 0.6474155334032331,
+        "positions_per_player_classifying_half_q10_25_50_75_90": [
+         0.0,
+         0.0,
+         0.0,
+         4.0,
+         17.0
+        ],
+        "positions_per_player_evaluation_half_q10_25_50_75_90": [
+         2.0,
+         6.0,
+         17.0,
+         35.0,
+         58.0
+        ],
+        "share_of_players_with_resignation_in_evaluation_half": 0.29266193242952443
+       },
+       "resignation_observed": {
+        "players": 1503,
+        "positions_evaluation_half": 86241,
+        "resignations_evaluation_half": 1053,
+        "share_of_band_positions_evaluation_half": 0.15768860153554443,
+        "share_of_band_positions_V_0.03_0.07": 0.15262369422625313,
+        "share_of_band_positions_V_0.30_0.50": 0.15560789346019624,
+        "positions_per_player_classifying_half_q10_25_50_75_90": [
+         34.0,
+         43.0,
+         64.0,
+         104.0,
+         166.0
+        ],
+        "positions_per_player_evaluation_half_q10_25_50_75_90": [
+         4.0,
+         13.0,
+         35.0,
+         75.0,
+         135.0
+        ],
+        "share_of_players_with_resignation_in_evaluation_half": 0.4590818363273453
+       }
+      }
+     }
+    }
+   },
+   "conditional_same_fit": {
+    "K1_ratio_V0.05": {
+     "est": 1.8397926373459939,
+     "ci99": [
+      1.7197259603064325,
+      1.973008575458463
+     ]
+    },
+    "K1_ratio_V0.40": {
+     "est": 1.9917500578952863,
+     "ci99": [
+      1.8520980232452908,
+      2.1354136250117386
+     ]
+    },
+    "K2_slope_top_minus_bottom": {
+     "est": 0.04136703262329988,
+     "ci99": [
+      0.002080897568134811,
+      0.07920383226085213
+     ]
+    },
+    "K4_share_bottom_minus_top": {
+     "est": 0.08477028233965064,
+     "ci99": [
+      0.07029747958272,
+      0.10331365115341007
+     ]
+    },
+    "n_positions": 4583114,
+    "n_events": 37920
+   },
+   "point_estimates_refit": {
+    "K1_ratio_V0.05": 1.8397884000303901,
+    "K1_ratio_V0.40": 1.9917549014227602,
+    "K2_slope_top_minus_bottom": 0.041369691067265735,
+    "K4_share_bottom_minus_top": 0.084770321871285,
+    "K3_within_player_OR_<1200": 11.788730922959262,
+    "K3_within_player_OR_1200-1599": 14.567132205648237,
+    "K3_within_player_OR_1600-1999": 19.242197621982687,
+    "K3_within_player_OR_2000+": 19.98510510069393
+   },
+   "full_pipeline": {
+    "K1_ratio_V0.05": {
+     "est": 1.8397884000303901,
+     "replications": 200,
+     "boot_mean": 1.8857336335806132,
+     "sd_full_pipeline": 0.07502678302126983,
+     "ci99_normal": [
+      1.6465322140394607,
+      2.0330445860213193
+     ],
+     "ci99_percentile": [
+      1.6931702304019165,
+      2.073194820568536
+     ],
+     "min_max": [
+      1.6729943924703892,
+      2.0878606294583806
+     ],
+     "skewness": 0.1396659279538983,
+     "cumulative": {
+      "50": {
+       "sd": 0.06564485510138471,
+       "ci99_normal": [
+        1.670698458865989,
+        2.0088783411947913
+       ],
+       "ci99_percentile": [
+        1.688328054866672,
+        2.005566890072261
+       ]
+      },
+      "100": {
+       "sd": 0.0732780646211552,
+       "ci99_normal": [
+        1.6510366141319253,
+        2.028540185928855
+       ],
+       "ci99_percentile": [
+        1.703974649148593,
+        2.063027511503039
+       ]
+      },
+      "150": {
+       "sd": 0.07338762292048931,
+       "ci99_normal": [
+        1.650754410654442,
+        2.028822389406338
+       ],
+       "ci99_percentile": [
+        1.7061824359986335,
+        2.0614071940697705
+       ]
+      },
+      "200": {
+       "sd": 0.07502678302126983,
+       "ci99_normal": [
+        1.6465322140394607,
+        2.0330445860213193
+       ],
+       "ci99_percentile": [
+        1.6931702304019165,
+        2.073194820568536
+       ]
+      }
+     }
+    },
+    "K1_ratio_V0.40": {
+     "est": 1.9917549014227602,
+     "replications": 200,
+     "boot_mean": 2.002767048299909,
+     "sd_full_pipeline": 0.08352913952999631,
+     "ci99_normal": [
+      1.7765980964176076,
+      2.206911706427913
+     ],
+     "ci99_percentile": [
+      1.7831170425789864,
+      2.2155903001995143
+     ],
+     "min_max": [
+      1.7821715742637845,
+      2.254616361723347
+     ],
+     "skewness": 0.11278987375593813,
+     "cumulative": {
+      "50": {
+       "sd": 0.07705209579082593,
+       "ci99_normal": [
+        1.793281855458344,
+        2.1902279473871764
+       ],
+       "ci99_percentile": [
+        1.845972441094848,
+        2.142839741624367
+       ]
+      },
+      "100": {
+       "sd": 0.08084789561833147,
+       "ci99_normal": [
+        1.7835045230457205,
+        2.2000052797998
+       ],
+       "ci99_percentile": [
+        1.8400738509026249,
+        2.1956817609134784
+       ]
+      },
+      "150": {
+       "sd": 0.08127027272931205,
+       "ci99_normal": [
+        1.7824165517076074,
+        2.2010932511379133
+       ],
+       "ci99_percentile": [
+        1.8235320804763038,
+        2.1857259889821115
+       ]
+      },
+      "200": {
+       "sd": 0.08352913952999631,
+       "ci99_normal": [
+        1.7765980964176076,
+        2.206911706427913
+       ],
+       "ci99_percentile": [
+        1.7831170425789864,
+        2.2155903001995143
+       ]
+      }
+     }
+    },
+    "K2_slope_top_minus_bottom": {
+     "est": 0.041369691067265735,
+     "replications": 200,
+     "boot_mean": 0.030546691871801594,
+     "sd_full_pipeline": 0.023995090779635585,
+     "ci99_normal": [
+      -0.020437566819079454,
+      0.10317694895361093
+     ],
+     "ci99_percentile": [
+      -0.03855434187230025,
+      0.0901176372636432
+     ],
+     "min_max": [
+      -0.039935135774542,
+      0.09929719050278074
+     ],
+     "skewness": -0.11825537811426143,
+     "cumulative": {
+      "50": {
+       "sd": 0.024862160791705116,
+       "ci99_normal": [
+        -0.0226709911613195,
+        0.10541037329585097
+       ],
+       "ci99_percentile": [
+        -0.023110572283426407,
+        0.08753440808039614
+       ]
+      },
+      "100": {
+       "sd": 0.023102424615002372,
+       "ci99_normal": [
+        -0.0181382111570986,
+        0.10087759329163007
+       ],
+       "ci99_percentile": [
+        -0.020784362188368464,
+        0.08676978426243223
+       ]
+      },
+      "150": {
+       "sd": 0.02428153008936142,
+       "ci99_normal": [
+        -0.02117538558574303,
+        0.1039147677202745
+       ],
+       "ci99_percentile": [
+        -0.030894873991235174,
+        0.0924240576754868
+       ]
+      },
+      "200": {
+       "sd": 0.023995090779635585,
+       "ci99_normal": [
+        -0.020437566819079454,
+        0.10317694895361093
+       ],
+       "ci99_percentile": [
+        -0.03855434187230025,
+        0.0901176372636432
+       ]
+      }
+     }
+    },
+    "K4_share_bottom_minus_top": {
+     "est": 0.084770321871285,
+     "replications": 200,
+     "boot_mean": 0.08286768744490497,
+     "sd_full_pipeline": 0.008958070257429871,
+     "ci99_normal": [
+      0.061695862030738596,
+      0.1078447817118314
+     ],
+     "ci99_percentile": [
+      0.059179803014916287,
+      0.10271347830839238
+     ],
+     "min_max": [
+      0.05838252685569212,
+      0.10292235194033769
+     ],
+     "skewness": -0.2858598495461419,
+     "cumulative": {
+      "50": {
+       "sd": 0.009295273011336985,
+       "ci99_normal": [
+        0.06082728529718396,
+        0.10871335844538604
+       ],
+       "ci99_percentile": [
+        0.05981532078397142,
+        0.1008417113833675
+       ]
+      },
+      "100": {
+       "sd": 0.008583423653446987,
+       "ci99_normal": [
+        0.0626608877304232,
+        0.10687975601214679
+       ],
+       "ci99_percentile": [
+        0.06045972012702725,
+        0.10050152380465811
+       ]
+      },
+      "150": {
+       "sd": 0.008870739216636126,
+       "ci99_normal": [
+        0.06192081188441462,
+        0.10761983185815538
+       ],
+       "ci99_percentile": [
+        0.05897948237189514,
+        0.10156711524832311
+       ]
+      },
+      "200": {
+       "sd": 0.008958070257429871,
+       "ci99_normal": [
+        0.061695862030738596,
+        0.1078447817118314
+       ],
+       "ci99_percentile": [
+        0.059179803014916287,
+        0.10271347830839238
+       ]
+      }
+     }
+    },
+    "K3_within_player_OR_<1200": {
+     "est": 11.788730922959262,
+     "replications": 200,
+     "boot_mean": 12.08922729951214,
+     "sd_full_pipeline": 1.6057371784779833,
+     "ci99_normal": [
+      7.652626050536343,
+      15.924835795382181
+     ],
+     "ci99_percentile": [
+      8.184745824805557,
+      17.076192143135295
+     ],
+     "min_max": [
+      7.783209413814114,
+      17.81747463644592
+     ],
+     "skewness": 0.552232093446187,
+     "cumulative": {
+      "50": {
+       "sd": 1.971848520916821,
+       "ci99_normal": [
+        6.709585727620051,
+        16.867876118298472
+       ],
+       "ci99_percentile": [
+        9.619301634226117,
+        17.634947791359387
+       ]
+      },
+      "100": {
+       "sd": 1.643900937609797,
+       "ci99_normal": [
+        7.554322721566475,
+        16.02313912435205
+       ],
+       "ci99_percentile": [
+        9.633145692726673,
+        17.448695908618017
+       ]
+      },
+      "150": {
+       "sd": 1.6117369638837862,
+       "ci99_normal": [
+        7.6371716274943635,
+        15.94029021842416
+       ],
+       "ci99_percentile": [
+        8.08385727933032,
+        17.262444025876658
+       ]
+      },
+      "200": {
+       "sd": 1.6057371784779833,
+       "ci99_normal": [
+        7.652626050536343,
+        15.924835795382181
+       ],
+       "ci99_percentile": [
+        8.184745824805557,
+        17.076192143135295
+       ]
+      }
+     }
+    },
+    "K3_within_player_OR_1200-1599": {
+     "est": 14.567132205648237,
+     "replications": 200,
+     "boot_mean": 13.863321884368975,
+     "sd_full_pipeline": 1.4455539641944473,
+     "ci99_normal": [
+      10.843631949945028,
+      18.290632461351446
+     ],
+     "ci99_percentile": [
+      9.757172202480993,
+      16.96502039963822
+     ],
+     "min_max": [
+      9.605560604379795,
+      17.479057114366647
+     ],
+     "skewness": -0.18130278826314855,
+     "cumulative": {
+      "50": {
+       "sd": 1.6556683680192497,
+       "ci99_normal": [
+        10.302413112221071,
+        18.831851299075403
+       ],
+       "ci99_percentile": [
+        9.759427393699918,
+        16.72204699680935
+       ]
+      },
+      "100": {
+       "sd": 1.559277316681421,
+       "ci99_normal": [
+        10.550700006514854,
+        18.58356440478162
+       ],
+       "ci99_percentile": [
+        9.916434321577594,
+        17.223330306536926
+       ]
+      },
+      "150": {
+       "sd": 1.4554867322569542,
+       "ci99_normal": [
+        10.81804683493952,
+        18.316217576356955
+       ],
+       "ci99_percentile": [
+        10.073441249455271,
+        17.09417535308757
+       ]
+      },
+      "200": {
+       "sd": 1.4455539641944473,
+       "ci99_normal": [
+        10.843631949945028,
+        18.290632461351446
+       ],
+       "ci99_percentile": [
+        9.757172202480993,
+        16.96502039963822
+       ]
+      }
+     }
+    },
+    "K3_within_player_OR_1600-1999": {
+     "est": 19.242197621982687,
+     "replications": 200,
+     "boot_mean": 18.43077313409908,
+     "sd_full_pipeline": 1.3446247476071669,
+     "ci99_normal": [
+      15.778673799591042,
+      22.705721444374333
+     ],
+     "ci99_percentile": [
+      15.22793784467775,
+      21.940607095166246
+     ],
+     "min_max": [
+      14.790481221361226,
+      22.435340848467302
+     ],
+     "skewness": -0.0625670479029367,
+     "cumulative": {
+      "50": {
+       "sd": 1.36866996943332,
+       "ci99_normal": [
+        15.716737412686236,
+        22.767657831279138
+       ],
+       "ci99_percentile": [
+        15.56966692654703,
+        21.069643506312087
+       ]
+      },
+      "100": {
+       "sd": 1.3423774004065872,
+       "ci99_normal": [
+        15.784462582357568,
+        22.699932661607807
+       ],
+       "ci99_percentile": [
+        15.430140656840685,
+        21.067328548783536
+       ]
+      },
+      "150": {
+       "sd": 1.386915832762795,
+       "ci99_normal": [
+        15.669739183318379,
+        22.814656060646996
+       ],
+       "ci99_percentile": [
+        15.393681535727099,
+        22.064912058307215
+       ]
+      },
+      "200": {
+       "sd": 1.3446247476071669,
+       "ci99_normal": [
+        15.778673799591042,
+        22.705721444374333
+       ],
+       "ci99_percentile": [
+        15.22793784467775,
+        21.940607095166246
+       ]
+      }
+     }
+    },
+    "K3_within_player_OR_2000+": {
+     "est": 19.98510510069393,
+     "replications": 200,
+     "boot_mean": 19.9463694811492,
+     "sd_full_pipeline": 2.0931555266680633,
+     "ci99_normal": [
+      14.5934937656454,
+      25.37671643574246
+     ],
+     "ci99_percentile": [
+      16.04904011738381,
+      26.141028416011626
+     ],
+     "min_max": [
+      15.542634147026655,
+      26.204203824212797
+     ],
+     "skewness": 0.6279158340782994,
+     "cumulative": {
+      "50": {
+       "sd": 1.9979648926757612,
+       "ci99_normal": [
+        14.838688589768347,
+        25.13152161161951
+       ],
+       "ci99_percentile": [
+        16.551476745491986,
+        25.229969429490335
+       ]
+      },
+      "100": {
+       "sd": 2.180573475135401,
+       "ci99_normal": [
+        14.36832005263734,
+        25.601890148750517
+       ],
+       "ci99_percentile": [
+        15.79456475539529,
+        25.684304067493663
+       ]
+      },
+      "150": {
+       "sd": 2.053049617799155,
+       "ci99_normal": [
+        14.696799740813063,
+        25.273410460574794
+       ],
+       "ci99_percentile": [
+        15.921802436389552,
+        25.634540922484135
+       ]
+      },
+      "200": {
+       "sd": 2.0931555266680633,
+       "ci99_normal": [
+        14.5934937656454,
+        25.37671643574246
+       ],
+       "ci99_percentile": [
+        16.04904011738381,
+        26.141028416011626
+       ]
+      }
+     }
+    }
+   }
+  },
+  "blitz": {
+   "samples": {
+    "by_band": {
+     "<1200": {
+      "players": 55731,
+      "games": 67289,
+      "positions": 1881653,
+      "resignations": 22410,
+      "positions_from_games_the_player_resigned": 483978,
+      "K3_players_with_positions_in_both_value_strata_and_nonzero_weight": 8444,
+      "K5_players_with_100plus_positions": 3380,
+      "K5_of_these_without_resignation": 1566,
+      "positions_V_0.03_0.07": 159551,
+      "resignations_V_0.03_0.07": 4511,
+      "positions_V_0.30_0.50": 614816,
+      "resignations_V_0.30_0.50": 3247,
+      "training_population_positions_V_0.03_0.07": 123348,
+      "training_population_positions_V_0.30_0.50": 444394
+     },
+     "1200-1599": {
+      "players": 93548,
+      "games": 124180,
+      "positions": 3073720,
+      "resignations": 53677,
+      "positions_from_games_the_player_resigned": 1091846,
+      "K3_players_with_positions_in_both_value_strata_and_nonzero_weight": 19834,
+      "K5_players_with_100plus_positions": 5755,
+      "K5_of_these_without_resignation": 1849,
+      "positions_V_0.03_0.07": 235016,
+      "resignations_V_0.03_0.07": 10075,
+      "positions_V_0.30_0.50": 1048988,
+      "resignations_V_0.30_0.50": 7977,
+      "training_population_positions_V_0.03_0.07": 161710,
+      "training_population_positions_V_0.30_0.50": 647895
+     },
+     "1600-1999": {
+      "players": 87572,
+      "games": 131230,
+      "positions": 3030391,
+      "resignations": 64017,
+      "positions_from_games_the_player_resigned": 1255221,
+      "K3_players_with_positions_in_both_value_strata_and_nonzero_weight": 23827,
+      "K5_players_with_100plus_positions": 5932,
+      "K5_of_these_without_resignation": 1356,
+      "positions_V_0.03_0.07": 242238,
+      "resignations_V_0.03_0.07": 12135,
+      "positions_V_0.30_0.50": 968120,
+      "resignations_V_0.30_0.50": 8204,
+      "training_population_positions_V_0.03_0.07": 147459,
+      "training_population_positions_V_0.30_0.50": 544215
+     },
+     "2000+": {
+      "players": 40645,
+      "games": 87381,
+      "positions": 1917980,
+      "resignations": 46939,
+      "positions_from_games_the_player_resigned": 843506,
+      "K3_players_with_positions_in_both_value_strata_and_nonzero_weight": 14745,
+      "K5_players_with_100plus_positions": 4876,
+      "K5_of_these_without_resignation": 642,
+      "positions_V_0.03_0.07": 152323,
+      "resignations_V_0.03_0.07": 8062,
+      "positions_V_0.30_0.50": 552298,
+      "resignations_V_0.30_0.50": 5719,
+      "training_population_positions_V_0.03_0.07": 85977,
+      "training_population_positions_V_0.30_0.50": 296675
+     }
+    },
+    "training": {
+     "positions_all": 9903744,
+     "positions_in_training_population": 6229193,
+     "games_in_training_population": 254058,
+     "rows_available_per_fold_before_cap": [
+      4987952,
+      4993134,
+      4972303,
+      4980128,
+      4983255
+     ],
+     "cap_rows_per_fold": 1200000,
+     "folds": "five, by game (game code modulo 5)",
+     "model_settings": {
+      "max_iter": 150,
+      "learning_rate": 0.1,
+      "max_leaf_nodes": 63,
+      "min_samples_leaf": 200,
+      "l2_regularization": 1.0,
+      "random_state": 29
+     },
+     "features": [
+      "cp",
+      "mate_against",
+      "mate_dist",
+      "elo",
+      "elo_diff",
+      "clk",
+      "clk_opp",
+      "clk_share",
+      "clk_opp_share",
+      "inc",
+      "ply",
+      "stm",
+      "mat",
+      "mat_opp",
+      "drop2",
+      "dur"
+     ]
+    },
+    "split": {
+     "classified_in_half_0": {
+      "<1200": {
+       "no_resignation_observed": {
+        "players": 2993,
+        "positions_evaluation_half": 126398,
+        "resignations_evaluation_half": 782,
+        "share_of_band_positions_evaluation_half": 0.1342470205505277,
+        "share_of_band_positions_V_0.03_0.07": 0.15886243552253418,
+        "share_of_band_positions_V_0.30_0.50": 0.12481268366731321,
+        "positions_per_player_classifying_half_q10_25_50_75_90": [
+         33.0,
+         39.0,
+         52.0,
+         75.0,
+         110.0
+        ],
+        "positions_per_player_evaluation_half_q10_25_50_75_90": [
+         3.0,
+         12.0,
+         29.0,
+         56.0,
+         94.0
+        ],
+        "share_of_players_with_resignation_in_evaluation_half": 0.22051453391246242
+       },
+       "not_classified": {
+        "players": 28303,
+        "positions_evaluation_half": 713311,
+        "resignations_evaluation_half": 8797,
+        "share_of_band_positions_evaluation_half": 0.757605946897241,
+        "share_of_band_positions_V_0.03_0.07": 0.7443492011696934,
+        "share_of_band_positions_V_0.30_0.50": 0.7615454975965125,
+        "positions_per_player_classifying_half_q10_25_50_75_90": [
+         0.0,
+         0.0,
+         0.0,
+         0.0,
+         14.0
+        ],
+        "positions_per_player_evaluation_half_q10_25_50_75_90": [
+         2.0,
+         6.0,
+         18.0,
+         36.0,
+         58.0
+        ],
+        "share_of_players_with_resignation_in_evaluation_half": 0.28088895170123307
+       },
+       "resignation_observed": {
+        "players": 2265,
+        "positions_evaluation_half": 101824,
+        "resignations_evaluation_half": 1542,
+        "share_of_band_positions_evaluation_half": 0.1081470325522313,
+        "share_of_band_positions_V_0.03_0.07": 0.09678836330777243,
+        "share_of_band_positions_V_0.30_0.50": 0.11364181873617427,
+        "positions_per_player_classifying_half_q10_25_50_75_90": [
+         34.0,
+         41.0,
+         58.0,
+         91.0,
+         133.60000000000014
+        ],
+        "positions_per_player_evaluation_half_q10_25_50_75_90": [
+         3.0,
+         11.0,
+         29.0,
+         61.0,
+         104.0
+        ],
+        "share_of_players_with_resignation_in_evaluation_half": 0.4781456953642384
+       }
+      },
+      "1200-1599": {
+       "no_resignation_observed": {
+        "players": 4050,
+        "positions_evaluation_half": 162466,
+        "resignations_evaluation_half": 1600,
+        "share_of_band_positions_evaluation_half": 0.1059459529958004,
+        "share_of_band_positions_V_0.03_0.07": 0.12995066465670824,
+        "share_of_band_positions_V_0.30_0.50": 0.09569647308940786,
+        "positions_per_player_classifying_half_q10_25_50_75_90": [
+         33.0,
+         38.0,
+         51.0,
+         75.0,
+         104.0
+        ],
+        "positions_per_player_evaluation_half_q10_25_50_75_90": [
+         3.0,
+         10.0,
+         27.0,
+         54.0,
+         89.0
+        ],
+        "share_of_players_with_resignation_in_evaluation_half": 0.31925925925925924
+       },
+       "not_classified": {
+        "players": 47859,
+        "positions_evaluation_half": 1140639,
+        "resignations_evaluation_half": 20733,
+        "share_of_band_positions_evaluation_half": 0.743823851631583,
+        "share_of_band_positions_V_0.03_0.07": 0.7280389201041524,
+        "share_of_band_positions_V_0.30_0.50": 0.7519714911071347,
+        "positions_per_player_classifying_half_q10_25_50_75_90": [
+         0.0,
+         0.0,
+         0.0,
+         2.0,
+         15.0
+        ],
+        "positions_per_player_evaluation_half_q10_25_50_75_90": [
+         2.0,
+         5.0,
+         16.0,
+         34.0,
+         57.0
+        ],
+        "share_of_players_with_resignation_in_evaluation_half": 0.3824985896069705
+       },
+       "resignation_observed": {
+        "players": 5251,
+        "positions_evaluation_half": 230375,
+        "resignations_evaluation_half": 4557,
+        "share_of_band_positions_evaluation_half": 0.15023019537261653,
+        "share_of_band_positions_V_0.03_0.07": 0.14201041523913938,
+        "share_of_band_positions_V_0.30_0.50": 0.1523320358034575,
+        "positions_per_player_classifying_half_q10_25_50_75_90": [
+         34.0,
+         41.0,
+         58.0,
+         87.0,
+         133.0
+        ],
+        "positions_per_player_evaluation_half_q10_25_50_75_90": [
+         3.0,
+         11.0,
+         29.0,
+         58.0,
+         102.0
+        ],
+        "share_of_players_with_resignation_in_evaluation_half": 0.5614168729765759
+       }
+      },
+      "1600-1999": {
+       "no_resignation_observed": {
+        "players": 3624,
+        "positions_evaluation_half": 142605,
+        "resignations_evaluation_half": 1845,
+        "share_of_band_positions_evaluation_half": 0.09471614049909538,
+        "share_of_band_positions_V_0.03_0.07": 0.1144302998072193,
+        "share_of_band_positions_V_0.30_0.50": 0.08260145129020996,
+        "positions_per_player_classifying_half_q10_25_50_75_90": [
+         33.0,
+         38.0,
+         52.0,
+         75.0,
+         105.0
+        ],
+        "positions_per_player_evaluation_half_q10_25_50_75_90": [
+         3.0,
+         10.0,
+         26.5,
+         53.0,
+         92.0
+        ],
+        "share_of_players_with_resignation_in_evaluation_half": 0.3973509933774834
+       },
+       "not_classified": {
+        "players": 44756,
+        "positions_evaluation_half": 1067718,
+        "resignations_evaluation_half": 23455,
+        "share_of_band_positions_evaluation_half": 0.7091625686435477,
+        "share_of_band_positions_V_0.03_0.07": 0.6914096257395467,
+        "share_of_band_positions_V_0.30_0.50": 0.7210541610133526,
+        "positions_per_player_classifying_half_q10_25_50_75_90": [
+         0.0,
+         0.0,
+         0.0,
+         3.0,
+         16.0
+        ],
+        "positions_per_player_evaluation_half_q10_25_50_75_90": [
+         2.0,
+         5.0,
+         15.0,
+         33.0,
+         57.0
+        ],
+        "share_of_players_with_resignation_in_evaluation_half": 0.4511126999731879
+       },
+       "resignation_observed": {
+        "players": 6510,
+        "positions_evaluation_half": 295281,
+        "resignations_evaluation_half": 6510,
+        "share_of_band_positions_evaluation_half": 0.1961212908573569,
+        "share_of_band_positions_V_0.03_0.07": 0.19416007445323405,
+        "share_of_band_positions_V_0.30_0.50": 0.19634438769643742,
+        "positions_per_player_classifying_half_q10_25_50_75_90": [
+         34.0,
+         41.0,
+         59.0,
+         89.0,
+         136.0
+        ],
+        "positions_per_player_evaluation_half_q10_25_50_75_90": [
+         4.0,
+         12.0,
+         29.0,
+         59.0,
+         106.0
+        ],
+        "share_of_players_with_resignation_in_evaluation_half": 0.6101382488479262
+       }
+      },
+      "2000+": {
+       "no_resignation_observed": {
+        "players": 1877,
+        "positions_evaluation_half": 86522,
+        "resignations_evaluation_half": 1327,
+        "share_of_band_positions_evaluation_half": 0.08988458222088325,
+        "share_of_band_positions_V_0.03_0.07": 0.10571944139337831,
+        "share_of_band_positions_V_0.30_0.50": 0.08083825884617318,
+        "positions_per_player_classifying_half_q10_25_50_75_90": [
+         33.0,
+         39.0,
+         53.0,
+         77.0,
+         107.40000000000009
+        ],
+        "positions_per_player_evaluation_half_q10_25_50_75_90": [
+         4.0,
+         13.0,
+         31.0,
+         65.0,
+         105.0
+        ],
+        "share_of_players_with_resignation_in_evaluation_half": 0.5087906233351093
+       },
+       "not_classified": {
+        "players": 20361,
+        "positions_evaluation_half": 536686,
+        "resignations_evaluation_half": 13788,
+        "share_of_band_positions_evaluation_half": 0.5575437101985269,
+        "share_of_band_positions_V_0.03_0.07": 0.5576389978555364,
+        "share_of_band_positions_V_0.30_0.50": 0.5614115095410116,
+        "positions_per_player_classifying_half_q10_25_50_75_90": [
+         0.0,
+         0.0,
+         0.0,
+         7.0,
+         19.0
+        ],
+        "positions_per_player_evaluation_half_q10_25_50_75_90": [
+         2.0,
+         6.0,
+         17.0,
+         37.0,
+         64.0
+        ],
+        "share_of_players_with_resignation_in_evaluation_half": 0.5376946122489072
+       },
+       "resignation_observed": {
+        "players": 5347,
+        "positions_evaluation_half": 339382,
+        "resignations_evaluation_half": 8386,
+        "share_of_band_positions_evaluation_half": 0.35257170758058987,
+        "share_of_band_positions_V_0.03_0.07": 0.3366415607510853,
+        "share_of_band_positions_V_0.30_0.50": 0.3577502316128152,
+        "positions_per_player_classifying_half_q10_25_50_75_90": [
+         34.0,
+         44.0,
+         64.0,
+         104.0,
+         166.0
+        ],
+        "positions_per_player_evaluation_half_q10_25_50_75_90": [
+         5.0,
+         15.0,
+         39.0,
+         81.0,
+         148.0
+        ],
+        "share_of_players_with_resignation_in_evaluation_half": 0.7172246119319244
+       }
+      }
+     },
+     "classified_in_half_1": {
+      "<1200": {
+       "no_resignation_observed": {
+        "players": 2987,
+        "positions_evaluation_half": 129293,
+        "resignations_evaluation_half": 825,
+        "share_of_band_positions_evaluation_half": 0.13752818789090754,
+        "share_of_band_positions_V_0.03_0.07": 0.1674679487179487,
+        "share_of_band_positions_V_0.30_0.50": 0.12629439438329082,
+        "positions_per_player_classifying_half_q10_25_50_75_90": [
+         33.0,
+         39.0,
+         52.0,
+         75.0,
+         110.0
+        ],
+        "positions_per_player_evaluation_half_q10_25_50_75_90": [
+         4.0,
+         12.0,
+         30.0,
+         57.0,
+         98.0
+        ],
+        "share_of_players_with_resignation_in_evaluation_half": 0.23100100435219284
+       },
+       "not_classified": {
+        "players": 28297,
+        "positions_evaluation_half": 712485,
+        "resignations_evaluation_half": 8880,
+        "share_of_band_positions_evaluation_half": 0.7578660171041994,
+        "share_of_band_positions_V_0.03_0.07": 0.7397210536858975,
+        "share_of_band_positions_V_0.30_0.50": 0.7640760291536439,
+        "positions_per_player_classifying_half_q10_25_50_75_90": [
+         0.0,
+         0.0,
+         0.0,
+         0.0,
+         13.0
+        ],
+        "positions_per_player_evaluation_half_q10_25_50_75_90": [
+         2.0,
+         6.0,
+         17.0,
+         36.0,
+         59.0
+        ],
+        "share_of_players_with_resignation_in_evaluation_half": 0.28225606954800864
+       },
+       "resignation_observed": {
+        "players": 2235,
+        "positions_evaluation_half": 98342,
+        "resignations_evaluation_half": 1584,
+        "share_of_band_positions_evaluation_half": 0.10460579500489299,
+        "share_of_band_positions_V_0.03_0.07": 0.09281099759615384,
+        "share_of_band_positions_V_0.30_0.50": 0.10962957646306531,
+        "positions_per_player_classifying_half_q10_25_50_75_90": [
+         34.0,
+         41.0,
+         59.0,
+         89.0,
+         134.0
+        ],
+        "positions_per_player_evaluation_half_q10_25_50_75_90": [
+         4.0,
+         11.0,
+         29.0,
+         59.0,
+         102.60000000000014
+        ],
+        "share_of_players_with_resignation_in_evaluation_half": 0.49440715883668906
+       }
+      },
+      "1200-1599": {
+       "no_resignation_observed": {
+        "players": 4099,
+        "positions_evaluation_half": 161947,
+        "resignations_evaluation_half": 1638,
+        "share_of_band_positions_evaluation_half": 0.10514400353191711,
+        "share_of_band_positions_V_0.03_0.07": 0.12830616248393426,
+        "share_of_band_positions_V_0.30_0.50": 0.09566311169394227,
+        "positions_per_player_classifying_half_q10_25_50_75_90": [
+         33.0,
+         38.0,
+         51.0,
+         73.0,
+         105.0
+        ],
+        "positions_per_player_evaluation_half_q10_25_50_75_90": [
+         3.0,
+         10.0,
+         26.0,
+         53.0,
+         89.0
+        ],
+        "share_of_players_with_resignation_in_evaluation_half": 0.3330080507440839
+       },
+       "not_classified": {
+        "players": 47932,
+        "positions_evaluation_half": 1147864,
+        "resignations_evaluation_half": 20698,
+        "share_of_band_positions_evaluation_half": 0.7452500908949254,
+        "share_of_band_positions_V_0.03_0.07": 0.72818440100115,
+        "share_of_band_positions_V_0.30_0.50": 0.7530628903285498,
+        "positions_per_player_classifying_half_q10_25_50_75_90": [
+         0.0,
+         0.0,
+         0.0,
+         2.0,
+         15.0
+        ],
+        "positions_per_player_evaluation_half_q10_25_50_75_90": [
+         2.0,
+         5.0,
+         16.0,
+         34.0,
+         57.0
+        ],
+        "share_of_players_with_resignation_in_evaluation_half": 0.37941250104314445
+       },
+       "resignation_observed": {
+        "players": 5288,
+        "positions_evaluation_half": 230429,
+        "resignations_evaluation_half": 4451,
+        "share_of_band_positions_evaluation_half": 0.14960590557315742,
+        "share_of_band_positions_V_0.03_0.07": 0.1435094365149158,
+        "share_of_band_positions_V_0.30_0.50": 0.1512739979775079,
+        "positions_per_player_classifying_half_q10_25_50_75_90": [
+         34.0,
+         41.0,
+         58.0,
+         87.0,
+         130.0
+        ],
+        "positions_per_player_evaluation_half_q10_25_50_75_90": [
+         3.0,
+         10.0,
+         28.0,
+         59.0,
+         100.0
+        ],
+        "share_of_players_with_resignation_in_evaluation_half": 0.5463313161875946
+       }
+      },
+      "1600-1999": {
+       "no_resignation_observed": {
+        "players": 3641,
+        "positions_evaluation_half": 143200,
+        "resignations_evaluation_half": 1810,
+        "share_of_band_positions_evaluation_half": 0.09391475661846539,
+        "share_of_band_positions_V_0.03_0.07": 0.11199074605805044,
+        "share_of_band_positions_V_0.30_0.50": 0.08507167401339766,
+        "positions_per_player_classifying_half_q10_25_50_75_90": [
+         33.0,
+         38.0,
+         50.0,
+         72.0,
+         105.0
+        ],
+        "positions_per_player_evaluation_half_q10_25_50_75_90": [
+         3.0,
+         10.0,
+         26.0,
+         54.0,
+         89.0
+        ],
+        "share_of_players_with_resignation_in_evaluation_half": 0.39824224114254325
+       },
+       "not_classified": {
+        "players": 45262,
+        "positions_evaluation_half": 1085504,
+        "resignations_evaluation_half": 23991,
+        "share_of_band_positions_evaluation_half": 0.7119053349746555,
+        "share_of_band_positions_V_0.03_0.07": 0.7028483764582342,
+        "share_of_band_positions_V_0.30_0.50": 0.7202784067359893,
+        "positions_per_player_classifying_half_q10_25_50_75_90": [
+         0.0,
+         0.0,
+         0.0,
+         3.0,
+         16.0
+        ],
+        "positions_per_player_evaluation_half_q10_25_50_75_90": [
+         2.0,
+         5.0,
+         16.0,
+         33.0,
+         57.0
+        ],
+        "share_of_players_with_resignation_in_evaluation_half": 0.45541513852679955
+       },
+       "resignation_observed": {
+        "players": 6431,
+        "positions_evaluation_half": 296083,
+        "resignations_evaluation_half": 6406,
+        "share_of_band_positions_evaluation_half": 0.19417990840687913,
+        "share_of_band_positions_V_0.03_0.07": 0.18516087748371535,
+        "share_of_band_positions_V_0.30_0.50": 0.19464991925061303,
+        "positions_per_player_classifying_half_q10_25_50_75_90": [
+         33.0,
+         41.0,
+         58.0,
+         90.0,
+         136.0
+        ],
+        "positions_per_player_evaluation_half_q10_25_50_75_90": [
+         3.0,
+         11.0,
+         29.0,
+         61.0,
+         107.0
+        ],
+        "share_of_players_with_resignation_in_evaluation_half": 0.6078370393406936
+       }
+      },
+      "2000+": {
+       "no_resignation_observed": {
+        "players": 1917,
+        "positions_evaluation_half": 83958,
+        "resignations_evaluation_half": 1369,
+        "share_of_band_positions_evaluation_half": 0.08787824867331666,
+        "share_of_band_positions_V_0.03_0.07": 0.10075546824528327,
+        "share_of_band_positions_V_0.30_0.50": 0.08375332339965524,
+        "positions_per_player_classifying_half_q10_25_50_75_90": [
+         33.0,
+         39.0,
+         54.0,
+         78.0,
+         114.0
+        ],
+        "positions_per_player_evaluation_half_q10_25_50_75_90": [
+         3.0,
+         11.0,
+         30.0,
+         60.0,
+         100.0
+        ],
+        "share_of_players_with_resignation_in_evaluation_half": 0.4945226917057903
+       },
+       "not_classified": {
+        "players": 20338,
+        "positions_evaluation_half": 531767,
+        "resignations_evaluation_half": 13808,
+        "share_of_band_positions_evaluation_half": 0.5565967824657994,
+        "share_of_band_positions_V_0.03_0.07": 0.5478133611085475,
+        "share_of_band_positions_V_0.30_0.50": 0.5628268618342245,
+        "positions_per_player_classifying_half_q10_25_50_75_90": [
+         0.0,
+         0.0,
+         0.0,
+         7.0,
+         19.0
+        ],
+        "positions_per_player_evaluation_half_q10_25_50_75_90": [
+         2.0,
+         6.0,
+         17.0,
+         36.0,
+         62.0
+        ],
+        "share_of_players_with_resignation_in_evaluation_half": 0.5356475562985544
+       },
+       "resignation_observed": {
+        "players": 5317,
+        "positions_evaluation_half": 339665,
+        "resignations_evaluation_half": 8261,
+        "share_of_band_positions_evaluation_half": 0.355524968860884,
+        "share_of_band_positions_V_0.03_0.07": 0.35143117064616924,
+        "share_of_band_positions_V_0.30_0.50": 0.35341981476612033,
+        "positions_per_player_classifying_half_q10_25_50_75_90": [
+         35.0,
+         44.0,
+         65.0,
+         104.0,
+         165.40000000000055
+        ],
+        "positions_per_player_evaluation_half_q10_25_50_75_90": [
+         5.0,
+         15.0,
+         39.0,
+         82.0,
+         148.0
+        ],
+        "share_of_players_with_resignation_in_evaluation_half": 0.707917998871544
+       }
+      }
+     }
+    }
+   },
+   "conditional_same_fit": {
+    "K1_ratio_V0.05": {
+     "est": 1.713470359603214,
+     "ci99": [
+      1.6597213535930646,
+      1.7685051112351002
+     ]
+    },
+    "K1_ratio_V0.40": {
+     "est": 1.9749501877613798,
+     "ci99": [
+      1.9288959648279265,
+      2.037247074834833
+     ]
+    },
+    "K2_slope_top_minus_bottom": {
+     "est": 0.07335664501336137,
+     "ci99": [
+      0.05034287792240902,
+      0.09557021419347995
+     ]
+    },
+    "K4_share_bottom_minus_top": {
+     "est": 0.003978993216146115,
+     "ci99": [
+      -0.005461724944692455,
+      0.013850553813704022
+     ]
+    },
+    "n_positions": 9903744,
+    "n_events": 187043
+   },
+   "point_estimates_refit": {
+    "K1_ratio_V0.05": 1.7134696574821562,
+    "K1_ratio_V0.40": 1.9749494171194835,
+    "K2_slope_top_minus_bottom": 0.07335665237220035,
+    "K4_share_bottom_minus_top": 0.003978915610733463,
+    "K3_within_player_OR_<1200": 24.274757286077776,
+    "K3_within_player_OR_1200-1599": 23.75304815524432,
+    "K3_within_player_OR_1600-1999": 22.052663898232126,
+    "K3_within_player_OR_2000+": 13.351935633283718
+   },
+   "full_pipeline": {
+    "K1_ratio_V0.05": {
+     "est": 1.7134696574821562,
+     "replications": 200,
+     "boot_mean": 1.7476110054007155,
+     "sd_full_pipeline": 0.03811862498127093,
+     "ci99_normal": [
+      1.6152825863796865,
+      1.811656728584626
+     ],
+     "ci99_percentile": [
+      1.668459854297682,
+      1.8638791913320583
+     ],
+     "min_max": [
+      1.667144475984087,
+      1.866937345734244
+     ],
+     "skewness": 0.351684441801422,
+     "cumulative": {
+      "50": {
+       "sd": 0.03117047182386338,
+       "ci99_normal": [
+        1.6331798428634245,
+        1.7937594721008878
+       ],
+       "ci99_percentile": [
+        1.6724243653930801,
+        1.8194673566751571
+       ]
+      },
+      "100": {
+       "sd": 0.03442532916639531,
+       "ci99_normal": [
+        1.6247958859532106,
+        1.8021434290111018
+       ],
+       "ci99_percentile": [
+        1.6677988601702474,
+        1.826876735767291
+       ]
+      },
+      "150": {
+       "sd": 0.035791635329822116,
+       "ci99_normal": [
+        1.6212765145046852,
+        1.8056628004596271
+       ],
+       "ci99_percentile": [
+        1.6681293572339646,
+        1.8364906978532454
+       ]
+      },
+      "200": {
+       "sd": 0.03811862498127093,
+       "ci99_normal": [
+        1.6152825863796865,
+        1.811656728584626
+       ],
+       "ci99_percentile": [
+        1.668459854297682,
+        1.8638791913320583
+       ]
+      }
+     }
+    },
+    "K1_ratio_V0.40": {
+     "est": 1.9749494171194835,
+     "replications": 200,
+     "boot_mean": 1.9511052899850472,
+     "sd_full_pipeline": 0.032446937503938476,
+     "ci99_normal": [
+      1.8913716448015698,
+      2.058527189437397
+     ],
+     "ci99_percentile": [
+      1.870231178355902,
+      2.02555101604354
+     ],
+     "min_max": [
+      1.8278084504467045,
+      2.0361108062139532
+     ],
+     "skewness": -0.10720492674269837,
+     "cumulative": {
+      "50": {
+       "sd": 0.03360306811134054,
+       "ci99_normal": [
+        1.8883936497083968,
+        2.0615051845305703
+       ],
+       "ci99_percentile": [
+        1.87594852868977,
+        2.0300705820794
+       ]
+      },
+      "100": {
+       "sd": 0.033928516649376746,
+       "ci99_normal": [
+        1.887555349828481,
+        2.0623434844104858
+       ],
+       "ci99_percentile": [
+        1.8815650295026634,
+        2.030857443264853
+       ]
+      },
+      "150": {
+       "sd": 0.03375821976988703,
+       "ci99_normal": [
+        1.8879940055203692,
+        2.061904828718598
+       ],
+       "ci99_percentile": [
+        1.8595722014942946,
+        2.0282042296541967
+       ]
+      },
+      "200": {
+       "sd": 0.032446937503938476,
+       "ci99_normal": [
+        1.8913716448015698,
+        2.058527189437397
+       ],
+       "ci99_percentile": [
+        1.870231178355902,
+        2.02555101604354
+       ]
+      }
+     }
+    },
+    "K2_slope_top_minus_bottom": {
+     "est": 0.07335665237220035,
+     "replications": 200,
+     "boot_mean": 0.05528907657564305,
+     "sd_full_pipeline": 0.014832056881185645,
+     "ci99_normal": [
+      0.035151805678375746,
+      0.11156149906602494
+     ],
+     "ci99_percentile": [
+      0.018325259235151204,
+      0.08922481066077026
+     ],
+     "min_max": [
+      0.01820955090096188,
+      0.09857470372746824
+     ],
+     "skewness": 0.04162192521588962,
+     "cumulative": {
+      "50": {
+       "sd": 0.012970547001956375,
+       "ci99_normal": [
+        0.03994673736753396,
+        0.10676656737686674
+       ],
+       "ci99_percentile": [
+        0.027199726099457453,
+        0.08582509900041684
+       ]
+      },
+      "100": {
+       "sd": 0.015078241795812181,
+       "ci99_normal": [
+        0.03451767536206271,
+        0.11219562938233799
+       ],
+       "ci99_percentile": [
+        0.02735202208224635,
+        0.09392324938775415
+       ]
+      },
+      "150": {
+       "sd": 0.01436926153527677,
+       "ci99_normal": [
+        0.03634388749027146,
+        0.11036941725412924
+       ],
+       "ci99_percentile": [
+        0.02646119253938366,
+        0.0915740300242622
+       ]
+      },
+      "200": {
+       "sd": 0.014832056881185645,
+       "ci99_normal": [
+        0.035151805678375746,
+        0.11156149906602494
+       ],
+       "ci99_percentile": [
+        0.018325259235151204,
+        0.08922481066077026
+       ]
+      }
+     }
+    },
+    "K4_share_bottom_minus_top": {
+     "est": 0.003978915610733463,
+     "replications": 200,
+     "boot_mean": 0.003879934930306512,
+     "sd_full_pipeline": 0.005130552939233815,
+     "ci99_normal": [
+      -0.009236512975346117,
+      0.017194344196813045
+     ],
+     "ci99_percentile": [
+      -0.007932248224550164,
+      0.016556788383565092
+     ],
+     "min_max": [
+      -0.011076649413764433,
+      0.01698440802445131
+     ],
+     "skewness": -0.22740065297067982,
+     "cumulative": {
+      "50": {
+       "sd": 0.005507695599033739,
+       "ci99_normal": [
+        -0.010207968088738695,
+        0.01816579931020562
+       ],
+       "ci99_percentile": [
+        -0.007532453544298281,
+        0.015879478931242155
+       ]
+      },
+      "100": {
+       "sd": 0.005326903803692409,
+       "ci99_normal": [
+        -0.009742279285098892,
+        0.01770011050656582
+       ],
+       "ci99_percentile": [
+        -0.009512349324657837,
+        0.015076830749381036
+       ]
+      },
+      "150": {
+       "sd": 0.005119552918289258,
+       "ci99_normal": [
+        -0.009208178799096514,
+        0.017166010020563442
+       ],
+       "ci99_percentile": [
+        -0.008722298774604,
+        0.014113407883183937
+       ]
+      },
+      "200": {
+       "sd": 0.005130552939233815,
+       "ci99_normal": [
+        -0.009236512975346117,
+        0.017194344196813045
+       ],
+       "ci99_percentile": [
+        -0.007932248224550164,
+        0.016556788383565092
+       ]
+      }
+     }
+    },
+    "K3_within_player_OR_<1200": {
+     "est": 24.274757286077776,
+     "replications": 200,
+     "boot_mean": 23.893952819418047,
+     "sd_full_pipeline": 1.3409993604584032,
+     "ci99_normal": [
+      20.82057184212776,
+      27.728942730027793
+     ],
+     "ci99_percentile": [
+      20.69464046871007,
+      28.762099611982098
+     ],
+     "min_max": [
+      20.434766284670232,
+      29.137502056806294
+     ],
+     "skewness": 0.4960417060895848,
+     "cumulative": {
+      "50": {
+       "sd": 1.4003436617821448,
+       "ci99_normal": [
+        20.667711051990036,
+        27.881803520165516
+       ],
+       "ci99_percentile": [
+        20.514421931414596,
+        26.35143080580856
+       ]
+      },
+      "100": {
+       "sd": 1.348642556488519,
+       "ci99_normal": [
+        20.800884273847743,
+        27.74863029830781
+       ],
+       "ci99_percentile": [
+        20.59570320360272,
+        27.770995922740354
+       ]
+      },
+      "150": {
+       "sd": 1.365615532842992,
+       "ci99_normal": [
+        20.757164784045685,
+        27.792349788109867
+       ],
+       "ci99_percentile": [
+        20.62934544759453,
+        28.856421834299734
+       ]
+      },
+      "200": {
+       "sd": 1.3409993604584032,
+       "ci99_normal": [
+        20.82057184212776,
+        27.728942730027793
+       ],
+       "ci99_percentile": [
+        20.69464046871007,
+        28.762099611982098
+       ]
+      }
+     }
+    },
+    "K3_within_player_OR_1200-1599": {
+     "est": 23.75304815524432,
+     "replications": 200,
+     "boot_mean": 23.236115423266266,
+     "sd_full_pipeline": 1.1153425281345564,
+     "ci99_normal": [
+      20.880116191739255,
+      26.625980118749382
+     ],
+     "ci99_percentile": [
+      20.86536972557675,
+      25.68944610980708
+     ],
+     "min_max": [
+      20.468363638333834,
+      25.9391729682426
+     ],
+     "skewness": 0.10481199424920595,
+     "cumulative": {
+      "50": {
+       "sd": 1.0283363791263205,
+       "ci99_normal": [
+        21.104229179634835,
+        26.4018671308538
+       ],
+       "ci99_percentile": [
+        20.997954887315192,
+        25.735886066835203
+       ]
+      },
+      "100": {
+       "sd": 1.0769014040048523,
+       "ci99_normal": [
+        20.979133965597484,
+        26.526962344891153
+       ],
+       "ci99_percentile": [
+        20.901873499496688,
+        25.81493699344302
+       ]
+      },
+      "150": {
+       "sd": 1.1148882983044088,
+       "ci99_normal": [
+        20.88128621024468,
+        26.624810100243955
+       ],
+       "ci99_percentile": [
+        20.91930217043427,
+        25.75219155162505
+       ]
+      },
+      "200": {
+       "sd": 1.1153425281345564,
+       "ci99_normal": [
+        20.880116191739255,
+        26.625980118749382
+       ],
+       "ci99_percentile": [
+        20.86536972557675,
+        25.68944610980708
+       ]
+      }
+     }
+    },
+    "K3_within_player_OR_1600-1999": {
+     "est": 22.052663898232126,
+     "replications": 200,
+     "boot_mean": 21.67129785863183,
+     "sd_full_pipeline": 0.7553261091984395,
+     "ci99_normal": [
+      20.107072775103784,
+      23.998255021360468
+     ],
+     "ci99_percentile": [
+      20.0653199931604,
+      23.946457155395866
+     ],
+     "min_max": [
+      19.806843385670184,
+      23.977817087346263
+     ],
+     "skewness": 0.13416909329194915,
+     "cumulative": {
+      "50": {
+       "sd": 0.7282299865751717,
+       "ci99_normal": [
+        20.176867761673194,
+        23.92846003479106
+       ],
+       "ci99_percentile": [
+        20.160719068563996,
+        23.087697856652653
+       ]
+      },
+      "100": {
+       "sd": 0.7105411187721938,
+       "ci99_normal": [
+        20.22243126564393,
+        23.88289653082032
+       ],
+       "ci99_percentile": [
+        19.937581682619054,
+        23.084935803291376
+       ]
+      },
+      "150": {
+       "sd": 0.7355889380624931,
+       "ci99_normal": [
+        20.15791235881487,
+        23.947415437649383
+       ],
+       "ci99_percentile": [
+        20.003611125522525,
+        23.569107642935375
+       ]
+      },
+      "200": {
+       "sd": 0.7553261091984395,
+       "ci99_normal": [
+        20.107072775103784,
+        23.998255021360468
+       ],
+       "ci99_percentile": [
+        20.0653199931604,
+        23.946457155395866
+       ]
+      }
+     }
+    },
+    "K3_within_player_OR_2000+": {
+     "est": 13.351935633283718,
+     "replications": 200,
+     "boot_mean": 13.069650494057004,
+     "sd_full_pipeline": 0.5202452137451679,
+     "ci99_normal": [
+      12.011872768534152,
+      14.691998498033284
+     ],
+     "ci99_percentile": [
+      11.716023229041761,
+      14.289644624816315
+     ],
+     "min_max": [
+      11.68089746485234,
+      14.620369434589891
+     ],
+     "skewness": 0.026371836502124026,
+     "cumulative": {
+      "50": {
+       "sd": 0.5256547553099717,
+       "ci99_normal": [
+        11.997938712871962,
+        14.705932553695474
+       ],
+       "ci99_percentile": [
+        11.797733600077665,
+        14.41985227962501
+       ]
+      },
+      "100": {
+       "sd": 0.5203451392170414,
+       "ci99_normal": [
+        12.011615377575884,
+        14.692255888991552
+       ],
+       "ci99_percentile": [
+        11.880931416055285,
+        14.362956494638633
+       ]
+      },
+      "150": {
+       "sd": 0.5217068522135115,
+       "ci99_normal": [
+        12.008107837341385,
+        14.695763429226051
+       ],
+       "ci99_percentile": [
+        11.707197660149946,
+        14.372741310689072
+       ]
+      },
+      "200": {
+       "sd": 0.5202452137451679,
+       "ci99_normal": [
+        12.011872768534152,
+        14.691998498033284
+       ],
+       "ci99_percentile": [
+        11.716023229041761,
+        14.289644624816315
+       ]
+      }
+     }
+    }
+   }
+  },
+  "rapid": {
+   "samples": {
+    "by_band": {
+     "<1200": {
+      "players": 56316,
+      "games": 67167,
+      "positions": 2082088,
+      "resignations": 23934,
+      "positions_from_games_the_player_resigned": 563970,
+      "K3_players_with_positions_in_both_value_strata_and_nonzero_weight": 8784,
+      "K5_players_with_100plus_positions": 4068,
+      "K5_of_these_without_resignation": 1846,
+      "positions_V_0.03_0.07": 216189,
+      "resignations_V_0.03_0.07": 5115,
+      "positions_V_0.30_0.50": 678006,
+      "resignations_V_0.30_0.50": 3103,
+      "training_population_positions_V_0.03_0.07": 169581,
+      "training_population_positions_V_0.30_0.50": 479536
+     },
+     "1200-1599": {
+      "players": 77911,
+      "games": 103425,
+      "positions": 2787515,
+      "resignations": 50387,
+      "positions_from_games_the_player_resigned": 1107982,
+      "K3_players_with_positions_in_both_value_strata_and_nonzero_weight": 18965,
+      "K5_players_with_100plus_positions": 5711,
+      "K5_of_these_without_resignation": 1727,
+      "positions_V_0.03_0.07": 263177,
+      "resignations_V_0.03_0.07": 10702,
+      "positions_V_0.30_0.50": 942599,
+      "resignations_V_0.30_0.50": 6563,
+      "training_population_positions_V_0.03_0.07": 171563,
+      "training_population_positions_V_0.30_0.50": 550201
+     },
+     "1600-1999": {
+      "players": 58700,
+      "games": 88580,
+      "positions": 2151147,
+      "resignations": 51729,
+      "positions_from_games_the_player_resigned": 1087718,
+      "K3_players_with_positions_in_both_value_strata_and_nonzero_weight": 18064,
+      "K5_players_with_100plus_positions": 4669,
+      "K5_of_these_without_resignation": 904,
+      "positions_V_0.03_0.07": 173322,
+      "resignations_V_0.03_0.07": 9946,
+      "positions_V_0.30_0.50": 726156,
+      "resignations_V_0.30_0.50": 7180,
+      "training_population_positions_V_0.03_0.07": 90613,
+      "training_population_positions_V_0.30_0.50": 344031
+     },
+     "2000+": {
+      "players": 16255,
+      "games": 28158,
+      "positions": 634111,
+      "resignations": 17408,
+      "positions_from_games_the_player_resigned": 345080,
+      "K3_players_with_positions_in_both_value_strata_and_nonzero_weight": 5745,
+      "K5_players_with_100plus_positions": 1437,
+      "K5_of_these_without_resignation": 183,
+      "positions_V_0.03_0.07": 48389,
+      "resignations_V_0.03_0.07": 2960,
+      "positions_V_0.30_0.50": 198162,
+      "resignations_V_0.30_0.50": 2347,
+      "training_population_positions_V_0.03_0.07": 22221,
+      "training_population_positions_V_0.30_0.50": 86402
+     }
+    },
+    "training": {
+     "positions_all": 7654861,
+     "positions_in_training_population": 4550111,
+     "games_in_training_population": 172975,
+     "rows_available_per_fold_before_cap": [
+      3634758,
+      3639487,
+      3636259,
+      3644439,
+      3645501
+     ],
+     "cap_rows_per_fold": 1200000,
+     "folds": "five, by game (game code modulo 5)",
+     "model_settings": {
+      "max_iter": 150,
+      "learning_rate": 0.1,
+      "max_leaf_nodes": 63,
+      "min_samples_leaf": 200,
+      "l2_regularization": 1.0,
+      "random_state": 29
+     },
+     "features": [
+      "cp",
+      "mate_against",
+      "mate_dist",
+      "elo",
+      "elo_diff",
+      "clk",
+      "clk_opp",
+      "clk_share",
+      "clk_opp_share",
+      "inc",
+      "ply",
+      "stm",
+      "mat",
+      "mat_opp",
+      "drop2",
+      "dur"
+     ]
+    },
+    "split": {
+     "classified_in_half_0": {
+      "<1200": {
+       "no_resignation_observed": {
+        "players": 3194,
+        "positions_evaluation_half": 149676,
+        "resignations_evaluation_half": 899,
+        "share_of_band_positions_evaluation_half": 0.14416542094962168,
+        "share_of_band_positions_V_0.03_0.07": 0.17103444437229237,
+        "share_of_band_positions_V_0.30_0.50": 0.13219402156582538,
+        "positions_per_player_classifying_half_q10_25_50_75_90": [
+         33.0,
+         40.0,
+         55.0,
+         80.0,
+         117.0
+        ],
+        "positions_per_player_evaluation_half_q10_25_50_75_90": [
+         4.0,
+         14.0,
+         33.0,
+         62.0,
+         102.0
+        ],
+        "share_of_players_with_resignation_in_evaluation_half": 0.2366938008766437
+       },
+       "not_classified": {
+        "players": 28093,
+        "positions_evaluation_half": 765657,
+        "resignations_evaluation_half": 9124,
+        "share_of_band_positions_evaluation_half": 0.7374680223150303,
+        "share_of_band_positions_V_0.03_0.07": 0.7302058498845051,
+        "share_of_band_positions_V_0.30_0.50": 0.7380330927944633,
+        "positions_per_player_classifying_half_q10_25_50_75_90": [
+         0.0,
+         0.0,
+         0.0,
+         0.0,
+         13.0
+        ],
+        "positions_per_player_evaluation_half_q10_25_50_75_90": [
+         2.0,
+         7.0,
+         20.0,
+         39.0,
+         63.0
+        ],
+        "share_of_players_with_resignation_in_evaluation_half": 0.29081977716868973
+       },
+       "resignation_observed": {
+        "players": 2642,
+        "positions_evaluation_half": 122891,
+        "resignations_evaluation_half": 1939,
+        "share_of_band_positions_evaluation_half": 0.11836655673534806,
+        "share_of_band_positions_V_0.03_0.07": 0.0987597057432025,
+        "share_of_band_positions_V_0.30_0.50": 0.12977288563971134,
+        "positions_per_player_classifying_half_q10_25_50_75_90": [
+         34.0,
+         42.0,
+         60.0,
+         94.0,
+         141.0
+        ],
+        "positions_per_player_evaluation_half_q10_25_50_75_90": [
+         3.1000000000000227,
+         13.0,
+         31.0,
+         61.0,
+         108.0
+        ],
+        "share_of_players_with_resignation_in_evaluation_half": 0.5015140045420137
+       }
+      },
+      "1200-1599": {
+       "no_resignation_observed": {
+        "players": 3241,
+        "positions_evaluation_half": 142962,
+        "resignations_evaluation_half": 1376,
+        "share_of_band_positions_evaluation_half": 0.1016544210450719,
+        "share_of_band_positions_V_0.03_0.07": 0.12553770387146787,
+        "share_of_band_positions_V_0.30_0.50": 0.09113668084820152,
+        "positions_per_player_classifying_half_q10_25_50_75_90": [
+         33.0,
+         39.0,
+         54.0,
+         79.0,
+         114.0
+        ],
+        "positions_per_player_evaluation_half_q10_25_50_75_90": [
+         3.0,
+         11.0,
+         30.0,
+         60.0,
+         102.0
+        ],
+        "share_of_players_with_resignation_in_evaluation_half": 0.3369330453563715
+       },
+       "not_classified": {
+        "players": 39258,
+        "positions_evaluation_half": 1026847,
+        "resignations_evaluation_half": 19112,
+        "share_of_band_positions_evaluation_half": 0.7301488317655667,
+        "share_of_band_positions_V_0.03_0.07": 0.7153703506665248,
+        "share_of_band_positions_V_0.30_0.50": 0.7356096658651017,
+        "positions_per_player_classifying_half_q10_25_50_75_90": [
+         0.0,
+         0.0,
+         0.0,
+         1.0,
+         15.0
+        ],
+        "positions_per_player_evaluation_half_q10_25_50_75_90": [
+         2.0,
+         6.0,
+         17.0,
+         37.0,
+         62.0
+        ],
+        "share_of_players_with_resignation_in_evaluation_half": 0.41787661113658364
+       },
+       "resignation_observed": {
+        "players": 5297,
+        "positions_evaluation_half": 236544,
+        "resignations_evaluation_half": 4959,
+        "share_of_band_positions_evaluation_half": 0.16819674718936142,
+        "share_of_band_positions_V_0.03_0.07": 0.15909194546200733,
+        "share_of_band_positions_V_0.30_0.50": 0.1732536532866968,
+        "positions_per_player_classifying_half_q10_25_50_75_90": [
+         34.0,
+         41.0,
+         58.0,
+         88.0,
+         136.0
+        ],
+        "positions_per_player_evaluation_half_q10_25_50_75_90": [
+         4.0,
+         12.0,
+         30.0,
+         60.0,
+         103.0
+        ],
+        "share_of_players_with_resignation_in_evaluation_half": 0.60128374551633
+       }
+      },
+      "1600-1999": {
+       "no_resignation_observed": {
+        "players": 1925,
+        "positions_evaluation_half": 83638,
+        "resignations_evaluation_half": 1083,
+        "share_of_band_positions_evaluation_half": 0.07739393473917787,
+        "share_of_band_positions_V_0.03_0.07": 0.10453617236078287,
+        "share_of_band_positions_V_0.30_0.50": 0.0664057042834172,
+        "positions_per_player_classifying_half_q10_25_50_75_90": [
+         33.0,
+         39.0,
+         52.0,
+         77.0,
+         112.0
+        ],
+        "positions_per_player_evaluation_half_q10_25_50_75_90": [
+         4.0,
+         11.0,
+         29.0,
+         60.0,
+         98.0
+        ],
+        "share_of_players_with_resignation_in_evaluation_half": 0.4425974025974026
+       },
+       "not_classified": {
+        "players": 29925,
+        "positions_evaluation_half": 767174,
+        "resignations_evaluation_half": 19075,
+        "share_of_band_positions_evaluation_half": 0.7098999795498941,
+        "share_of_band_positions_V_0.03_0.07": 0.6915999357547667,
+        "share_of_band_positions_V_0.30_0.50": 0.7137147693934405,
+        "positions_per_player_classifying_half_q10_25_50_75_90": [
+         0.0,
+         0.0,
+         0.0,
+         3.0,
+         16.0
+        ],
+        "positions_per_player_evaluation_half_q10_25_50_75_90": [
+         2.0,
+         6.0,
+         17.0,
+         35.0,
+         61.0
+        ],
+        "share_of_players_with_resignation_in_evaluation_half": 0.5262155388471178
+       },
+       "resignation_observed": {
+        "players": 5229,
+        "positions_evaluation_half": 229867,
+        "resignations_evaluation_half": 5783,
+        "share_of_band_positions_evaluation_half": 0.21270608571092803,
+        "share_of_band_positions_V_0.03_0.07": 0.20386389188445037,
+        "share_of_band_positions_V_0.30_0.50": 0.21987952632314228,
+        "positions_per_player_classifying_half_q10_25_50_75_90": [
+         34.0,
+         41.0,
+         58.0,
+         88.0,
+         131.0
+        ],
+        "positions_per_player_evaluation_half_q10_25_50_75_90": [
+         4.0,
+         12.0,
+         30.0,
+         60.0,
+         101.0
+        ],
+        "share_of_players_with_resignation_in_evaluation_half": 0.6756550009562058
+       }
+      },
+      "2000+": {
+       "no_resignation_observed": {
+        "players": 437,
+        "positions_evaluation_half": 19270,
+        "resignations_evaluation_half": 306,
+        "share_of_band_positions_evaluation_half": 0.060965192576609865,
+        "share_of_band_positions_V_0.03_0.07": 0.0778528560036933,
+        "share_of_band_positions_V_0.30_0.50": 0.05410583205614262,
+        "positions_per_player_classifying_half_q10_25_50_75_90": [
+         33.0,
+         39.0,
+         54.0,
+         78.0,
+         103.2000000000001
+        ],
+        "positions_per_player_evaluation_half_q10_25_50_75_90": [
+         3.0,
+         10.0,
+         27.0,
+         56.0,
+         110.40000000000003
+        ],
+        "share_of_players_with_resignation_in_evaluation_half": 0.5080091533180778
+       },
+       "not_classified": {
+        "players": 8132,
+        "positions_evaluation_half": 208762,
+        "resignations_evaluation_half": 6015,
+        "share_of_band_positions_evaluation_half": 0.6604678532785796,
+        "share_of_band_positions_V_0.03_0.07": 0.6464515045956268,
+        "share_of_band_positions_V_0.30_0.50": 0.6636081309994354,
+        "positions_per_player_classifying_half_q10_25_50_75_90": [
+         0.0,
+         0.0,
+         0.0,
+         5.0,
+         17.0
+        ],
+        "positions_per_player_evaluation_half_q10_25_50_75_90": [
+         2.0,
+         6.0,
+         17.0,
+         36.0,
+         62.0
+        ],
+        "share_of_players_with_resignation_in_evaluation_half": 0.5940727988194786
+       },
+       "resignation_observed": {
+        "players": 1774,
+        "positions_evaluation_half": 88050,
+        "resignations_evaluation_half": 2378,
+        "share_of_band_positions_evaluation_half": 0.27856695414481053,
+        "share_of_band_positions_V_0.03_0.07": 0.2756956394006799,
+        "share_of_band_positions_V_0.30_0.50": 0.28228603694442206,
+        "positions_per_player_classifying_half_q10_25_50_75_90": [
+         34.0,
+         43.0,
+         60.0,
+         91.0,
+         139.0
+        ],
+        "positions_per_player_evaluation_half_q10_25_50_75_90": [
+         4.0,
+         13.0,
+         34.0,
+         68.75,
+         112.70000000000005
+        ],
+        "share_of_players_with_resignation_in_evaluation_half": 0.7412626832018039
+       }
+      }
+     },
+     "classified_in_half_1": {
+      "<1200": {
+       "no_resignation_observed": {
+        "players": 3163,
+        "positions_evaluation_half": 149270,
+        "resignations_evaluation_half": 842,
+        "share_of_band_positions_evaluation_half": 0.1429975552370807,
+        "share_of_band_positions_V_0.03_0.07": 0.16551036976898664,
+        "share_of_band_positions_V_0.30_0.50": 0.13070770536540513,
+        "positions_per_player_classifying_half_q10_25_50_75_90": [
+         33.0,
+         40.0,
+         55.0,
+         81.0,
+         115.0
+        ],
+        "positions_per_player_evaluation_half_q10_25_50_75_90": [
+         3.0,
+         13.0,
+         34.0,
+         65.0,
+         105.0
+        ],
+        "share_of_players_with_resignation_in_evaluation_half": 0.22636737274739172
+       },
+       "not_classified": {
+        "players": 28064,
+        "positions_evaluation_half": 767995,
+        "resignations_evaluation_half": 9111,
+        "share_of_band_positions_evaluation_half": 0.7357232359771004,
+        "share_of_band_positions_V_0.03_0.07": 0.7321296774669718,
+        "share_of_band_positions_V_0.30_0.50": 0.7388498240609215,
+        "positions_per_player_classifying_half_q10_25_50_75_90": [
+         0.0,
+         0.0,
+         0.0,
+         0.0,
+         13.0
+        ],
+        "positions_per_player_evaluation_half_q10_25_50_75_90": [
+         2.0,
+         7.0,
+         20.0,
+         39.0,
+         63.0
+        ],
+        "share_of_players_with_resignation_in_evaluation_half": 0.29179732041049034
+       },
+       "resignation_observed": {
+        "players": 2685,
+        "positions_evaluation_half": 126599,
+        "resignations_evaluation_half": 2019,
+        "share_of_band_positions_evaluation_half": 0.12127920878581884,
+        "share_of_band_positions_V_0.03_0.07": 0.10235995276404163,
+        "share_of_band_positions_V_0.30_0.50": 0.1304424705736734,
+        "positions_per_player_classifying_half_q10_25_50_75_90": [
+         34.0,
+         42.0,
+         59.0,
+         91.0,
+         143.0
+        ],
+        "positions_per_player_evaluation_half_q10_25_50_75_90": [
+         4.0,
+         13.0,
+         31.0,
+         62.0,
+         110.0
+        ],
+        "share_of_players_with_resignation_in_evaluation_half": 0.5098696461824953
+       }
+      },
+      "1200-1599": {
+       "no_resignation_observed": {
+        "players": 3340,
+        "positions_evaluation_half": 147632,
+        "resignations_evaluation_half": 1502,
+        "share_of_band_positions_evaluation_half": 0.10688970591429535,
+        "share_of_band_positions_V_0.03_0.07": 0.1331773037789041,
+        "share_of_band_positions_V_0.30_0.50": 0.09621880508843066,
+        "positions_per_player_classifying_half_q10_25_50_75_90": [
+         33.0,
+         39.0,
+         53.0,
+         79.0,
+         115.0
+        ],
+        "positions_per_player_evaluation_half_q10_25_50_75_90": [
+         4.0,
+         12.0,
+         31.0,
+         61.0,
+         101.0
+        ],
+        "share_of_players_with_resignation_in_evaluation_half": 0.36347305389221557
+       },
+       "not_classified": {
+        "players": 38984,
+        "positions_evaluation_half": 1006623,
+        "resignations_evaluation_half": 18647,
+        "share_of_band_positions_evaluation_half": 0.7288232662062814,
+        "share_of_band_positions_V_0.03_0.07": 0.7166847772399486,
+        "share_of_band_positions_V_0.30_0.50": 0.7335749459691601,
+        "positions_per_player_classifying_half_q10_25_50_75_90": [
+         0.0,
+         0.0,
+         0.0,
+         1.0,
+         15.0
+        ],
+        "positions_per_player_evaluation_half_q10_25_50_75_90": [
+         2.0,
+         6.0,
+         17.0,
+         36.0,
+         61.0
+        ],
+        "share_of_players_with_resignation_in_evaluation_half": 0.41519597783706136
+       },
+       "resignation_observed": {
+        "players": 5209,
+        "positions_evaluation_half": 226907,
+        "resignations_evaluation_half": 4791,
+        "share_of_band_positions_evaluation_half": 0.16428702787942326,
+        "share_of_band_positions_V_0.03_0.07": 0.15013791898114728,
+        "share_of_band_positions_V_0.30_0.50": 0.17020624894240924,
+        "positions_per_player_classifying_half_q10_25_50_75_90": [
+         34.0,
+         42.0,
+         59.0,
+         89.0,
+         134.0
+        ],
+        "positions_per_player_evaluation_half_q10_25_50_75_90": [
+         3.0,
+         12.0,
+         30.0,
+         59.0,
+         98.0
+        ],
+        "share_of_players_with_resignation_in_evaluation_half": 0.6058744480706469
+       }
+      },
+      "1600-1999": {
+       "no_resignation_observed": {
+        "players": 1998,
+        "positions_evaluation_half": 85389,
+        "resignations_evaluation_half": 1159,
+        "share_of_band_positions_evaluation_half": 0.07976791459436433,
+        "share_of_band_positions_V_0.03_0.07": 0.10559914573564232,
+        "share_of_band_positions_V_0.30_0.50": 0.06882084315294783,
+        "positions_per_player_classifying_half_q10_25_50_75_90": [
+         33.0,
+         39.0,
+         54.0,
+         78.0,
+         109.0
+        ],
+        "positions_per_player_evaluation_half_q10_25_50_75_90": [
+         3.0,
+         11.0,
+         29.0,
+         59.0,
+         98.0
+        ],
+        "share_of_players_with_resignation_in_evaluation_half": 0.4494494494494494
+       },
+       "not_classified": {
+        "players": 29762,
+        "positions_evaluation_half": 752679,
+        "resignations_evaluation_half": 18797,
+        "share_of_band_positions_evaluation_half": 0.7031307801821259,
+        "share_of_band_positions_V_0.03_0.07": 0.6857096429732114,
+        "share_of_band_positions_V_0.30_0.50": 0.7089341645042745,
+        "positions_per_player_classifying_half_q10_25_50_75_90": [
+         0.0,
+         0.0,
+         0.0,
+         3.0,
+         16.0
+        ],
+        "positions_per_player_evaluation_half_q10_25_50_75_90": [
+         2.0,
+         6.0,
+         16.0,
+         35.0,
+         61.0
+        ],
+        "share_of_players_with_resignation_in_evaluation_half": 0.5252335192527384
+       },
+       "resignation_observed": {
+        "players": 5181,
+        "positions_evaluation_half": 232400,
+        "resignations_evaluation_half": 5832,
+        "share_of_band_positions_evaluation_half": 0.2171013052235097,
+        "share_of_band_positions_V_0.03_0.07": 0.2086912112911463,
+        "share_of_band_positions_V_0.30_0.50": 0.2222449923427777,
+        "positions_per_player_classifying_half_q10_25_50_75_90": [
+         34.0,
+         41.0,
+         58.0,
+         89.0,
+         131.0
+        ],
+        "positions_per_player_evaluation_half_q10_25_50_75_90": [
+         4.0,
+         12.0,
+         30.0,
+         61.0,
+         107.0
+        ],
+        "share_of_players_with_resignation_in_evaluation_half": 0.6786334684423856
+       }
+      },
+      "2000+": {
+       "no_resignation_observed": {
+        "players": 453,
+        "positions_evaluation_half": 19139,
+        "resignations_evaluation_half": 342,
+        "share_of_band_positions_evaluation_half": 0.06018004647374925,
+        "share_of_band_positions_V_0.03_0.07": 0.06807263252178161,
+        "share_of_band_positions_V_0.30_0.50": 0.05440163255409856,
+        "positions_per_player_classifying_half_q10_25_50_75_90": [
+         33.0,
+         38.0,
+         52.0,
+         79.0,
+         110.0
+        ],
+        "positions_per_player_evaluation_half_q10_25_50_75_90": [
+         3.200000000000003,
+         12.0,
+         29.0,
+         58.0,
+         90.80000000000001
+        ],
+        "share_of_players_with_resignation_in_evaluation_half": 0.5320088300220751
+       },
+       "not_classified": {
+        "players": 8191,
+        "positions_evaluation_half": 212883,
+        "resignations_evaluation_half": 5928,
+        "share_of_band_positions_evaluation_half": 0.6693823519238812,
+        "share_of_band_positions_V_0.03_0.07": 0.6653366989658822,
+        "share_of_band_positions_V_0.30_0.50": 0.6675994585092841,
+        "positions_per_player_classifying_half_q10_25_50_75_90": [
+         0.0,
+         0.0,
+         0.0,
+         4.0,
+         17.0
+        ],
+        "positions_per_player_evaluation_half_q10_25_50_75_90": [
+         2.0,
+         6.0,
+         17.0,
+         35.0,
+         63.0
+        ],
+        "share_of_players_with_resignation_in_evaluation_half": 0.5856427786595043
+       },
+       "resignation_observed": {
+        "players": 1811,
+        "positions_evaluation_half": 86007,
+        "resignations_evaluation_half": 2439,
+        "share_of_band_positions_evaluation_half": 0.27043760160236957,
+        "share_of_band_positions_V_0.03_0.07": 0.26659066851233615,
+        "share_of_band_positions_V_0.30_0.50": 0.2779989089366173,
+        "positions_per_player_classifying_half_q10_25_50_75_90": [
+         33.0,
+         42.0,
+         60.0,
+         93.0,
+         139.0
+        ],
+        "positions_per_player_evaluation_half_q10_25_50_75_90": [
+         5.0,
+         12.0,
+         31.0,
+         64.0,
+         108.0
+        ],
+        "share_of_players_with_resignation_in_evaluation_half": 0.7531750414135836
+       }
+      }
+     }
+    }
+   },
+   "conditional_same_fit": {
+    "K1_ratio_V0.05": {
+     "est": 2.3057462430251885,
+     "ci99": [
+      2.2033541945478854,
+      2.397834368500441
+     ]
+    },
+    "K1_ratio_V0.40": {
+     "est": 2.3284146679311566,
+     "ci99": [
+      2.2194381532588032,
+      2.447319287186951
+     ]
+    },
+    "K2_slope_top_minus_bottom": {
+     "est": -0.0056610222154913625,
+     "ci99": [
+      -0.031850740754268185,
+      0.025416791287229915
+     ]
+    },
+    "K4_share_bottom_minus_top": {
+     "est": 0.0026212661871044818,
+     "ci99": [
+      -0.009886638666154877,
+      0.013530369558008818
+     ]
+    },
+    "n_positions": 7654861,
+    "n_events": 143458
+   },
+   "point_estimates_refit": {
+    "K1_ratio_V0.05": 2.305736084838268,
+    "K1_ratio_V0.40": 2.328438102906652,
+    "K2_slope_top_minus_bottom": -0.005652769789031842,
+    "K4_share_bottom_minus_top": 0.002621246308973507,
+    "K3_within_player_OR_<1200": 28.18264775257823,
+    "K3_within_player_OR_1200-1599": 26.584460482179523,
+    "K3_within_player_OR_1600-1999": 24.09029608165866,
+    "K3_within_player_OR_2000+": 17.791477318289086
+   },
+   "full_pipeline": {
+    "K1_ratio_V0.05": {
+     "est": 2.305736084838268,
+     "replications": 200,
+     "boot_mean": 2.337117683715468,
+     "sd_full_pipeline": 0.0679617183491724,
+     "ci99_normal": [
+      2.130678299436122,
+      2.4807938702404138
+     ],
+     "ci99_percentile": [
+      2.1971008538745793,
+      2.510296096775154
+     ],
+     "min_max": [
+      2.1261163703790884,
+      2.5133631528967886
+     ],
+     "skewness": -0.030317461685708473,
+     "cumulative": {
+      "50": {
+       "sd": 0.06173620139174979,
+       "ci99_normal": [
+        2.1467141684226982,
+        2.4647580012538377
+       ],
+       "ci99_percentile": [
+        2.215303792144744,
+        2.4994633319375628
+       ]
+      },
+      "100": {
+       "sd": 0.062344938926912535,
+       "ci99_normal": [
+        2.145146164443616,
+        2.46632600523292
+       ],
+       "ci99_percentile": [
+        2.2149051033936167,
+        2.5118373310071314
+       ]
+      },
+      "150": {
+       "sd": 0.0668347730333877,
+       "ci99_normal": [
+        2.133581118200018,
+        2.477891051476518
+       ],
+       "ci99_percentile": [
+        2.1862726687721263,
+        2.5110667138911427
+       ]
+      },
+      "200": {
+       "sd": 0.0679617183491724,
+       "ci99_normal": [
+        2.130678299436122,
+        2.4807938702404138
+       ],
+       "ci99_percentile": [
+        2.1971008538745793,
+        2.510296096775154
+       ]
+      }
+     }
+    },
+    "K1_ratio_V0.40": {
+     "est": 2.328438102906652,
+     "replications": 200,
+     "boot_mean": 2.3304816818502956,
+     "sd_full_pipeline": 0.056584969504552766,
+     "ci99_normal": [
+      2.1826848805172183,
+      2.4741913252960854
+     ],
+     "ci99_percentile": [
+      2.1825644347517024,
+      2.476580018195246
+     ],
+     "min_max": [
+      2.180986155515937,
+      2.5224565626737614
+     ],
+     "skewness": 0.11857480398311199,
+     "cumulative": {
+      "50": {
+       "sd": 0.05137743889125635,
+       "ci99_normal": [
+        2.1960985904515944,
+        2.4607776153617094
+       ],
+       "ci99_percentile": [
+        2.227148178492153,
+        2.4370716663985474
+       ]
+      },
+      "100": {
+       "sd": 0.05529180903505089,
+       "ci99_normal": [
+        2.186015841144163,
+        2.4708603646691407
+       ],
+       "ci99_percentile": [
+        2.2280613776424256,
+        2.499633558134198
+       ]
+      },
+      "150": {
+       "sd": 0.05372725642693552,
+       "ci99_normal": [
+        2.190045861593538,
+        2.466830344219766
+       ],
+       "ci99_percentile": [
+        2.184238925340176,
+        2.488106788164722
+       ]
+      },
+      "200": {
+       "sd": 0.056584969504552766,
+       "ci99_normal": [
+        2.1826848805172183,
+        2.4741913252960854
+       ],
+       "ci99_percentile": [
+        2.1825644347517024,
+        2.476580018195246
+       ]
+      }
+     }
+    },
+    "K2_slope_top_minus_bottom": {
+     "est": -0.005652769789031842,
+     "replications": 200,
+     "boot_mean": -0.0126077087342957,
+     "sd_full_pipeline": 0.01797996284904334,
+     "ci99_normal": [
+      -0.05196608490850916,
+      0.040660545330445476
+     ],
+     "ci99_percentile": [
+      -0.05821309143654834,
+      0.029481482172290574
+     ],
+     "min_max": [
+      -0.05883901464008057,
+      0.031053570355927262
+     ],
+     "skewness": -0.13008354702670352,
+     "cumulative": {
+      "50": {
+       "sd": 0.01655072425911725,
+       "ci99_normal": [
+        -0.04828461027188685,
+        0.03697907069382317
+       ],
+       "ci99_percentile": [
+        -0.04907663305454963,
+        0.01961581922193616
+       ]
+      },
+      "100": {
+       "sd": 0.016961622347355678,
+       "ci99_normal": [
+        -0.04934301360688537,
+        0.03803747402882169
+       ],
+       "ci99_percentile": [
+        -0.05852762570968011,
+        0.026353402970210667
+       ]
+      },
+      "150": {
+       "sd": 0.017172152096484795,
+       "ci99_normal": [
+        -0.04988530230321381,
+        0.038579762725150124
+       ],
+       "ci99_percentile": [
+        -0.05837035857311423,
+        0.029570784132633705
+       ]
+      },
+      "200": {
+       "sd": 0.01797996284904334,
+       "ci99_normal": [
+        -0.05196608490850916,
+        0.040660545330445476
+       ],
+       "ci99_percentile": [
+        -0.05821309143654834,
+        0.029481482172290574
+       ]
+      }
+     }
+    },
+    "K4_share_bottom_minus_top": {
+     "est": 0.002621246308973507,
+     "replications": 200,
+     "boot_mean": -0.0008444214770568819,
+     "sd_full_pipeline": 0.006644309756099429,
+     "ci99_normal": [
+      -0.014493361439063258,
+      0.019735854057010272
+     ],
+     "ci99_percentile": [
+      -0.01637733195264239,
+      0.015645305919468683
+     ],
+     "min_max": [
+      -0.01860780697996478,
+      0.02156600860796612
+     ],
+     "skewness": 0.03613277033987615,
+     "cumulative": {
+      "50": {
+       "sd": 0.0060951821072532195,
+       "ci99_normal": [
+        -0.01307890235172508,
+        0.018321394969672094
+       ],
+       "ci99_percentile": [
+        -0.014777982406548047,
+        0.009649080810255518
+       ]
+      },
+      "100": {
+       "sd": 0.00619432720685639,
+       "ci99_normal": [
+        -0.013334283204234344,
+        0.018576775822181358
+       ],
+       "ci99_percentile": [
+        -0.016883503723928623,
+        0.01193369736478511
+       ]
+      },
+      "150": {
+       "sd": 0.006249765019817962,
+       "ci99_normal": [
+        -0.013477081547188682,
+        0.018719574165135696
+       ],
+       "ci99_percentile": [
+        -0.016012643493607332,
+        0.015054084836839293
+       ]
+      },
+      "200": {
+       "sd": 0.006644309756099429,
+       "ci99_normal": [
+        -0.014493361439063258,
+        0.019735854057010272
+       ],
+       "ci99_percentile": [
+        -0.01637733195264239,
+        0.015645305919468683
+       ]
+      }
+     }
+    },
+    "K3_within_player_OR_<1200": {
+     "est": 28.18264775257823,
+     "replications": 200,
+     "boot_mean": 27.24112247238344,
+     "sd_full_pipeline": 1.5254126689477296,
+     "ci99_normal": [
+      24.253445105311467,
+      32.11185039984499
+     ],
+     "ci99_percentile": [
+      24.298636474698096,
+      30.966277876557353
+     ],
+     "min_max": [
+      24.147221290905136,
+      32.916307455027926
+     ],
+     "skewness": 0.4517495405794276,
+     "cumulative": {
+      "50": {
+       "sd": 1.5819943804266527,
+       "ci99_normal": [
+        24.10770027503991,
+        32.25759523011655
+       ],
+       "ci99_percentile": [
+        24.58962525878089,
+        30.8740232111908
+       ]
+      },
+      "100": {
+       "sd": 1.4695708075809335,
+       "ci99_normal": [
+        24.3972842079866,
+        31.96801129716986
+       ],
+       "ci99_percentile": [
+        24.41773157626858,
+        30.78988492368451
+       ]
+      },
+      "150": {
+       "sd": 1.511200922508369,
+       "ci99_normal": [
+        24.290052138194145,
+        32.07524336696232
+       ],
+       "ci99_percentile": [
+        24.30563156234159,
+        31.456235057077595
+       ]
+      },
+      "200": {
+       "sd": 1.5254126689477296,
+       "ci99_normal": [
+        24.253445105311467,
+        32.11185039984499
+       ],
+       "ci99_percentile": [
+        24.298636474698096,
+        30.966277876557353
+       ]
+      }
+     }
+    },
+    "K3_within_player_OR_1200-1599": {
+     "est": 26.584460482179523,
+     "replications": 200,
+     "boot_mean": 25.62967085585831,
+     "sd_full_pipeline": 0.9004152373139859,
+     "ci99_normal": [
+      24.265144531739704,
+      28.903776432619342
+     ],
+     "ci99_percentile": [
+      22.966552597565112,
+      27.502441526993906
+     ],
+     "min_max": [
+      22.713587851574637,
+      27.698467360692952
+     ],
+     "skewness": -0.15790452615962333,
+     "cumulative": {
+      "50": {
+       "sd": 1.049707234210684,
+       "ci99_normal": [
+        23.880593831877682,
+        29.288327132481363
+       ],
+       "ci99_percentile": [
+        22.775875653351186,
+        27.43912065570489
+       ]
+      },
+      "100": {
+       "sd": 0.9537746955284827,
+       "ci99_normal": [
+        24.127699675838677,
+        29.04122128852037
+       ],
+       "ci99_percentile": [
+        22.83943463475583,
+        27.595786911495875
+       ]
+      },
+      "150": {
+       "sd": 0.911427741814147,
+       "ci99_normal": [
+        24.236778199981806,
+        28.93214276437724
+       ],
+       "ci99_percentile": [
+        22.90299361616047,
+        27.55169424902884
+       ]
+      },
+      "200": {
+       "sd": 0.9004152373139859,
+       "ci99_normal": [
+        24.265144531739704,
+        28.903776432619342
+       ],
+       "ci99_percentile": [
+        22.966552597565112,
+        27.502441526993906
+       ]
+      }
+     }
+    },
+    "K3_within_player_OR_1600-1999": {
+     "est": 24.09029608165866,
+     "replications": 200,
+     "boot_mean": 23.339041829202596,
+     "sd_full_pipeline": 0.7986036968091978,
+     "ci99_normal": [
+      22.033229280329213,
+      26.14736288298811
+     ],
+     "ci99_percentile": [
+      21.44331996949613,
+      25.474199642852582
+     ],
+     "min_max": [
+      21.32824965362837,
+      25.83147798455303
+     ],
+     "skewness": 0.17221639407017,
+     "cumulative": {
+      "50": {
+       "sd": 0.7395588748843837,
+       "ci99_normal": [
+        22.18531866265643,
+        25.99527350066089
+       ],
+       "ci99_percentile": [
+        21.8048764916915,
+        25.10459678711612
+       ]
+      },
+      "100": {
+       "sd": 0.816077489758593,
+       "ci99_normal": [
+        21.988219772468028,
+        26.192372390849293
+       ],
+       "ci99_percentile": [
+        21.531449188920938,
+        25.123596158431397
+       ]
+      },
+      "150": {
+       "sd": 0.838672007559919,
+       "ci99_normal": [
+        21.930020151496,
+        26.250572011821323
+       ],
+       "ci99_percentile": [
+        21.414407829830864,
+        25.30596708566188
+       ]
+      },
+      "200": {
+       "sd": 0.7986036968091978,
+       "ci99_normal": [
+        22.033229280329213,
+        26.14736288298811
+       ],
+       "ci99_percentile": [
+        21.44331996949613,
+        25.474199642852582
+       ]
+      }
+     }
+    },
+    "K3_within_player_OR_2000+": {
+     "est": 17.791477318289086,
+     "replications": 200,
+     "boot_mean": 16.87421718358217,
+     "sd_full_pipeline": 1.0313505589152847,
+     "ci99_normal": [
+      15.13489433006372,
+      20.448060306514453
+     ],
+     "ci99_percentile": [
+      14.50363013527034,
+      19.399551670293086
+     ],
+     "min_max": [
+      13.709981398869862,
+      19.408413455228736
+     ],
+     "skewness": -0.05929387969297111,
+     "cumulative": {
+      "50": {
+       "sd": 1.1151570303680123,
+       "ci99_normal": [
+        14.91902316536617,
+        20.663931471212003
+       ],
+       "ci99_percentile": [
+        13.92740902885265,
+        18.49420505772842
+       ]
+      },
+      "100": {
+       "sd": 1.036069577231776,
+       "ci99_normal": [
+        15.122738944416865,
+        20.46021569216131
+       ],
+       "ci99_percentile": [
+        14.149273957406516,
+        19.143339439349486
+       ]
+      },
+      "150": {
+       "sd": 1.0396705981276295,
+       "ci99_normal": [
+        15.113463329283412,
+        20.46949130729476
+       ],
+       "ci99_percentile": [
+        14.304220905018964,
+        19.401778249422645
+       ]
+      },
+      "200": {
+       "sd": 1.0313505589152847,
+       "ci99_normal": [
+        15.13489433006372,
+        20.448060306514453
+       ],
+       "ci99_percentile": [
+        14.50363013527034,
+        19.399551670293086
+       ]
+      }
+     }
+    }
+   }
+  }
+ },
+ "note": "Full-pipeline bootstrap (first stage refitted on every resample of player groups). Exploratory addition, deviations log D11. Not preregistered.",
+ "dir": "03_work/chess_2026-07",
+ "groups": 40,
+ "replications_requested": 200,
+ "interval_rule": "Stated before the run: with fewer than 1000 replications the additional 99% interval is est +/- 2.5758 * SD of the full-pipeline bootstrap, centred at the refitted point estimate; the percentile interval is reported next to it."
+}
